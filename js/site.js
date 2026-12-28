@@ -8,9 +8,13 @@ const card=id=>`<a class="card" href="${url(id)}">${face(id)}<div><h3>${PEOPLE[i
 const why=id=>WHY[id]||'Resting place';
 const kids=id=>Object.keys(PEOPLE).filter(k=>PEOPLE[k].f===id||PEOPLE[k].m===id);
 const links=(ids,tree)=>ids.filter(Boolean).map(i=>`<a href="${url(i)}"${tree?` data-id="${i}"`:''}>${PEOPLE[i].n}</a>`).join(', ');
-const facts=(id,tree)=>{const o=PEOPLE[id],r=[['Born',o.b],['Birthplace',o.bp],['Died',o.d],['Place',o.dp],['Buried',o.r],['Father',links([o.f],tree)],['Mother',links([o.m],tree)],[o.g==='f'?'Husband':'Married',links(o.s||[],tree)],['Children',links(kids(id),tree)]].filter(x=>x[1]);
+const scard=id=>`<a class="card" href="story-${id}.html">${face(id)}<div><h3>${PEOPLE[id].n}</h3><p>${PEOPLE[id].t}</p></div></a>`;
+const facts=(id,tree)=>{const o=PEOPLE[id],r=[['Also known as',ALSO[id]],['Born',o.b],['Birthplace',o.bp],['Died',o.d],['Place',o.dp],['Buried',o.r],['Father',links([o.f],tree)],['Mother',links([o.m],tree)],[o.g==='f'?'Husband':'Married',links(o.s||[],tree)],['Children',links(kids(id),tree)]].filter(x=>x[1]);
  return `<dl class="facts">${r.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`};
 document.querySelectorAll('[data-pic]').forEach(e=>{const id=e.dataset.pic;e.insertAdjacentHTML('afterbegin',pic(id,e.classList.contains('hero')));if(e.tagName==='FIGURE')e.insertAdjacentHTML('beforeend',`<figcaption>${credit(id)}</figcaption>`)});
+document.querySelectorAll('[data-stories]').forEach(e=>e.innerHTML=e.dataset.stories.split(' ').map(scard).join(''));
+document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=AR[e.dataset.ar]);
+document.querySelectorAll('[data-also]').forEach(e=>e.innerHTML='<b>Also known as</b> '+ALSO[e.dataset.also]);
 document.querySelectorAll('[data-cards]').forEach(e=>e.innerHTML=e.dataset.cards.split(' ').map(card).join(''));
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const d=document.createElement('span');d.className='nopic';d.style.fontSize='18px';d.textContent=e.target.alt;if(e.target.parentNode.classList.contains('hero'))e.target.remove();else e.target.replaceWith(d)}},true);
 $('.burger').onclick=e=>{const o=$('.menu').classList.toggle('open');e.target.setAttribute('aria-expanded',o)};

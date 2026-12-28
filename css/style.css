@@ -58,3 +58,14 @@ dialog{border:1px solid var(--gold);background:var(--black);color:#fff;width:min
 @media(max-width:860px){.hero::after{background:linear-gradient(#0b0b0b33,#0b0b0bd9 45%,#0b0b0bf2)}.feature,.story,.prof{grid-template-columns:minmax(0,1fr);gap:32px}.toc{position:static;display:flex;overflow-x:auto;gap:4px}.toc a{flex:none;border-left:0;border-bottom:2px solid var(--line);padding:8px 12px}
 .burger{display:block}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--black);flex-direction:column;gap:0;padding:6px 24px 16px;border-bottom:1px solid var(--gold)}.menu.open{display:flex}.menu a{padding:13px 0}.text{font-size:18px}.hero{min-height:560px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* story pages */
+.shead .feature{align-items:center}.shead{padding-block:48px}.also{color:#cfc8b6;font-size:17px;max-width:60ch}.also b{color:var(--gold);font-weight:600;display:block}
+.bigname{font:clamp(72px,11vw,150px)/1.5 Amiri,serif;color:var(--gold);text-align:center;border:1px solid #c9a24a55;padding:20px}
+.cast{background:var(--black);color:#fff;padding:26px 28px;margin-bottom:56px}.cast h2{font-size:24px;margin-bottom:12px;color:var(--gold)}.cast dl{margin:0;font-size:17px}.cast dl div{display:grid;grid-template-columns:210px 1fr;gap:16px;padding:9px 0;border-top:1px solid #ffffff22}.cast dd{margin:0;color:#cfc8b6}.cast a{color:#fff}
+.text a.who{color:inherit;text-decoration-color:var(--gold);text-underline-offset:3px}.by{font-size:16px;color:#cfc8b6}.key{font-size:15px;max-width:62ch}
+.nextprev{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding-block:34px}.nextprev a{font:22px Marcellus,serif;color:var(--ink);text-decoration:none}.nextprev a:last-child{text-align:right}.nextprev span{display:block;font:15px "Source Sans 3",sans-serif;color:var(--soft)}.nextprev a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.facts div{grid-template-columns:130px 1fr}
+@media(max-width:860px){.cast dl div{grid-template-columns:1fr;gap:0}.cast{padding:22px 20px}.shead .feature{gap:24px}}
+@media(max-width:860px){.src{white-space:normal}}
+.shead figcaption{color:#cfc8b6}.shead figcaption a{color:var(--gold)}
