@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>People | Ahsan al-Qasas</title>
+<meta name="description" content="Search the prophets, the Fourteen Infallibles, their families, the martyrs of Karbala and the companions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0b'/%3E%3Cpath d='M16 4l3.5 8.5L28 16l-8.5 3.5L16 28l-3.5-8.5L4 16l8.5-3.5z' fill='%23c9a24a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Marcellus&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="index.html">Ahsan al-Qasas</a><button class="burger" aria-expanded="false">Menu</button><nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="stories.html" aria-current=page>People</a><a href="prophet-yusuf.html">Prophet Yusuf</a><a href="family-tree.html">Family tree</a><a href="sources.html">Sources</a></nav></div></header>
+<section class="dark"><div class="wrap"><h1>People</h1><p class="lead">Prophets, Imams, their families, the martyrs of Karbala and the companions.</p></div></section>
+<section style="padding-top:20px"><div class="wrap"><div class="tools"><input type="search" id="s" placeholder="Search a name or place" aria-label="Search a name or place"><span class="row" id="g"></span></div><p id="n" role="status" style="margin:20px 0 0;color:var(--soft)"></p><div class="cards" id="list" style="margin-top:16px"></div></div></section>
+<footer><div class="wrap"><div><a class="logo" href="index.html">Ahsan al-Qasas</a><p>The lives of the prophets, the Imams and their families, from Shia sources.</p></div><nav aria-label="Footer"><a href="stories.html">People</a><a href="prophet-yusuf.html">Prophet Yusuf</a><a href="family-tree.html">Family tree</a><a href="sources.html">Sources</a></nav></div></footer>
+<script src="js/photos.js"></script>
+<script src="js/people.js"></script>
+<script src="js/site.js"></script>
+<script>{let g='all';const show=()=>{const v=$('#s').value.trim().toLowerCase(),k=Object.keys(PEOPLE).filter(i=>{const o=PEOPLE[i];return(g==='all'||(g==='women'?o.g==='f':o.c===g||o.alt===g))&&(o.n+o.t+(o.r||'')+(o.bp||'')).toLowerCase().includes(v)});$('#n').textContent=k.length+(k.length===1?' person':' people');$('#list').innerHTML=k.map(card).join('')};
+$('#g').innerHTML=[['all','Everyone'],...Object.entries(GROUPS),['women','Women']].map(([i,t])=>`<button class="chip" data-g="${i}" aria-pressed="${i==='all'}">${t}</button>`).join('');
+$('#g').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;g=b.dataset.g;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));show()};$('#s').oninput=show;show()}</script>
+</body>
+</html>
