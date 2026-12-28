@@ -16,7 +16,7 @@
 <section style="padding-top:20px"><div class="wrap"><div class="tools"><input type="search" id="s" placeholder="Search any name or spelling" aria-label="Search any name or spelling"><span class="row" id="g"></span></div><p id="n" role="status" style="margin:20px 0 0;color:var(--soft)"></p><div class="cards" id="list" style="margin-top:16px"></div></div></section>
 <footer><div class="wrap"><div><a class="logo" href="index.html">Ahsan al-Qasas</a><p>The lives of the prophets, the Imams and their families, from Shia sources.</p><p class="key">(s) peace and blessings be upon him and his family. (a) peace be upon them. (aj) may Allah hasten his return. AH counts years from the Prophet's move to Medina in 622 CE, and BH counts the years before it.</p></div><nav aria-label="Footer"><a href="stories.html">Stories</a><a href="people.html">People</a><a href="family-tree.html">Family tree</a><a href="sources.html">Sources</a></nav></div></footer>
 <script src="js/photos.js?v=b75d4ddf"></script>
-<script src="js/people.js?v=a086dc98"></script>
+<script src="js/people.js?v=c4e53268"></script>
 <script src="js/more.js?v=e785a12d"></script>
 <script src="js/site.js?v=0202c1fe"></script>
 <script>{let g='all';const show=()=>{const v=$('#s').value.trim().toLowerCase(),k=Object.keys(PEOPLE).filter(i=>{const o=PEOPLE[i];return(g==='all'||(g==='women'?o.g==='f':o.c===g||o.alt===g))&&(o.n+o.t+(ALSO[i]||'')+(o.r||'')+(o.bp||'')).toLowerCase().includes(v)});$('#n').textContent=k.length+(k.length===1?' person':' people');$('#list').innerHTML=k.map(card).join('')};
