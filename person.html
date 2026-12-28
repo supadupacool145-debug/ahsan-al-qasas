@@ -8,15 +8,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0b'/%3E%3Cpath d='M16 4l3.5 8.5L28 16l-8.5 3.5L16 28l-3.5-8.5L4 16l8.5-3.5z' fill='%23c9a24a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Marcellus&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=a89f9aec">
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="index.html">Ahsan al-Qasas</a><button class="burger" aria-expanded="false">Menu</button><nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="stories.html">People</a><a href="prophet-yusuf.html">Prophet Yusuf</a><a href="family-tree.html">Family tree</a><a href="sources.html">Sources</a></nav></div></header>
 <main id="p"></main>
 <footer><div class="wrap"><div><a class="logo" href="index.html">Ahsan al-Qasas</a><p>The lives of the prophets, the Imams and their families, from Shia sources.</p></div><nav aria-label="Footer"><a href="stories.html">People</a><a href="prophet-yusuf.html">Prophet Yusuf</a><a href="family-tree.html">Family tree</a><a href="sources.html">Sources</a></nav></div></footer>
-<script src="js/photos.js"></script>
-<script src="js/people.js"></script>
-<script src="js/site.js"></script>
+<script src="js/photos.js?v=b75d4ddf"></script>
+<script src="js/people.js?v=803aa8d4"></script>
+<script src="js/site.js?v=ba677fab"></script>
 <script>{const id=new URLSearchParams(location.search).get('id'),o=PEOPLE[id];if(!o){$('#p').innerHTML='<section><div class="wrap"><h1>Person not found</h1><p><a href="stories.html">See everyone</a></p></div></section>'}else{document.title=o.n+' | Ahsan al-Qasas';
 const fam=[...new Set([o.f,o.m,...(o.s||[]),...kids(id)].filter(Boolean))];
 $('#p').innerHTML=`<section class="dark"><div class="wrap"><h1>${o.n}</h1><p class="lead">${o.t}</p></div></section><section><div class="wrap prof"><div class="text">${o.x?`<p>${o.x}</p>`:''}${o.story?`<p><a class="btn" href="${o.story}">Read the full story</a></p>`:''}${facts(id)}<h3 style="margin:34px 0 8px">Sources</h3>${o.w?`<ul>${o.w.map(([a,b])=>`<li><a href="${b}">${a}</a></li>`).join('')}</ul>`:'<p>Source still to be added.</p>'}</div><figure>${o.p?pic(o.p)+`<figcaption>${why(id)}: ${credit(o.p)}</figcaption>`:face(id)}</figure></div></section>${fam.length?`<section class="pale"><div class="wrap"><h2>Family</h2><div class="cards">${fam.map(card).join('')}</div></div></section>`:''}`}}</script>
