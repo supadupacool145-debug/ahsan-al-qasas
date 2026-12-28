@@ -5,7 +5,7 @@ const branch=([raw,s=[],c=[]])=>{const gap=raw[0]==='~',i=raw.replace('~','');re
 const setZoom=z=>{zoom=Math.min(1.5,Math.max(.2,z));box.style.zoom=zoom};
 const centre=el=>{const a=el.getBoundingClientRect(),b=stage.getBoundingClientRect();stage.scrollLeft+=a.left-b.left-b.width/2+a.width/2;stage.scrollTop+=a.top-b.top-b.height/3};
 const draw=k=>{cur=k;box.innerHTML='<ul>'+branch(TREES[k])+'</ul>';document.querySelectorAll('[data-tree]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tree===k));$('#unplaced').hidden=k!=='prophets';stage.scrollTop=0;centre(box.querySelector('.pn'));stage.scrollTop=0};
-const open=id=>{const o=PEOPLE[id];$('.in',dlg).innerHTML=`<h2>${o.n}</h2><p class="t">${o.t}</p>${o.x?`<p>${o.x}</p>`:''}${facts(id,1)}<p style="margin-top:22px"><a class="btn" href="${url(id)}">Open full profile</a></p>`;$('.ph',dlg).innerHTML=o.p?pic(o.p):'';if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
+const open=id=>{const o=PEOPLE[id];$('.in',dlg).innerHTML=`<h2>${o.n}</h2><p class="t">${o.t}</p>${o.x?`<p>${o.x}</p>`:''}${facts(id,1)}<p style="margin-top:22px"><a class="btn" href="${url(id)}">Open full profile</a></p>`;$('.ph',dlg).innerHTML=face(id);if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
 document.addEventListener('click',e=>{const p=e.target.closest('.pn'),l=e.target.closest('dialog [data-id]'),f=e.target.closest('.fold');
  if(l){e.preventDefault();open(l.dataset.id)}else if(p){if(!moved)open(p.dataset.id)}else if(f){const u=f.nextElementSibling;u.hidden=!u.hidden;u.style.display=u.hidden?'none':'';f.textContent=u.hidden?'+':'−';f.setAttribute('aria-expanded',!u.hidden)}else if(e.target===dlg||e.target.closest('.x'))dlg.close()});
 document.querySelectorAll('[data-tree]').forEach(b=>b.onclick=()=>draw(b.dataset.tree));

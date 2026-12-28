@@ -19,7 +19,7 @@ ruqayya:[th('f/fb','Sayyidah_Ruqayya_Mosque_01.jpg'),'Shrine of Sayyidah Ruqayya
 qom:[U+'7/7c/Fatima_Masumeh_Shrine2021-06-11_13.jpg','Shrine of Fatima al-Masuma, Qom','Amir Hesaminejad','CC BY 4.0',BY,C+'Fatima_Masumeh_Shrine2021-06-11_13.jpg'],
 hebron:[th('3/32','Hebron_Cave_of_the_Patriarchs.jpg'),'Ibrahimi Mosque, Hebron (al-Khalil)','Djampa','CC BY-SA 4.0',SA,C+'Hebron_Cave_of_the_Patriarchs.jpg'],
 sinai:[th('3/36','Mount_Sinai_from_the_southwest.jpg'),'Mount Sinai, Egypt','Gerd Eichmann','CC BY-SA 4.0',SA,C+'Mount_Sinai_from_the_southwest.jpg'],
-nile:[th('0/06','Panoramic_view_of_Aswan%2C_Egypt.jpg'),'The Nile at Aswan, Egypt','Vyacheslav Argenberg','CC BY 4.0',BY,C+'Panoramic_view_of_Aswan,_Egypt.jpg'],
+giza:[th('9/96','Pyramids_of_the_Giza_Necropolis.jpg'),'The pyramids of Giza, Egypt','KennyOMG','CC BY-SA 4.0',SA,C+'Pyramids_of_the_Giza_Necropolis.jpg'],
 wheat:[th('a/a3','Vehn%C3%A4pelto_6.jpg'),'Wheat ready for harvest','kallerna','CC BY-SA 4.0',SA,C+'Vehn%C3%A4pelto_6.jpg'],
 mualla:[th('0/05','Jannat_ul_Mualla_Cemetery.jpg'),'Al-Mualla (al-Hajun) cemetery, Mecca','Tubi719','CC BY-SA 4.0',SA,C+'Jannat_ul_Mualla_Cemetery.jpg'],
 uhud:[th('e/e3','Jabal-e-Uhud.jpg'),'Mount Uhud, Medina','Bintladen','CC BY-SA 4.0',SA,C+'Jabal-e-Uhud.jpg'],
@@ -28,7 +28,12 @@ aqsa:[th('d/dc','Jerusalem-A-Quds-2013%282%29-Aerial-Al-Aqsa_Mosque_Compound-%28
 };
 
 // Photos used full width at the top of a page load a larger copy.
-const BIG=['samarra','nile'];
+const BIG=['samarra','giza'];
 // After running get-photos.py, this line is changed to true and the site uses the copies in /images.
 const LOCAL=false;
 if(LOCAL)for(const k in PHOTOS)PHOTOS[k][0]='images/'+k+'.jpg';
+
+// A photo appears on a person's card only if the place belongs to them first. Everyone else gets their Arabic name.
+const MAIN={najaf:'ali',karbala:'husayn',abbas:'abbas',kadhimiya:'kazim',mashhad:'rida',samarra:'askari',baqi:'hasan',medina:'muhammad',kaaba:'ismail',kufa:'muslim',zaynab:'zaynab',ruqayya:'ruqayya',qom:'masuma',hebron:'ibrahim',sinai:'musa',mualla:'khadija',uhud:'hamza',jamkaran:'mahdi'};
+// Why a photo is on a profile, when it is not simply the resting place.
+const WHY={fatima:'She lived beside this mosque and spoke in it',musa:'The mountain traditionally linked with his call',mahdi:'A mosque dedicated to him',ismail:'He built it with his father and rests beside it',hajar:'She settled here with her baby',muslim:'He rests beside this mosque',awn:'Martyred at Karbala',muhammadj:'Martyred at Karbala'};
