@@ -35,9 +35,9 @@ PRO='adam idris nuh hud salih ibrahim lut yusuf ayyub shuayb musa harun ilyas da
 IMA='muhammad fatima ali hasan husayn sajjad baqir sadiq kazim rida jawad hadi askari mahdi'.split()
 OTH='maryam khadija abutalib hamza jafart zaynab abbas ummbanin masuma'.split()
 QUR='luqman dhulqarnayn cave uzayr'.split()
-COM='salman abudharr bilal ammar uways maytham muslim hurr mukhtar'.split()
+COM='salman abudharr bilal ammar uways maytham muslim hurr mukhtar zaydh mabibakr hujr'.split()
 assert set(PRO+IMA+OTH+QUR+COM)==set(TALES),set(PRO+IMA+OTH+QUR+COM)^set(TALES)
-SEQ=PRO[:-1]+['maryam','isa']+QUR+['abutalib','muhammad','khadija','hamza','bilal','salman','abudharr','jafart','ammar','fatima','ali','uways','hasan','maytham','muslim','husayn','hurr','abbas','ummbanin','zaynab','mukhtar','sajjad','baqir','sadiq','kazim','rida','masuma','jawad','hadi','askari','mahdi']
+SEQ=PRO[:-1]+['maryam','isa']+QUR+['abutalib','muhammad','khadija','zaydh','hamza','bilal','salman','abudharr','jafart','ammar','fatima','ali','uways','mabibakr','hasan','hujr','maytham','muslim','husayn','hurr','abbas','ummbanin','zaynab','mukhtar','sajjad','baqir','sadiq','kazim','rida','masuma','jawad','hadi','askari','mahdi']
 def ecard(k):
     e=EVENTS[k]; face=f'<span data-img="{e["pic"]}"></span>' if e['pic'] else f'<span class="nopic" lang="ar" dir="rtl">{EAR[k]}</span>'
     return f'<a class="card" href="{e["file"]}">{face}<div><h3>{e["t"]}</h3><p>{e["sub"]}</p></div></a>'

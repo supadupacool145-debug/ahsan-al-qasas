@@ -40,20 +40,20 @@ yaqub > yusuf
 Yaqub was the son of {ishaq|Prophet Ishaq (a)} and grandson of {ibrahim|Prophet Ibrahim (a)}. His other name is Israil, so his descendants are called the Bani Israil, the Children of Israel.
 He had twelve sons. When the older ones took {yusuf|Yusuf (a)} away and said a wolf had eaten him, he knew it was not true. He cried until he lost his sight, but he never lost hope in Allah. [Q 12:84-87]
 Years later Yusuf's shirt was placed on his face and he could see again. The family was reunited in Egypt. [Q 12:96-100]
-rahil > yusuf
+rahil
 Rahil was a wife of {yaqub|Prophet Yaqub (a)} and the mother of {yusuf|Prophet Yusuf (a)}. Narrations differ on whether she or her sister was the mother of {binyamin|Binyamin}. [H yaqub]
 When Yusuf was a boy, he dreamed that the sun, the moon and eleven stars bowed to him. The sun and the moon stood for his mother and father. [Q 12:4] [Q 12:100] [H yaqub]
 binyamin > yusuf
 Binyamin was the youngest of the twelve sons of {yaqub|Prophet Yaqub (a)}. He and {yusuf|Yusuf (a)} were the closest of the brothers. [Q 12:8]
 Many years after Yusuf disappeared, the brothers took Binyamin to Egypt to buy food. The minister there told him in secret that he was his lost brother. [Q 12:69]
 Yusuf had a cup placed in his bag so that he could keep him safe in Egypt. [Q 12:70-76]
-lawi > yusuf
+lawi
 Lawi was one of the older sons of {yaqub|Prophet Yaqub (a)}. In one narration, he is the brother who stopped the others from killing {yusuf|Yusuf (a)}. [H yaqub]
 Because of this, the narration says, Allah placed prophethood in his family. {musa|Prophet Musa (a)} and {harun|Prophet Harun (a)} came from him. [H yaqub]
-yahuda > yusuf
+yahuda
 Yahuda was one of the older sons of {yaqub|Prophet Yaqub (a)} who were jealous of {yusuf|Yusuf (a)}. In the end they admitted what they had done, and Yusuf and their father forgave them. [Q 12:91-98]
 {dawud|Prophet Dawud (a)} and {sulayman|Prophet Sulayman (a)} are traced to his family. [H yaqub]
-imran1 > musa
+imran1
 Imran was the father of {musa|Prophet Musa (a)} and {harun|Prophet Harun (a)}. The Bani Israil had been told that a man called Musa, the son of Imran, would save them, so many of them named their sons Imran. [H musa]
 He is a different person from {imran2|Imran}, the father of Maryam, who lived many centuries later.
 ummmusa > musa
@@ -101,7 +101,7 @@ He made another prophet his successor and Allah raised him to the sky. [H ilyas]
 alyasa
 Al-Yasa was a prophet of the Bani Israil who followed {ilyas|Prophet Ilyas (a)}. {rida|Imam al-Rida (a)} said that he did miracles like those of {isa|Prophet Isa (a)}: he walked on water, gave life to the dead and healed the blind, and still his people did not worship him. [H ilyas]
 The Quran calls him one of the best. [Q 38:48]
-hashim > muhammad
+hashim
 Hashim was the great-grandfather of {muhammad|Prophet Muhammad (s)}. His real name was Amr. During a famine in Mecca he brought bread from Syria and broke it into soup to feed the people. “Hashim” means the one who breaks bread. [W Hashim_b._Abd_Manaf|WikiShia]
 He started the two great trade journeys of Mecca, to Yemen in winter and Syria in summer. They are mentioned in the Quran. [Q 106:1-2] [W Hashim_b._Abd_Manaf|WikiShia]
 He died on a journey and is buried in Gaza. The Prophet's clan, Banu Hashim, is named after him. [W Hashim_b._Abd_Manaf|WikiShia]
@@ -109,7 +109,7 @@ abdmuttalib > muhammad
 Abd al-Muttalib was the leader of Mecca and the grandfather of {muhammad|Prophet Muhammad (s)}. He believed in one God and did not worship idols.
 In the Year of the Elephant, a king named Abraha came to destroy the Kaaba. Allah protected it with birds that dropped stones on his army. [Q 105:1-5]
 He raised the Prophet after his mother died. Before his own death, he asked his son {abutalib|Abu Talib (a)} to take care of him. [W Abu_Talib_b._Abd_al-Muttalib|WikiShia: Abu Talib]
-fatimaamr > muhammad
+fatimaamr
 Fatima bint Amr was the wife of {abdmuttalib|Abd al-Muttalib}. Two of her sons were {abdullah|Abdullah}, the father of the Prophet (s), and {abutalib|Abu Talib (a)}, the father of Imam Ali (a). So she is the grandmother of both {muhammad|Prophet Muhammad (s)} and {ali|Imam Ali (a)}. [W %27Abd_Allah_the_Dhabih|WikiShia]
 abdullah > muhammad
 Abdullah was the father of {muhammad|Prophet Muhammad (s)}. His father had promised to sacrifice a son to Allah, and the lot fell on him. A hundred camels were given in his place. This is why the Prophet said that he was the son of the two who were to be sacrificed: {ismail|Ismail (a)} and Abdullah. [H ibrahim] [W %27Abd_Allah_the_Dhabih|WikiShia]
@@ -128,7 +128,7 @@ He was a believer. He was careful about showing it openly, so that he could keep
 He died about three years before the move to Medina. After that, the enemies of the Prophet became much bolder.
 fatimaasad > ali
 Fatima bint Asad was the wife of {abutalib|Abu Talib (a)}. She raised {muhammad|Prophet Muhammad (s)} after his grandfather died, and fed him before her own children. He called her his mother.
-When she was about to give birth, she prayed beside the Kaaba. Its wall opened and she went in. Three days later she came out with {ali|Imam Ali (a)} in her arms.
+When she was about to give birth, she prayed beside the Kaaba. Its wall opened and she went in. Three days later she came out with {ali|Imam Ali (a)} in her arms. [F]
 When she died in Medina, in 4 AH, she was buried in al-Baqi. [W List_of_Figures_Buried_in_al-Baqi%27_Cemetery|WikiShia]
 qasimm > khadija
 Qasim was the first son of {muhammad|Prophet Muhammad (s)} and {khadija|Khadija (a)}. He died when he was very young. Because of him, the Prophet was called Abu al-Qasim, “the father of Qasim”. [W Lady_Khadija_(a)|WikiShia: Khadija]
@@ -139,14 +139,14 @@ jafart > muhammad
 Jafar was the older brother of {ali|Imam Ali (a)} and one of the first Muslims. When Muslims were being tortured in Mecca, he led a group of them to Abyssinia, where a fair Christian king called the Negus ruled. [W Ja%27far_b._Abi_Talib|WikiShia]
 Mecca sent men to bring them back. The king asked Jafar what his Prophet taught. Jafar recited from Surah Maryam, the story of Mary and Jesus. The king wept and refused to give them up. [A node/17929|Al-Islam.org]
 In 8 AH he led the Muslims against the Roman army at Muta, in today's Jordan. He held the flag until he lost both arms, and was martyred. The Prophet said that Allah gave him two wings to fly in Paradise. [W Ja%27far_b._Abi_Talib|WikiShia]
-asma > fatima
+asma
 Asma was one of the first Muslims. She moved to Abyssinia with her husband, {jafart|Jafar al-Tayyar}, and lived there for years. [W List_of_Sahaba|WikiShia]
 After Jafar was martyred, she married Abu Bakr and had a son, Muhammad, who became one of the most loyal followers of Imam Ali. Later she married {ali|Imam Ali (a)}. [W List_of_Sahaba|WikiShia]
 She was a close friend of {fatima|Sayyidah Fatima (a)} and was with her at the end of her life.
 abdullahj > zaynab
 Abdullah was the son of {jafart|Jafar al-Tayyar}. He was so giving that people called him the sea of generosity. He married {zaynab|Sayyidah Zaynab (a)}, the daughter of Imam Ali (a). [W Abd_Allah_b._Ja%27far|WikiShia]
 He did not go to Karbala himself, but two of his sons, {awn|Awn} and {muhammadj|Muhammad}, were martyred there. He died in Medina about twenty years later. [W Abd_Allah_b._Ja%27far|WikiShia]
-aqil > ali
+aqil
 Aqil was the older brother of {ali|Imam Ali (a)}. He knew the family history of all the Arab tribes. When Imam Ali wanted to marry into a brave family, Aqil suggested {ummbanin|Umm al-Banin (a)}, who became the mother of al-Abbas. [W Um_al-Banin|WikiShia: Umm al-Banin]
 His son {muslim|Muslim} was the messenger of Imam Husayn (a) to Kufa. Several of his sons and grandsons were martyred at Karbala. [W Martyrs_of_Karbala|WikiShia: Martyrs of Karbala]
 muslim > husayn
@@ -157,23 +157,23 @@ ummbanin > abbas
 Her real name was Fatima bint Hizam. She married {ali|Imam Ali (a)} some years after {fatima|Sayyidah Fatima (a)} died, and cared for Fatima's children with great love. She had four sons, so she was called Umm al-Banin, “mother of the sons”. [W Umm_al-Banin_(a)|WikiShia]
 All four of them, {abbas|al-Abbas}, {abdullaha|Abdullah}, {jafara|Jafar} and {uthmana|Uthman}, were martyred at Karbala. When a messenger brought the news to Medina, she asked about {husayn|Imam Husayn (a)} before she asked about her own sons. [W Umm_al-Banin_(a)|WikiShia]
 After that she used to go to the cemetery of al-Baqi and mourn them with poems that made even their enemies cry. [W Umm_al-Banin_(a)|WikiShia]
-khawla > ali
+khawla
 Khawla was a wife of {ali|Imam Ali (a)} from the tribe of Banu Hanifa. Their son is known by her tribe's name: {hanafiyya|Muhammad ibn al-Hanafiyya}. [W Imam_Ali_(a)|WikiShia: Imam Ali]
-hanafiyya > ali
+hanafiyya
 Muhammad was a son of {ali|Imam Ali (a)} and {khawla|Khawla}. He was a brave fighter and carried his father's flag. [W Imam_Ali_(a)|WikiShia: Imam Ali]
 He helped his brothers {hasan|Hasan (a)} and {husayn|Husayn (a)} bury their father in secret at night. [W Imam_Ali_(a)|WikiShia: Imam Ali]
 He stayed in Medina when Imam Husayn left for Mecca and Karbala.
-ummkulthum > zaynab
+ummkulthum
 Umm Kulthum was the younger daughter of {ali|Imam Ali (a)} and {fatima|Sayyidah Fatima (a)}. She was born in Medina in 6 AH. [W Umm_Kulthum_bt._al-Imam_Ali_(a)|WikiShia]
 She was at Karbala with her brother {husayn|Imam Husayn (a)} and was taken prisoner with her sister {zaynab|Zaynab (a)}. She also spoke to the people of Kufa and told them what they had done. [W Umm_Kulthum_bt._al-Imam_Ali_(a)|WikiShia] [W Al-Sayyida Zaynab (a)|WikiShia: Lady Zaynab]
 muhsin > fatima
-Muhsin was the third son of {ali|Imam Ali (a)} and {fatima|Sayyidah Fatima (a)}. He died before he was born.
+Muhsin was the third son of {ali|Imam Ali (a)} and {fatima|Sayyidah Fatima (a)}. He died before he was born. [W Lady_Fatima_(a)|WikiShia: Lady Fatima]
 After the Prophet (s) passed away, men came to the house of Fatima to force Ali to accept the new ruler. She was hurt at the door and lost her baby. Shias mourn him as the first martyr of the family after the Prophet. [W Lady_Fatima_(a)|WikiShia: Lady Fatima]
-abdullaha > abbas
+abdullaha
 Abdullah was a son of {ali|Imam Ali (a)} and {ummbanin|Umm al-Banin (a)}, and a full brother of {abbas|al-Abbas (a)}. The enemy offered the four brothers safety if they left Imam Husayn (a), and they refused. He was martyred at Karbala on the day of Ashura. [W Battle_of_Karbala|WikiShia: Karbala] [W Umm_al-Banin_(a)|WikiShia: Umm al-Banin]
-jafara > abbas
+jafara
 Jafar was a son of {ali|Imam Ali (a)} and {ummbanin|Umm al-Banin (a)}. He went out to fight before his brother {abbas|al-Abbas (a)} and was martyred at Karbala on the day of Ashura. [W Abu_l-Fadl_al-Abbas|WikiShia: al-Abbas]
-uthmana > abbas
+uthmana
 Uthman was a son of {ali|Imam Ali (a)} and {ummbanin|Umm al-Banin (a)}. He took the place of his brothers when they fell, and was martyred at Karbala on the day of Ashura. [W Abu_l-Fadl_al-Abbas|WikiShia: al-Abbas]
 awn > zaynab
 Awn was a son of {zaynab|Sayyidah Zaynab (a)} and {abdullahj|Abdullah ibn Jafar}. He went to Karbala with his mother and was martyred for his uncle, {husayn|Imam Husayn (a)}, on the day of Ashura. [W Lady_Zaynab_(a)|WikiShia: Lady Zaynab]
@@ -186,11 +186,11 @@ He was still a boy when he went out to fight. A soldier struck him on the head a
 fatimah > baqir
 Fatima was a daughter of {hasan|Imam Hasan (a)}. She married her cousin {sajjad|Imam al-Sajjad (a)} and was the mother of {baqir|Imam al-Baqir (a)}. She was at Karbala and was taken prisoner with her husband and small son. [W Fatima_bt._al-Imam_al-Hasan_(a)|WikiShia]
 From her son on, every Imam descends from both Imam Hasan (a) and Imam Husayn (a).
-shahrbanu > sajjad
+shahrbanu
 Shahrbanu is the name many Shia books give for the mother of {sajjad|Imam al-Sajjad (a)}. They say she was a daughter of Yazdegerd III, the last king of Persia before Islam. [F]
-layla > husayn
+layla
 Layla was a wife of {husayn|Imam Husayn (a)} and the mother of {akbar|Ali al-Akbar (a)}, the first of the family to go out to battle at Karbala. [W Ali_al-Akbar_(a)|WikiShia: Ali al-Akbar]
-rubab > husayn
+rubab
 Rubab was the daughter of an Arab chief from Syria who became a Muslim. She married {husayn|Imam Husayn (a)} and had two children, {sakina|Sakina (a)} and the baby {asghar|Ali al-Asghar (a)}. [W Rabab|WikiShia]
 At Karbala she lost her husband and her baby on the same day, and was taken as a prisoner to Syria. [W Al-Rabab bt. Imri' al-Qays|WikiShia]
 Important men wanted to marry her when she returned to Medina. She said she wanted no father-in-law after the Prophet (s). She died about a year after Karbala. [W Al-Rabab_bt._Imri%27_al-Qays|WikiShia]
@@ -201,14 +201,14 @@ He was the first of the family to go out on the day of Ashura. [W Battle_of_Karb
 asghar > husayn
 Ali al-Asghar was the baby son of {husayn|Imam Husayn (a)} and {rubab|Rubab (a)}. His other name is Abdullah. [W Rabab|WikiShia: Rubab]
 The army at Karbala had cut off the water for three days. His father held him up and asked for water for the child. A soldier shot an arrow that killed him in his father's arms. He was the youngest martyr of Karbala. [A node/20956|Al-Islam.org]
-sakina > husayn
+sakina
 Sakina was the daughter of {husayn|Imam Husayn (a)} and {rubab|Rubab (a)}. [W Rabab|WikiShia: Rubab]
 She was at Karbala when her father was martyred, and was taken with the other prisoners to Kufa and Damascus. In Damascus she had a dream of her family that made everyone around her weep. [W Ruins_of_Damascus|WikiShia: Ruins of Damascus]
 She later returned to Medina.
-ruqayya > husayn
+ruqayya
 Ruqayya is remembered as a little daughter of {husayn|Imam Husayn (a)}, about three years old. After Karbala she was taken to Damascus with the other prisoners and kept in a ruined house with no roof. [W Ruqayya_bt._al-Husayn|WikiShia] [W Ruins_of_Damascus|WikiShia: Ruins of Damascus]
 One night she woke up crying for her father. She was shown his head, and she died of grief. [W Ruins_of_Damascus|WikiShia: Ruins of Damascus] Her shrine is in Damascus, close to where the prisoners were kept.
-zayd > sajjad
+zayd
 Zayd was a son of {sajjad|Imam al-Sajjad (a)} and a brother of {baqir|Imam al-Baqir (a)}. He was known for his knowledge of the Quran.
 He could not stay quiet about the injustice of the Umayyad rulers and rose against them in Kufa. About fifteen thousand people promised to fight with him. When the army came, only about 300 stayed. [W Zayd_b._Ali|WikiShia]
 He was hit in the forehead by an arrow and martyred in 122 AH. {sadiq|Imam al-Sadiq (a)}, his nephew, said, “Woe to anyone who hears his call and does not help him.” [W Zayd_b._Ali|WikiShia]
@@ -217,22 +217,22 @@ Umm Farwa was the wife of {baqir|Imam al-Baqir (a)} and the mother of {sadiq|Ima
 hamida > kazim
 Hamida was the wife of {sadiq|Imam al-Sadiq (a)} and the mother of {kazim|Imam al-Kazim (a)}. He called her the purified one. She knew the laws of Islam so well that he sent women to her with their questions. [W Hamida_Wife_of_Imam_al-Sadiq_(a)|WikiShia]
 She also chose {najma|Najma (a)} as a wife for her son, after the Prophet (s) told her to in a dream. [W Najma_Khatun|WikiShia: Najma]
-ismails > sadiq
+ismails
 Ismail was the eldest son of {sadiq|Imam al-Sadiq (a)}. He died in 138 AH, ten years before his father. The Imam showed many people his body and buried him in al-Baqi so that no one would think he was alive. [W List_of_Figures_Buried_in_al-Baqi%27_cemetery|WikiShia]
 Some people still believed that the Imamate belonged to him, and they became the Ismaili branch. Twelver Shias follow his brother, {kazim|Imam al-Kazim (a)}.
 najma > rida
 Najma was the wife of {kazim|Imam al-Kazim (a)} and the mother of {rida|Imam al-Rida (a)} and {masuma|Fatima al-Masuma (a)}. Her name was also Tuktam. {hamida|Hamida (a)} dreamed that the Prophet (s) told her to marry Najma to her son, because the best of the people on earth would be born from her. [W Najma_Khatun|WikiShia]
-sabika > jawad
+sabika
 Sabika was the wife of {rida|Imam al-Rida (a)} and the mother of {jawad|Imam al-Jawad (a)}. She came from the same people as {mariya|Mariya}, the Egyptian wife of the Prophet (s).
 samana > hadi
 Samana was the wife of {jawad|Imam al-Jawad (a)} and the mother of {hadi|Imam al-Hadi (a)}. The Imam taught her himself. She was known for her worship and is counted among the women who narrated hadith. She is buried in the shrine in Samarra. [W Samana_al-Maghribiyya|WikiShia] [A node/38207|Al-Islam.org]
-mubarqa > jawad
+mubarqa
 Musa was a son of {jawad|Imam al-Jawad (a)} and a brother of {hadi|Imam al-Hadi (a)}. “Al-Mubarqa” means the one with the veil, because he covered his face. Many families of Sayyids, the descendants of the Prophet (s), come from him. [W Samana_the_mother_of_Imam_al-Hadi_(a)|WikiShia]
 hakima > askari
 Hakima was a daughter of {jawad|Imam al-Jawad (a)}, a sister of {hadi|Imam al-Hadi (a)} and the aunt of {askari|Imam al-Askari (a)}. She lived in the time of four Imams. [W Hakima_bint_Imam_al-Jawad_(a)|WikiShia]
 She taught {narjis|Narjis (a)} about Islam. On the night of 15 Shaban, 255 AH, Imam al-Askari asked her to stay, because his son would be born. She was there at the birth of {mahdi|Imam al-Mahdi (aj)} and told trusted people about it. [W Hakima_bint_Imam_al-Jawad_(a)|WikiShia]
 She is buried in Samarra, near the two Imams.
-hudayth > askari
+hudayth
 Hudayth was the wife of {hadi|Imam al-Hadi (a)} and the mother of {askari|Imam al-Askari (a)}. Some books call her Susan or Salil. She is buried in Samarra. [W Eleventh_Imam_(a)|WikiShia: Imam al-Askari]
 narjis > mahdi
 Narjis was the wife of {askari|Imam al-Askari (a)} and the mother of {mahdi|Imam al-Mahdi (aj)}. {hakima|Hakima (a)}, the Imam's aunt, taught her about Islam. [W Hakima_bint_Imam_al-Jawad_(a)|WikiShia: Hakima]
@@ -246,7 +246,7 @@ abudharr > muhammad
 Abu Dharr was one of the first people to accept Islam. The Prophet (s) said Allah had told him to love four men: {ali|Ali (a)}, {miqdad|Miqdad}, Abu Dharr and {salman|Salman}. [W Abu_Dharr_al-Ghifari|WikiShia]
 He stood by Imam Ali after the Prophet died. When Uthman, the third ruler, gave public money to his own relatives, Abu Dharr spoke against it openly.
 He was sent away from Medina to al-Rabadha, a lonely place in the desert, where he died in 32 AH. [W Abu_Dharr|WikiShia]
-miqdad > muhammad
+miqdad
 Miqdad was one of the first to show his faith openly in Mecca, and he fought in all the early battles. [W Miqdad b. Amr|WikiShia]
 {baqir|Imam al-Baqir (a)} said that when the Prophet (s) died, almost everyone turned away from {ali|Imam Ali (a)} except for three: {salman|Salman}, {abudharr|Abu Dharr} and Miqdad. [W Abudhar_al-Ghifari|WikiShia]
 He died in 33 AH and is buried in al-Baqi, in Medina. [W Miqdad b. Amr|WikiShia]
@@ -275,9 +275,9 @@ He was martyred the next day. His grave is inside the shrine of Imam Husayn.
 hurr > husayn
 Hurr was a commander in the army of Yazid. He was sent with 1,000 soldiers to stop {husayn|Imam Husayn (a)}. His men were dying of thirst, and the Imam gave them all water. [W Al-Hurr_b._Yazid_al-Riyahi|WikiShia]
 He forced the Imam to stop at Karbala. On the morning of Ashura he saw that the army really meant to kill him. He said that he was choosing between Paradise and Hell. Then he rode over to the Imam and asked if he could be forgiven. The Imam said yes. [W Al-Hurr_b._Yazid_al-Riyahi|WikiShia]
-He was one of the first to be martyred. The Imam wiped the blood from his face.
+He was one of the first to be martyred. The Imam wiped the blood from his face. [W Al-Hurr_b._Yazid_al-Riyahi|WikiShia]
 >> - | “You are free, in this world and the next.” | Imam Husayn (a) to Hurr, whose name means “free”, [W Al-Hurr_b._Yazid_al-Riyahi|WikiShia]
-wahab > husayn
+wahab
 Umm Wahab travelled at night from Kufa to Karbala with her husband, Abdullah ibn Umayr, to join {husayn|Imam Husayn (a)}. [W Umm_Wahb|WikiShia]
 When her husband was killed, she went out to him and wiped the blood from his face. A servant of Shimr, one of the enemy commanders, killed her there. She was a woman martyr of Karbala. [W Umm_Wahb|WikiShia]
 malik > ali
@@ -287,12 +287,12 @@ He was poisoned on the way to Egypt before he could begin.
 jabir > baqir
 Jabir was a companion of {muhammad|Prophet Muhammad (s)} from Medina who lived a very long life. The Prophet told him that he would meet {baqir|Imam al-Baqir (a)} and asked him to pass on his greetings. He did so when the Imam was a child.
 He was loyal to the family of the Prophet and visited the grave of {husayn|Imam Husayn (a)} at Karbala, forty days after Ashura. He is remembered as the first pilgrim of Arbaeen. [W Arba%27in_of_Imam_al-Husayn_(a)|WikiShia: Arbaeen]
-daniyal > uzayr
+daniyal
 Daniyal, known in English as Daniel, was a prophet of the Bani Israil. A king put him in a deep well with a wild tigress. The animal did not hurt him, and Allah sent someone to bring him food. {sadiq|Imam al-Sadiq (a)} told this story to show that Allah provides for people in ways they do not expect. [H uzayr]
 {ali|Imam Ali (a)} taught people to call on “the Lord of Daniyal” when they are afraid of a wild animal. [H uzayr]
 He passed his leadership to {uzayr|Uzayr}. [H uzayr]
-kumayl > ali
-Kumayl ibn Ziyad was one of the closest students of {ali|Imam Ali (a)}.
+kumayl
+Kumayl ibn Ziyad was one of the closest students of {ali|Imam Ali (a)}. [W Companion_of_Imam_%27Ali_(a)|WikiShia: Companions]
 The Imam taught him a long prayer asking Allah for forgiveness. It is called Dua Kumayl, and Shias recite it every Thursday night. Its older name is the prayer of {khidr|Khidr (a)}. [W Kumayl_b._Ziyad_al-Nakha%27i|WikiShia]
 Years later a cruel governor called al-Hajjaj came looking for him. Kumayl hid, so al-Hajjaj punished his relatives. Kumayl was an old man. He said he would not let his people suffer for him, and gave himself up. He was killed in about 82 AH, as Imam Ali had told him he would be. [W Kumayl_b._Ziyad_al-Nakha%27i|WikiShia]
 hani > muslim
@@ -303,51 +303,51 @@ tawa > muslim
 Tawa was an old woman in Kufa. One night she found a stranger sitting at her door. She gave him water and told him to go home to his family. He said that he had no home or family in that city. He was {muslim|Muslim ibn Aqil}, the messenger of {husayn|Imam Husayn (a)}.
 Thousands of men had promised to protect him, and all of them were gone. She took him in. [W Muslim_b._Aqil|WikiShia]
 Her son found out and told the soldiers. [W Muslim_b._Aqil|WikiShia] Shias remember her as the one person in Kufa who opened her door that night.
-qays > husayn
+qays
 Qays ibn Mushir carried a letter from {husayn|Imam Husayn (a)} to the people of Kufa, telling them that he was on his way. Soldiers caught him. [W Qays_b._Musahhar_al-Saydawi|WikiShia]
 The governor, Ibn Ziyad, said he would live if he cursed Husayn in front of the people. Qays stood up and cursed Ibn Ziyad instead. He was thrown from the roof of the palace.
-zuhayr > husayn
+zuhayr
 Zuhayr was travelling home from Hajj with his wife when he found himself on the same road as {husayn|Imam Husayn (a)}. He did not want to get involved. The Imam sent for him, and he hesitated. [W Zuhayr_b._al-Qayn|WikiShia]
 His wife told him to go and listen to the grandson of the Prophet. He came back smiling and moved his tent beside the Imam's. [W Zuhayr_b._al-Qayn|WikiShia]
 On the night before Ashura the Imam told everyone they could leave. Zuhayr said he wished he could be killed and brought back a thousand times, if it would protect him. [W Zuhayr_b._al-Qayn|WikiShia]
 At noon the next day he helped guard the Imam from arrows during the prayer. He was martyred soon after.
-jawn > husayn
+jawn
 Jawn was a black man from Nubia, in Africa. {ali|Imam Ali (a)} bought him and gave him to {abudharr|Abu Dharr}. [W Jawn_b._Huway|WikiShia]
 After Abu Dharr died he lived with the family of the Prophet, and he went with {husayn|Imam Husayn (a)} to Karbala. He was set free, but he would not leave the Imam.
 He was so polite that he did not speak in front of the Imam until he was spoken to. On Ashura he went out and fought until he was martyred.
-awsaja > husayn
+awsaja
 Muslim ibn Awsaja was a companion of the Prophet (s) and lived in Kufa. He helped {muslim|Muslim ibn Aqil} there, and when that failed he escaped and joined {husayn|Imam Husayn (a)}. [W Muslim_b._Awsaja_al-Asadi|WikiShia]
 On the night before Ashura he was the first of the companions to say that he would never leave, even if he were killed seventy times. [W Muslim_b._Awsaja_al-Asadi|WikiShia]
 He was the first of them to fall. His friend {habib|Habib} knelt beside him and asked if he had a last wish. He pointed to Husayn and said, “Do not leave this man.”
-burayr > husayn
+burayr
 Burayr knew the whole Quran by heart and taught it in Kufa. He was a companion of {ali|Imam Ali (a)}. [A node/31221|Al-Islam.org]
 At Karbala he could not bear to hear the children crying from thirst. He went to the river in the dark and came back with a bag of water. The children ran to it, the cap came open and all of it spilled. {husayn|Imam Husayn (a)} comforted him and told him that he had earned his prayers.
 He was martyred on the day of Ashura.
-abis > husayn
+abis
 Abis was one of the bravest men of Kufa, from the tribe of Hamdan, and he loved {ali|Imam Ali (a)} deeply. [W Abis_b._Abi_Shabib_al-Shakiri|WikiShia]
 By the time of Karbala he was so old that he tied a cloth around his forehead to keep his eyebrows out of his eyes. [A node/31221|Al-Islam.org] He was martyred for {husayn|Imam Husayn (a)} on the day of Ashura.
-saidh > husayn
+saidh
 Said ibn Abdullah al-Hanafi was a respected man from Kufa. He carried letters between Kufa and the Imam. [W Sa%27id_b._%27Abd_Allah_al-Hanafi|WikiShia] He had promised {muslim|Muslim ibn Aqil} that he would give his life for {husayn|Imam Husayn (a)}.
 At noon on Ashura the Imam wanted to pray, but the enemy would not stop shooting. Said stood in front of him and took every arrow. When the prayer ended he fell with 13 arrows in his body.
-anas > husayn
+anas
 Anas ibn Harith was a companion of the Prophet (s), and so was his father. [W Anas_b._al-Harith_al-Kahili|WikiShia] He had heard the Prophet say that his grandson {husayn|Husayn (a)} would be martyred, and he wanted to be there to help him.
 He was an old man when the day came. He tied a cloth around his forehead to lift his eyebrows and a turban around his back to stand straight, and went out to fight. He was martyred at Karbala.
-umayman > muhammad
+umayman
 Umm Ayman's name was Baraka. She was an Abyssinian servant of {abdullah|Abdullah}, the father of {muhammad|Prophet Muhammad (s)}. [W Umm_Ayman|WikiShia]
 She was there when his mother, {amina|Amina (a)}, died on the road. She brought the little boy safely back to Mecca and cared for him for years. He set her free when he married. [W Umm_Ayman|WikiShia]
 At the battle of Uhud she carried water to the fighters and treated the wounded. After the Prophet died, she stood up as a witness that he had given the land of Fadak to {fatima|Sayyidah Fatima (a)}. [W Umm_Ayman|WikiShia]
-halima > muhammad
+halima
 Halima came from the desert tribe of Banu Sad. Families in Mecca used to send their babies to the desert to grow up strong, and she took in {muhammad|Muhammad (s)}, who had no father.
 Her home was poor, and it changed when he arrived. A dry palm tree turned green beside him, and he healed the broken leg of a lamb with a touch.
 She raised him for about five years and then took him back to his mother. She is buried in al-Baqi. [W List_of_Figures_Buried_in_al-Baqi%27_Cemetery|WikiShia]
-musab > muhammad
+musab
 Musab ibn Umayr became a Muslim in secret in Mecca. The Prophet (s) sent him to Medina, before the Hijra, to teach the people there about Islam. [W List_of_Sahaba|WikiShia]
 So many people believed because of him that Medina was ready to welcome the Prophet. Musab fought at Badr and was martyred at Uhud. [W List_of_Sahaba|WikiShia]
-hisham > sadiq
+hisham
 Hisham was a young student of {sadiq|Imam al-Sadiq (a)}, and later of {kazim|Imam al-Kazim (a)}. No one could beat him in a debate. [W Hisham_b._al-Hakam|WikiShia]
 In a mosque in Basra he met a teacher who said that people do not need an Imam. Hisham asked him what his eyes, ears and nose were for. Then he asked what his mind was for. The teacher said that it guides the senses when they are unsure. [A node/19393|Al-Islam.org]
 “Allah did not leave your body without a guide,” Hisham said. “Would He leave all of mankind without one?” The teacher had no answer.
-abdazim > hadi
+abdazim
 Abd al-Azim was a descendant of {hasan|Imam Hasan (a)} and a scholar of hadith who met several Imams. [W %27Abd_al-%27Azim_al-Hasani_(a)|WikiShia]
 He once went to {hadi|Imam al-Hadi (a)}, listed everything he believed and asked if it was right. The Imam confirmed his faith. [W %E2%80%98Abd_al-%E2%80%98Azim_al-Hasani|WikiShia]
 The caliph's men were looking for him, so he moved to Rey, now part of Tehran in Iran, and is buried there. Some hadith say that visiting his grave has the reward of visiting Karbala. [W Abd_al-Azim_b._Abd_Allah_al-Hasani|WikiShia]
@@ -385,7 +385,7 @@ Zayd was taken from his family as a boy and sold as a slave. He came to live wit
 His father searched for him for years. When he finally found him, he could hardly believe what he heard: Zayd wanted to stay. [W Zayd_b._Haritha|WikiShia]
 >> - | “Since I met Muhammad, I have never wanted anyone else over him.” | Zayd to his father, [W Zayd_b._Haritha|WikiShia]
 He was one of the very first Muslims, and he is the only companion of the Prophet whose name is in the Quran. [Q 33:37]
-In 8 AH he led the Muslim army at the Battle of Muta, in today's Jordan, and was martyred there. {jafart|Jafar}, the brother of Imam Ali, fell in the same battle. [W Zayd_b._Haritha|WikiShia]
+He led the Muslim army at the Battle of Muta in 8 AH and was martyred there with {jafart|Jafar}, the brother of Imam Ali. [W Zayd_b._Haritha|WikiShia]
 sulaymans
 Sulayman ibn Surad was an old and respected Shia of Kufa. The letters inviting {husayn|Imam Husayn (a)} to the city were written in his house. [W Sulayman_b._Surad_al-Khuza%27i|WikiShia]
 But when the Imam was killed at Karbala, Sulayman and many others had not been there to help him. They could not forgive themselves.
