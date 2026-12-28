@@ -118,3 +118,28 @@ hurr: Hur, al-Hurr al-Riyahi
 wahab: Umm Wahb bint Abd
 malik: Malik Ashtar, Malik ibn al-Harith al-Nakhai
 jabir: Jabir al-Ansari, Jaber
+luqman: Luqman al-Hakim (the wise), Lokman
+dhulqarnayn: Zulqarnain, the Two-Horned One, Ayyash
+cave: Ashab al-Kahf, the Seven Sleepers of Ephesus, the Companions of the Cave
+uzayr: Ezra, Uzair
+daniyal: Daniel, Danyal
+maytham: Meesam Tammar, Maytham ibn Yahya
+kumayl: Kumail ibn Ziyad al-Nakhai, Komeil
+uways: Owais Qarni, Uwais al-Qarni
+mukhtar: Mokhtar, Mukhtar ibn Abi Ubayd, Kaysan, Abu Ishaq
+hani: Hani ibn Urwah al-Muradi
+tawa: Tauah, Taw'a
+qays: Qays ibn Mushir al-Saydawi, Qais
+zuhayr: Zuhair ibn al-Qayn al-Bajali
+jawn: John ibn Huwai, Jaun, Joun
+awsaja: Muslim ibn Awsajah al-Asadi, Abu Hajal
+burayr: Burair ibn Khudayr al-Hamdani
+abis: Abis ibn Abi Shabib al-Shakiri, Aabis
+saidh: Saeed ibn Abdullah al-Hanafi
+anas: Anas ibn al-Harith al-Kahili
+umayman: Baraka, Barakah
+halima: Halimah al-Sadiyya, Haleema
+musab: Mus'ab ibn Umair, Musab al-Khayr
+hisham: Hesham ibn al-Hakam, Abu Muhammad
+abdazim: Shah Abdul Azim, Sayyid al-Karim, Abdol Azim Hasani
+deputies: al-Nuwwab al-Arbaa, the Four Representatives

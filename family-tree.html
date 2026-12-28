@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Family tree | Ahsan al-Qasas</title>
+<title>Family tree | Adam to Mahdi</title>
 <meta name="description" content="Clickable family tree of the prophets and the Ahl al-Bayt with dates and burial places.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0b'/%3E%3Cpath d='M16 4l3.5 8.5L28 16l-8.5 3.5L16 28l-3.5-8.5L4 16l8.5-3.5z' fill='%23c9a24a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Marcellus&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=bcf5fb72">
+<link rel="stylesheet" href="css/style.css?v=cb375339">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="index.html">Ahsan al-Qasas</a><button class="burger" aria-expanded="false">Menu</button><nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="stories.html">Stories</a><a href="people.html">People</a><a href="family-tree.html" aria-current=page>Family tree</a><a href="sources.html">Sources</a></nav></div></header>
-<section class="dark" style="padding-block:40px 28px"><div class="wrap"><h1>Family tree</h1><p class="lead">Tap a name for dates, birthplace and burial place. Drag to move around. Gold marks a prophet or one of the Fourteen Infallibles.</p></div></section>
-<div class="treebar"><button class="chip" data-tree="ahlulbayt">Ahl al-Bayt</button><button class="chip" data-tree="prophets">Prophets</button><input type="search" id="find" placeholder="Find a name" aria-label="Find a name in the tree"><button class="chip" id="out" aria-label="Zoom out">−</button><button class="chip" id="in" aria-label="Zoom in">+</button><button class="chip" id="fit">Fit width</button></div>
-<div class="stage" tabindex="0" aria-label="Family tree, scrollable"><div class="tree"></div></div>
-<section class="dark" id="unplaced" hidden style="padding-top:36px"><div class="wrap"><h2>More prophets</h2><p class="lead">Their exact place in the family line is not settled in the sources used here.</p><div class="un"></div></div></section>
-<dialog aria-label="Profile"><button class="x" aria-label="Close">×</button><div class="ph"></div><div class="in"></div></dialog>
-<footer><div class="wrap"><div><a class="logo" href="index.html">Ahsan al-Qasas</a><p>The lives of the prophets, the Imams and their families, from Shia sources.</p><p class="key">(s) peace and blessings be upon him and his family. (a) peace be upon them. (aj) may Allah hasten his return. AH counts years from the Prophet's move to Medina in 622 CE, and BH counts the years before it.</p></div><nav aria-label="Footer"><a href="stories.html">Stories</a><a href="people.html">People</a><a href="family-tree.html">Family tree</a><a href="sources.html">Sources</a></nav></div></footer>
+<header class="top"><div class="wrap"><a class="logo" href="index.html">Adam to Mahdi</a><button class="burger" aria-expanded="false">Menu</button><nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="stories.html">Stories</a><a href="people.html">People</a><a href="family-tree.html" aria-current=page>Family tree</a><a href="fun-facts.html">Fun facts</a><a href="sources.html">Sources</a></nav></div></header>
+<section class="dark" style="padding-block:40px 30px"><div class="wrap"><h1>Family tree</h1><p class="lead">You see one person at a time, with their parents above and their children below. Click anyone to move to them. Gold names are prophets and the Fourteen Infallibles.</p>
+<div class="tstart"><button class="chip" data-start="adam">Adam</button><button class="chip" data-start="ibrahim">Ibrahim</button><button class="chip" data-start="musa">Musa</button><button class="chip" data-start="muhammad">Prophet Muhammad</button><button class="chip" data-start="ali">Imam Ali</button><button class="chip" data-start="husayn">Imam Husayn</button><button class="chip" data-start="mahdi">Imam al-Mahdi</button><input type="search" id="find" placeholder="Find a name" aria-label="Find a name in the tree"></div></div></section>
+<main class="tree2"><div class="wrap"><div id="hits" class="tset" role="status"></div><div id="line"></div><div id="focus" aria-live="polite"></div></div>
+<section class="pale"><div class="wrap"><h2>The whole family as a list</h2><p class="lead">Each step to the right is one generation down. Click a name to open it above, or an arrow to fold a branch.</p><div class="two"><div><h3>From Adam to the prophets</h3><div class="outline" id="all1"></div></div><div><h3>The family of Prophet Muhammad (s)</h3><div class="outline" id="all2"></div></div></div></div></section>
+<section><div class="wrap"><h2>Not placed on the line</h2><p class="lead">The sources used here do not settle exactly where these people join the family.</p><div class="tset" id="un"></div></div></section></main>
+<footer><div class="wrap"><div><a class="logo" href="index.html">Adam to Mahdi</a><p>The lives of the prophets, the Imams and their families, from Shia sources.</p><p class="key">(s) peace and blessings be upon him and his family. (a) peace be upon them. (aj) may Allah hasten his return. AH counts years from the Prophet's move to Medina in 622 CE, and BH counts the years before it.</p></div><nav aria-label="Footer"><a href="stories.html">Stories</a><a href="people.html">People</a><a href="family-tree.html">Family tree</a><a href="fun-facts.html">Fun facts</a><a href="sources.html">Sources</a></nav></div></footer>
 <script src="js/photos.js?v=b75d4ddf"></script>
-<script src="js/people.js?v=c4e53268"></script>
-<script src="js/more.js?v=e785a12d"></script>
-<script src="js/site.js?v=0202c1fe"></script>
-<script src="js/tree.js?v=9b485407"></script>
+<script src="js/people.js?v=284ddfa8"></script>
+<script src="js/more.js?v=33838881"></script>
+<script src="js/site.js?v=6f9b8750"></script>
+<script src="js/tree.js?v=1b7e022a"></script>
 </body>
 </html>

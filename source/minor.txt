@@ -17,7 +17,6 @@ yazid|Yazid|Son of Muawiya, the caliph who ordered the attack on Imam Husayn (a)
 ibnziyad|Ibn Ziyad|Yazid's governor in Kufa
 umarsad|Umar ibn Sad|Commander of Yazid's army at Karbala
 shimr|Shimr|A commander in Yazid's army
-hisham|Hisham ibn al-Hakam|A student famous for his skill in debate
 jabirh|Jabir ibn Hayyan|A student known as a founder of chemistry
 mansur|Al-Mansur|The caliph who had Imam al-Sadiq (a) poisoned
 harunr|Harun al-Rashid|The caliph who imprisoned Imam al-Kazim (a)
@@ -26,4 +25,11 @@ musakh|Musa ibn Khazraj|The man who hosted Sayyidah Masuma (a) in Qom
 yahyaa|Yahya ibn Aktham|The chief judge at the caliph's court
 mutasim|Al-Mutasim|The caliph who had Imam al-Jawad (a) poisoned
 mutawakkil|Al-Mutawakkil|The caliph who forced Imam al-Hadi (a) to Samarra
-deputies|The four deputies|The men who carried the Imam's letters for 69 years
+dakyanus|Decius|The king who claimed to be a god, also called Daqyanus
+abujahl|Abu Jahl|A leader of Mecca and a bitter enemy of the Prophet (s)
+hind|Hind|Wife of Abu Sufyan, the leader of Mecca's army
+wahshi|Wahshi|The slave who killed Hamza for his freedom
+najashi|The Negus|The Christian king of Abyssinia, called al-Najashi in Arabic
+uthmanaf|Uthman ibn Affan|The third man to rule after the Prophet (s)
+umayya|Umayya ibn Khalaf|The master who tortured Bilal
+yasir|Yasir|Father of Ammar, killed for his faith

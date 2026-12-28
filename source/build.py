@@ -8,7 +8,7 @@ IDS=set(re.findall(r'^(\w+):[PIF]\(',pj,re.M))
 NAMES=dict(re.findall(r"^(\w+):[PIF]\('((?:[^'\\]|\\.)*)'",pj,re.M)); TIT=dict(re.findall(r"^(\w+):[PIF]\('(?:[^'\\]|\\.)*','((?:[^'\\]|\\.)*)'",pj,re.M))
 NAMES={k:v.replace("\\'","'") for k,v in NAMES.items()}; TIT={k:v.replace("\\'","'") for k,v in TIT.items()}
 HB='https://al-islam.org/hayat-al-qulub-vol-1-stories-prophets-muhammad-baqir-majlisi/'
-HS=dict(adam='merits-adam-and-hawwa-eve-reasons',idris='account-idris',nuh='account-nuh',hud='circumstances-hud-and-his-people',salih='salih-his-she-camel-and-his-people',ibrahim='account-ibrahim-and-his-righteous-sons',lut='account-lut',yaqub='account-yaqub-and-yusuf',ayyub='account-ayyub',shuayb='prophet-shuayb',musa='account-musa-and-harun',ilyas='brief-sketch-ilyas-and-yusha',dhulkifl='account-dhulkifl',talut='account-ishmaeil-talut-and-jalut',dawud='account-dawud',sulayman='account-sulayman',zakariyya='account-zakariyya-and-yahya',maryam='account-maryam-mother-isa',isa='account-isa-ibn-maryam',yunus='account-yunus-ibn-matta-and-his')
+HS=dict(adam='merits-adam-and-hawwa-eve-reasons',idris='account-idris',nuh='account-nuh',hud='circumstances-hud-and-his-people',salih='salih-his-she-camel-and-his-people',ibrahim='account-ibrahim-and-his-righteous-sons',lut='account-lut',yaqub='account-yaqub-and-yusuf',ayyub='account-ayyub',luqman='account-luqman-and-his-words-wisdom',dhulqarnayn='account-dhul-qarnayn',cave='account-people-cave-and-inscription',uzayr='account-irmiya-jeremiah-daniel-and',shuayb='prophet-shuayb',musa='account-musa-and-harun',ilyas='brief-sketch-ilyas-and-yusha',dhulkifl='account-dhulkifl',talut='account-ishmaeil-talut-and-jalut',dawud='account-dawud',sulayman='account-sulayman',zakariyya='account-zakariyya-and-yahya',maryam='account-maryam-mother-isa',isa='account-isa-ibn-maryam',yunus='account-yunus-ibn-matta-and-his')
 FU='https://al-islam.org/print/book/export/html/14867'
 USED={}
 def wu(p): return 'https://en.wikishia.net/view/'+quote(p.replace(' ','_'),safe="%:/_().,-")
@@ -45,13 +45,13 @@ def ppl(t,me=''):
 def block(l,me):
     if l.startswith('>> '):
         p=[x.strip() for x in l[3:].split(' | ')]
-        if p[0]=='-': return f'<blockquote class="q"><p>{p[1]}</p><p class="by">{cite(p[2])}</p></blockquote>'
+        if p[0]=='-': return f'<blockquote class="q"><p>{p[1]}</p><p class="by">{ppl(cite(p[2]),me)}</p></blockquote>'
         s,v=map(int,p[0].split(':')); en=p[1] if p[1][0] in '“…' else p[1]
         ar=f'<p class="ar" lang="ar" dir="rtl">{QV[s,v]}</p>' if len(p)==2 else ''
         return f'<blockquote class="q">{ar}<p>{en}</p><p class="by">{a(f"https://quran.com/{s}/{v}",f"Quran {s}:{v}")}</p></blockquote>'
     return '<p>'+ppl(cite(l),me)+'</p>'
 TALES={}
-for f in ('prophets.txt','imams.txt'):
+for f in ('prophets.txt','imams.txt','more.txt'):
     for part in open(D+f).read().split('@@ ')[1:]:
         h,b=part.split('\n',1); i,sub,pic,cards,who=[x.strip() for x in h.split(' | ')]
         USED.clear(); arts=toc=''
@@ -76,5 +76,9 @@ for b in re.split(r'^(?=\w+(?: > \w+)?$)',open(D+'lives.txt').read(),flags=re.M)
     if up: LINK[i]=['story-'+up+'.html','In the story of '+NAMES[up]]
 for i,t in TALES.items():
     LINK[i]=[t['file'],'Read the full story']; SRC[i]=t['src']
+FACTS=[]
+for l in open(D+'funfacts.txt'):
+    if l.strip():
+        i,h,t=l.rstrip('\n').split('|',2)if '[' not in l else (lambda x:(x[0],x[1],x[2]))(l.rstrip('\n').split('|',2)); assert i in IDS,i; FACTS.append([i,h,cite(t)])
 print('missing',MISS,'| no alias',IDS-set(ALSO),'| no story',IDS-set(LIFE)-set(TALES))
-open(R+'js/more.js','w').write('// Made by the story builder: other names, short lives, links to stories, sources.\nconst ALSO='+json.dumps(ALSO,ensure_ascii=False)+';\nconst LIFE='+json.dumps(LIFE,ensure_ascii=False)+';\nconst STORY='+json.dumps(LINK,ensure_ascii=False)+';\nconst SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
+open(R+'js/more.js','w').write('// Made by the story builder: other names, short lives, links to stories, sources.\nconst ALSO='+json.dumps(ALSO,ensure_ascii=False)+';\nconst LIFE='+json.dumps(LIFE,ensure_ascii=False)+';\nconst STORY='+json.dumps(LINK,ensure_ascii=False)+';\nconst FACTS='+json.dumps(FACTS,ensure_ascii=False)+';\nconst SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')

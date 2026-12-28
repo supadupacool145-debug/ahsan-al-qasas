@@ -69,3 +69,21 @@ dialog{border:1px solid var(--gold);background:var(--black);color:#fff;width:min
 @media(max-width:860px){.cast dl div{grid-template-columns:1fr;gap:0}.cast{padding:22px 20px}.shead .feature{gap:24px}}
 @media(max-width:860px){.src{white-space:normal}}
 .shead figcaption{color:#cfc8b6}.shead figcaption a{color:var(--gold)}
+
+/* facts note, fun facts, new family tree */
+.glance{background:var(--pale);border-top:3px solid var(--gold);padding:24px 28px;margin-bottom:28px}.glance h2{font-size:24px;margin:0 0 10px}.glance .facts{font-size:17px;border-top:0}.facts div{grid-template-columns:140px 1fr}.glance .facts div:last-child{border:0}
+.btn.alt{background:none;color:var(--ink)!important}.btn.alt:hover{background:#c9a24a22}
+.factgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}.fact{border:1px solid var(--line);border-top:3px solid var(--gold);background:#fff;padding:22px 24px;display:flex;flex-direction:column}.fact h3{font-size:23px;margin-bottom:8px}.fact p{margin:0 0 12px}.fact p:last-child{margin:auto 0 0}.more{font-weight:600}#dyk .fact{max-width:720px;min-height:210px;font-size:19px}
+.tstart{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.tstart input{flex:1 1 220px;max-width:320px}
+.tree2>.wrap{padding-block:34px 60px}.tset{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}#hits:not(:empty){margin-bottom:28px;padding:18px;background:var(--pale)}
+.tn{width:190px;text-align:left;font:16px/1.35 "Source Sans 3",sans-serif;background:#fff;color:var(--ink);border:1px solid #cdbf98;padding:12px 14px;cursor:pointer}.tn b{display:block;font-size:18px}.tn span{color:var(--soft);font-size:15px}.tn:hover,.tn:focus-visible{border-color:var(--gold);background:var(--pale)}.tn.gold{background:var(--black);color:var(--gold);border-color:var(--black)}.tn.gold span{color:#d8d0bd}.tn.gold:hover{background:#26231c}
+.trow{position:relative;text-align:center;padding-bottom:34px}.trow h3{font:600 16px "Source Sans 3",sans-serif;color:var(--soft);margin-bottom:10px}.trow::after{content:"";position:absolute;left:50%;bottom:0;height:26px;border-left:2px solid var(--gold)}#focus>.tmid~.trow{padding:34px 0 0}#focus>.tmid~.trow::after{bottom:auto;top:4px}
+.tsib{margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}.tsib .trow{padding:0}.tsib .trow::after{display:none}
+.tmain{display:grid;grid-template-columns:260px 1fr;max-width:860px;margin:auto;border:2px solid var(--gold);background:#fff}.tface{background:var(--black);display:grid;align-items:center}.tface img{width:100%;height:100%;object-fit:cover}.tface .nopic{aspect-ratio:auto}.tmain>div:last-child{padding:24px 28px 28px}.tmain h2{font-size:32px}.tmain p{margin:4px 0 14px;color:var(--soft)}.tmain .btn{margin-top:18px}
+#line{margin-bottom:34px;text-align:center}#line h3{font:600 16px "Source Sans 3",sans-serif;color:var(--soft)}#line p{margin:8px auto 0;max-width:900px;line-height:2}#line button,.ln{font:inherit;background:none;border:0;padding:3px 4px;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}#line i{color:var(--soft);font-style:normal;margin:0 4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:28px}.outline{overflow-x:auto;padding-bottom:10px}.outline ul{list-style:none;margin:0;padding:0 0 0 14px;border-left:1px solid #cdbf98}.outline>ul{border:0;padding:0}.outline li{padding:2px 0;white-space:nowrap}.outline li.leaf{padding-left:20px}.outline summary{cursor:pointer}.outline em{color:var(--soft);font-size:15px;font-style:normal}.outline span{color:var(--soft)}.ln.gold{font-weight:600;color:var(--deep)}
+@media(max-width:860px){.two,.tmain{grid-template-columns:1fr}.tface{height:170px}.tn{width:calc(50% - 6px)}.facts div{grid-template-columns:112px 1fr}.glance{padding:20px}.tstart input{max-width:none;flex-basis:100%}.outline ul{padding-left:9px}}
+
+button.btn{font:600 18px "Source Sans 3",sans-serif;cursor:pointer}#dyk{margin-top:18px}.tstart .chip[aria-pressed=true]{border-color:var(--gold)}
+.tmain .facts{font-size:16px}.tmain .facts div{padding:6px 0;grid-template-columns:120px 1fr}.tface{overflow:hidden}.tface img{min-height:100%}
+@media(max-width:860px){.tface{height:auto}.tface img{height:180px;min-height:0}.tface .nopic{height:150px}}

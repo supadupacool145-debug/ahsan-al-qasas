@@ -1,20 +1,33 @@
-// The clickable family tree.
-{const stage=$('.stage'),box=$('.tree'),dlg=$('dialog');let cur='ahlulbayt',zoom=1;
-const node=i=>`<button class="pn${PEOPLE[i].c==='infallible'||PEOPLE[i].c==='prophet'?' inf':''}" data-id="${i}">${PEOPLE[i].n.replace('Prophet ','').replace('Sayyidah ','')}</button>`;
-const branch=([raw,s=[],c=[]])=>{const gap=raw[0]==='~',i=raw.replace('~','');return `<li class="${gap?'gap':''}">${gap?'<span class="gapn">many generations</span>':''}<div class="couple">${node(i)}${s.map(node).join('')}</div>${c.length?`<button class="fold" aria-expanded="true" aria-label="Hide or show the children of ${PEOPLE[i].n}">−</button><ul>${c.map(branch).join('')}</ul>`:''}</li>`};
-const setZoom=z=>{zoom=Math.min(1.5,Math.max(.2,z));box.style.zoom=zoom};
-const centre=el=>{const a=el.getBoundingClientRect(),b=stage.getBoundingClientRect();stage.scrollLeft+=a.left-b.left-b.width/2+a.width/2;stage.scrollTop+=a.top-b.top-b.height/3};
-const draw=k=>{cur=k;box.innerHTML='<ul>'+branch(TREES[k])+'</ul>';document.querySelectorAll('[data-tree]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tree===k));$('#unplaced').hidden=k!=='prophets';stage.scrollTop=0;centre(box.querySelector('.pn'));stage.scrollTop=0};
-const open=id=>{const o=PEOPLE[id];$('.in',dlg).innerHTML=`<h2>${o.n}</h2><p class="t">${o.t}</p>${o.x?`<p>${o.x}</p>`:''}${facts(id,1)}<p style="margin-top:22px"><a class="btn" href="${LIFE[id]?url(id):STORY[id][0]}">${LIFE[id]?'Read their story':'Read the full story'}</a></p>`;$('.ph',dlg).innerHTML=face(id);if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
-document.addEventListener('click',e=>{const p=e.target.closest('.pn'),l=e.target.closest('dialog [data-id]'),f=e.target.closest('.fold');
- if(l){e.preventDefault();open(l.dataset.id)}else if(p){if(!moved)open(p.dataset.id)}else if(f){const u=f.nextElementSibling;u.hidden=!u.hidden;u.style.display=u.hidden?'none':'';f.textContent=u.hidden?'+':'−';f.setAttribute('aria-expanded',!u.hidden)}else if(e.target===dlg||e.target.closest('.x'))dlg.close()});
-document.querySelectorAll('[data-tree]').forEach(b=>b.onclick=()=>draw(b.dataset.tree));
-$('#in').onclick=()=>setZoom(zoom+.15);$('#out').onclick=()=>setZoom(zoom-.15);$('#fit').onclick=()=>{setZoom(1);setZoom(stage.clientWidth/box.scrollWidth);stage.scrollTop=0};
-$('#find').oninput=e=>{const v=e.target.value.trim().toLowerCase();box.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));if(v.length<2)return;
- const look=()=>[...box.querySelectorAll('.pn')].filter(x=>(PEOPLE[x.dataset.id].n+' '+ALSO[x.dataset.id]).toLowerCase().includes(v));let h=look();if(!h.length){const other=cur==='prophets'?'ahlulbayt':'prophets',was=cur;draw(other);h=look();if(!h.length)draw(was)}
- h.forEach(x=>{x.classList.add('hit');for(let u=x.closest('ul');u;u=u.parentElement.closest('ul'))if(u.hidden)u.previousElementSibling.click()});if(h[0])centre(h[0])};
-let down=null,moved=false;stage.onpointerdown=e=>{if(e.pointerType!=='mouse')return;moved=false;down=[e.clientX,e.clientY,stage.scrollLeft,stage.scrollTop]};
-addEventListener('pointermove',e=>{if(!down)return;const x=e.clientX-down[0],y=e.clientY-down[1];if(Math.hypot(x,y)>5){moved=true;stage.classList.add('drag');stage.scrollLeft=down[2]-x;stage.scrollTop=down[3]-y}});
-addEventListener('pointerup',()=>{down=null;stage.classList.remove('drag');setTimeout(()=>moved=false)});
-$('#unplaced .un').innerHTML=UNPLACED.map(node).join('');
-draw(location.hash==='#prophets'?'prophets':'ahlulbayt')}
+// Family tree: one person at a time. Parents above, children below. Click anyone to move to them.
+{const UP={},SPINE=[];
+const walk=([raw,s=[],c=[]],up)=>{const gap=raw[0]==='~',i=raw.replace('~','');if(up&&!UP[i])UP[i]=[up,gap];c.forEach(x=>walk(x,i))};
+walk(TREES.prophets);walk(TREES.ahlulbayt);delete UP.muhammad;UP.hashim=['ismail',true];
+const first=n=>PEOPLE[n].n.replace('Prophet ','').replace('Sayyidah ','');
+const gold=i=>['prophet','infallible'].includes(PEOPLE[i].c)?' gold':'';
+const node=(i,note)=>`<button class="tn${gold(i)}" data-id="${i}"><b>${first(i)}</b><span>${note||PEOPLE[i].t}</span></button>`;
+const linked=i=>{const o=PEOPLE[i];return !!(UP[i]||o.f||o.m||(o.s||[]).length||kids(i).length||i==='adam')};
+// children by blood, plus later descendants reached through a gap
+const under=i=>{const k=kids(i),l=Object.keys(UP).filter(x=>UP[x][0]===i&&UP[x][1]&&!k.includes(x));return[k,l]};
+const lineOf=i=>{const L=[i];let g=[];for(let n=0;n<80;n++){const o=PEOPLE[L[0]],u=o.f?[o.f,false]:UP[L[0]]||(o.m?[o.m,false]:null);if(!u||L.includes(u[0]))break;g.unshift(u[1]);L.unshift(u[0])}return[L,g]};
+const row=(t,h)=>h?`<div class="trow"><h3>${t}</h3><div class="tset">${h}</div></div>`:'';
+const show=(id,push)=>{const o=PEOPLE[id],[k,later]=under(id),u=UP[id],sib=[...new Set([...(o.f?kids(o.f):[]),...(o.m?kids(o.m):[])])].filter(x=>x!==id);
+ const [L,g]=lineOf(id);
+ $('#line').innerHTML=L.length>1?`<h3>The line that leads to ${first(id)}</h3><p>`+L.map((x,n)=>(n?`<i>${g[n-1]?'… many generations …':'›'}</i>`:'')+(x===id?`<b>${first(x)}</b>`:`<button data-id="${x}">${first(x)}</button>`)).join(' ')+'</p>':'';
+ const par=[o.f&&node(o.f,'Father'),o.m&&node(o.m,'Mother')].filter(Boolean).join('')||(u?node(u[0],u[1]?'Ancestor, many generations earlier':'Parent'):'');
+ $('#focus').innerHTML=row('Parents',par).replace('<h3>Parents</h3>',par&&!o.f&&!o.m&&u&&u[1]?'<h3>Ancestor</h3>':'<h3>Parents</h3>')+
+ `<div class="tmid"><article class="tmain"><div class="tface">${face(id)}</div><div><h2>${o.n}</h2><p>${o.t}</p>${facts(id,1,1)}<a class="btn" href="${STORY[id]&&STORY[id][0]==='story-'+id+'.html'?STORY[id][0]:url(id)}">Read their story</a></div></article></div>`+
+ row(o.g==='f'?'Husband':'Married to',(o.s||[]).map(x=>node(x)).join(''))+row('Children',k.map(x=>node(x)).join(''))+row('Later descendants, many generations on',later.map(x=>node(x)).join(''))+(sib.length?`<div class="tsib">${row('Brothers and sisters',sib.map(x=>node(x)).join(''))}</div>`:'');
+ document.querySelectorAll('[data-start]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.start===id));
+ if(push){history.pushState(null,'','#'+id);const y=$('#focus').getBoundingClientRect().top+scrollY-90;if(scrollY>y)scrollTo({top:y})}};
+document.addEventListener('click',e=>{const b=e.target.closest('main [data-id]')||e.target.closest('[data-start]');if(!b)return;e.preventDefault();show(b.dataset.id||b.dataset.start,true)});
+const fromHash=()=>{const h=location.hash.slice(1);show(PEOPLE[h]?h:'muhammad')};addEventListener('popstate',fromHash);
+const all=Object.keys(PEOPLE).filter(linked);
+$('#find').oninput=e=>{const v=e.target.value.trim().toLowerCase(),h=v.length<2?[]:all.filter(i=>(PEOPLE[i].n+' '+ALSO[i]).toLowerCase().includes(v)).slice(0,8);
+ $('#hits').innerHTML=v.length<2?'':h.length?h.map(i=>node(i)).join(''):'<p>No one in the family tree has that name. Try the People page.</p>'};
+$('#hits').onclick=()=>{$('#find').value='';setTimeout(()=>$('#hits').innerHTML='')};
+// the whole family as an indented list
+const branch=([raw,s=[],c=[]],d)=>{const gap=raw[0]==='~',i=raw.replace('~',''),h=`${gap?'<em>many generations later</em> ':''}<button class="ln${gold(i)}" data-id="${i}">${first(i)}</button>${s.length?` <span>with ${s.map(x=>`<button class="ln" data-id="${x}">${first(x)}</button>`).join(', ')}</span>`:''}`;
+ return c.length?`<li><details open><summary>${h}</summary><ul>${c.map(x=>branch(x)).join('')}</ul></details></li>`:`<li class="leaf">${h}</li>`};
+$('#all1').innerHTML='<ul>'+branch(TREES.prophets)+'</ul>';$('#all2').innerHTML='<ul>'+branch(TREES.ahlulbayt)+'</ul>';
+$('#un').innerHTML=UNPLACED.map(i=>node(i)).join('');
+fromHash()}

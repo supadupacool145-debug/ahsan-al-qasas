@@ -9,12 +9,15 @@ const why=id=>WHY[id]||'Resting place';
 const kids=id=>Object.keys(PEOPLE).filter(k=>PEOPLE[k].f===id||PEOPLE[k].m===id);
 const links=(ids,tree)=>ids.filter(Boolean).map(i=>`<a href="${url(i)}"${tree?` data-id="${i}"`:''}>${PEOPLE[i].n}</a>`).join(', ');
 const scard=id=>`<a class="card" href="story-${id}.html">${face(id)}<div><h3>${PEOPLE[id].n}</h3><p>${PEOPLE[id].t}</p></div></a>`;
-const facts=(id,tree)=>{const o=PEOPLE[id],r=[['Also known as',ALSO[id]],['Born',o.b],['Birthplace',o.bp],['Died',o.d],['Place',o.dp],['Buried',o.r],['Father',links([o.f],tree)],['Mother',links([o.m],tree)],[o.g==='f'?'Husband':'Married',links(o.s||[],tree)],['Children',links(kids(id),tree)]].filter(x=>x[1]);
- return `<dl class="facts">${r.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`};
+// Facts note. The first rows are always shown, so every page starts the same way.
+const facts=(id,tree,short)=>{const o=PEOPLE[id],nk='Not known',alive=/^(Alive|He did not die)/.test(o.d||'');let r=[['Also known as',ALSO[id]],['Born',o.b||nk],['Birthplace',o.bp||nk],['Died',o.d||nk],['Place of death',alive?'':o.dp||nk],['Age',AGE[id]||nk],['Buried',alive?'':o.r||nk]];
+ if(short)r=r.filter(x=>x[1]!==nk);else r.push(['Father',links([o.f],tree)],['Mother',links([o.m],tree)],[o.g==='f'?'Husband':'Married to',links(o.s||[],tree)],['Children',links(kids(id),tree)]);
+ return `<dl class="facts">${r.filter(x=>x[1]).map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`};
+const fact=([i,h,t])=>`<article class="fact"><h3>${h}</h3><p>${t}</p><p><a class="more" href="${STORY[i][0]==='story-'+i+'.html'?STORY[i][0]:url(i)}">Read about ${PEOPLE[i].n}</a></p></article>`;
+document.querySelectorAll('[data-facts]').forEach(e=>e.innerHTML='<h2>At a glance</h2>'+facts(e.dataset.facts));
 document.querySelectorAll('[data-pic]').forEach(e=>{const id=e.dataset.pic;e.insertAdjacentHTML('afterbegin',pic(id,e.classList.contains('hero')));if(e.tagName==='FIGURE')e.insertAdjacentHTML('beforeend',`<figcaption>${credit(id)}</figcaption>`)});
 document.querySelectorAll('[data-stories]').forEach(e=>e.innerHTML=e.dataset.stories.split(' ').map(scard).join(''));
 document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=AR[e.dataset.ar]);
-document.querySelectorAll('[data-also]').forEach(e=>e.innerHTML='<b>Also known as</b> '+ALSO[e.dataset.also]);
 document.querySelectorAll('[data-cards]').forEach(e=>e.innerHTML=e.dataset.cards.split(' ').map(card).join(''));
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const d=document.createElement('span');d.className='nopic';d.style.fontSize='18px';d.textContent=e.target.alt;if(e.target.parentNode.classList.contains('hero'))e.target.remove();else e.target.replaceWith(d)}},true);
 $('.burger').onclick=e=>{const o=$('.menu').classList.toggle('open');e.target.setAttribute('aria-expanded',o)};
