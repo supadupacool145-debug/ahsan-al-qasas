@@ -1,0 +1,66 @@
+Muharram
+2 | Imam Husayn (a) is stopped at Karbala | husayn | s
+7 | Water is cut off from the tents | abbas | s
+10 | Ashura | ~ashura | s
+25 | Martyrdom of Imam al-Sajjad (a) | sajjad | s
+Safar
+7 | Birth of Imam al-Kazim (a) | kazim | j
+20 | Arbaeen | ~arbaeen | s
+28 | Death of Prophet Muhammad (s) | muhammad | s
+28 | Martyrdom of Imam Hasan (a) | hasan | s
+29 | Martyrdom of Imam al-Rida (a) | rida | s
+Rabi al-Awwal
+1 | The night in the Prophet's bed | ~hijra | n
+8 | Martyrdom of Imam al-Askari (a) | askari | s
+17 | Birth of Prophet Muhammad (s) | muhammad | j
+17 | Birth of Imam al-Sadiq (a) | sadiq | j
+Rabi al-Thani
+8 | Birth of Imam al-Askari (a) | askari | j
+10 | Death of Sayyidah Masuma (a) | masuma | s
+Jumada al-Awwal
+5 | Birth of Sayyidah Zaynab (a) | zaynab | j
+13 | Fatimiyya, first date | ~fatimiyya | s
+Jumada al-Thani
+3 | Martyrdom of Sayyidah Fatima (a) | ~fatimiyya | s
+13 | Death of Umm al-Banin (a) | ummbanin | s
+20 | Birth of Sayyidah Fatima (a) | fatima | j
+Rajab
+1 | Birth of Imam al-Baqir (a) | baqir | j
+3 | Martyrdom of Imam al-Hadi (a) | hadi | s
+10 | Birth of Imam al-Jawad (a) | jawad | j
+13 | Birth of Imam Ali (a) | ali | j
+15 | Death of Sayyidah Zaynab (a) | zaynab | s
+25 | Martyrdom of Imam al-Kazim (a) | kazim | s
+26 | Death of Abu Talib (a) | abutalib | s
+27 | The first revelation (Mabath) | ~mabath | j
+28 | Imam Husayn (a) leaves Medina | husayn | s
+Shaban
+3 | Birth of Imam Husayn (a) | husayn | j
+4 | Birth of Al-Abbas (a) | abbas | j
+5 | Birth of Imam al-Sajjad (a) | sajjad | j
+11 | Birth of Ali al-Akbar (a) | akbar | j
+15 | Birth of Imam al-Mahdi (aj) | ~shaban | j
+Ramadan
+10 | Death of Sayyidah Khadija (a) | khadija | s
+15 | Birth of Imam Hasan (a) | hasan | j
+17 | The Battle of Badr | ~badr | n
+19 | Imam Ali (a) is struck. First night of Qadr. | ~qadr | s
+20 | The Conquest of Mecca | ~mecca | j
+21 | Martyrdom of Imam Ali (a). Second night of Qadr. | ali | s
+23 | Third night of Qadr, the most likely | ~qadr | n
+Shawwal
+1 | Eid al-Fitr | ~eidfitr | j
+7 | The Battle of Uhud | ~uhud | s
+8 | The destruction of al-Baqi | ~baqi | s
+25 | Martyrdom of Imam al-Sadiq (a) | sadiq | s
+Dhu al-Qada
+1 | Birth of Sayyidah Masuma (a) | masuma | j
+11 | Birth of Imam al-Rida (a) | rida | j
+29 | Martyrdom of Imam al-Jawad (a) | jawad | s
+Dhu al-Hijja
+7 | Martyrdom of Imam al-Baqir (a) | baqir | s
+9 | Martyrdom of Muslim ibn Aqil | muslim | s
+10 | Eid al-Adha | ~eidadha | j
+15 | Birth of Imam al-Hadi (a) | hadi | j
+18 | Eid al-Ghadir | ~ghadir | j
+24 | The Mubahala | ~mubahala | j

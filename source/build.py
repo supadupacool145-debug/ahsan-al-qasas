@@ -23,12 +23,11 @@ def cite(t):
         if k=='H': return a(HB+HS[v],'Hayat al-Qulub 1')
         if k=='C': return a('https://al-islam.org/enlightening-commentary-light-holy-quran-vol-7/section-2-yusuf-suffers-treatment-his-brothers','Enlightening Commentary 7')
         if k=='F': return a(FU,'Al-Islam.org: The Fourteen Infallibles')
-        if k=='B': USED['B'+v]=v; return f'<span class="src">Student book, Grade {v}</span>'
         p,l=v.rsplit('|',1)
         if k=='W': return a(wu(p),l)
         if k=='A': return a('https://al-islam.org/'+p,l)
         if k=='X': return a(p,l)
-    t=re.sub(r'\[(Q|H|C|F|B|W|A|X)(?: ((?:[^\[\]])*))?\]',f,t)
+    t=re.sub(r'\[(Q|H|C|F|W|A|X)(?: ((?:[^\[\]])*))?\]',f,t)
     assert not re.search(r'\[[A-Z] ',t),t
     return t
 MIN={}
@@ -64,6 +63,17 @@ for f in ('prophets.txt','imams.txt','more.txt'):
             else: w+=f'<div><dt>{MIN[x][0]}</dt><dd>{MIN[x][1]}</dd></div>'
         for x in cards.split(): assert x in IDS,x
         TALES[i]=dict(sub=sub,pic=pic if pic!='-' else None,cards=cards,who=w,arts=arts,toc=toc,file=f'story-{i}.html',src=[[t,u] for u,t in USED.items() if u.startswith('http')and 'quran.com' not in u])
+EVENTS={}; PE={}
+for part in open(D+'events.txt').read().split('@@ ')[1:]:
+    h,b=part.split('\n',1); i,t,g,sub,pic,who=[x.strip() for x in h.split(' | ')]
+    USED.clear(); arts=toc=''; info=[l[2:].split(' | ',1) for l in b.split('\n') if l.startswith('! ')]
+    for n,c in enumerate(re.split(r'^## ',b,flags=re.M)[1:],1):
+        ct,ls=c.split('\n',1); arts+=f'<article id="c{n}"><h2>{ct}</h2>\n'+'\n'.join(block(l,'') for l in ls.split('\n') if l.strip())+'</article>\n'; toc+=f'<a href="#c{n}">{ct}</a>'
+    w=''
+    for x in who.split():
+        if x in IDS: w+=f'<div><dt><a href="person.html?id={x}">{NAMES[x]}</a></dt><dd>{TIT[x]}</dd></div>'; PE.setdefault(x,[]).append(i)
+        else: w+=f'<div><dt>{MIN[x][0]}</dt><dd>{MIN[x][1]}</dd></div>'
+    EVENTS[i]=dict(t=t,g=g,sub=sub,pic=pic if pic!='-' else None,who=w,cards=[x for x in who.split() if x in IDS][:8],arts=arts,toc=toc,info=info,file=f'event-{i}.html')
 ALSO={}
 for l in open(D+'alias.txt'):
     if l.strip(): i,v=l.strip().split(': ',1); assert i in IDS,i; ALSO[i]=v
@@ -72,7 +82,7 @@ for b in re.split(r'^(?=\w+(?: > \w+)?$)',open(D+'lives.txt').read(),flags=re.M)
     if not b.strip(): continue
     h,t=b.split('\n',1); i,_,up=h.partition(' > '); assert i in IDS,i; assert not up or up in TALES,up
     USED.clear(); LIFE[i]=''.join(block(l,i) for l in t.split('\n') if l.strip())
-    SRC[i]=[['Student book, Grade '+u[1:],''] if u.startswith('B') else [t,u] for u,t in USED.items()]
+    SRC[i]=[[t,u] for u,t in USED.items()]
     if up: LINK[i]=['story-'+up+'.html','In the story of '+NAMES[up]]
 for i,t in TALES.items():
     LINK[i]=[t['file'],'Read the full story']; SRC[i]=t['src']
@@ -81,4 +91,4 @@ for l in open(D+'funfacts.txt'):
     if l.strip():
         i,h,t=l.rstrip('\n').split('|',2)if '[' not in l else (lambda x:(x[0],x[1],x[2]))(l.rstrip('\n').split('|',2)); assert i in IDS,i; FACTS.append([i,h,cite(t)])
 print('missing',MISS,'| no alias',IDS-set(ALSO),'| no story',IDS-set(LIFE)-set(TALES))
-open(R+'js/more.js','w').write('// Made by the story builder: other names, short lives, links to stories, sources.\nconst ALSO='+json.dumps(ALSO,ensure_ascii=False)+';\nconst LIFE='+json.dumps(LIFE,ensure_ascii=False)+';\nconst STORY='+json.dumps(LINK,ensure_ascii=False)+';\nconst FACTS='+json.dumps(FACTS,ensure_ascii=False)+';\nconst SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
+open(R+'js/more.js','w').write('// Made by the story builder: other names, short lives, links to stories, sources.\nconst ALSO='+json.dumps(ALSO,ensure_ascii=False)+';\nconst LIFE='+json.dumps(LIFE,ensure_ascii=False)+';\nconst STORY='+json.dumps(LINK,ensure_ascii=False)+';\nconst FACTS='+json.dumps(FACTS,ensure_ascii=False)+';\nconst EV='+json.dumps({k:[v['t'],v['file']] for k,v in EVENTS.items()},ensure_ascii=False)+';\nconst PEV='+json.dumps(PE)+';\nconst SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
