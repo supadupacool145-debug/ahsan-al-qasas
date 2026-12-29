@@ -25,3 +25,12 @@ document.querySelectorAll('[data-cards]').forEach(e=>e.innerHTML=e.dataset.cards
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const d=document.createElement('span');d.className='nopic';d.style.fontSize='18px';d.textContent=e.target.alt;if(e.target.parentNode.classList.contains('hero'))e.target.remove();else e.target.replaceWith(d)}},true);
 document.querySelectorAll('[data-img]').forEach(e=>{e.outerHTML=pic(e.dataset.img)});
 if($('.burger'))$('.burger').onclick=e=>{const o=$('.menu').classList.toggle('open');e.target.setAttribute('aria-expanded',o)};
+
+// Dark mode: a round button on every page. The choice is remembered in this browser.
+{const root=document.documentElement,b=document.createElement('button');b.className='theme';b.type='button';
+const MOON='<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',SUN='<circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>';
+const set=d=>{if(d)root.dataset.theme='dark';else delete root.dataset.theme;const t=d?'Switch to light mode':'Switch to dark mode';b.title=t;b.setAttribute('aria-label',t);b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(d?SUN:MOON)+'</svg>'};
+const saved=()=>{try{return localStorage.theme==='dark'}catch(e){return root.dataset.theme==='dark'}};
+b.onclick=()=>{const d=root.dataset.theme!=='dark';set(d);try{localStorage.theme=d?'dark':'light'}catch(e){}};
+set(saved());document.body.append(b);
+addEventListener('storage',()=>set(saved()));addEventListener('pageshow',e=>{if(e.persisted)set(saved())})}
