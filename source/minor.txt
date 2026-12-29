@@ -1,5 +1,5 @@
 azar|Azar|The uncle who raised Ibrahim (a), an idol worshipper
-namrud|Namrud|A king of Babylon who claimed to be a god
+namrud|Namrud|A king of Babylon, in today's Iraq, who claimed to be a god
 zulaykha|Zulaykha|The wife of the Aziz
 aziz|The Aziz|A high minister of Egypt who bought Yusuf (a)
 rahma|Rahma|The loyal wife of Ayyub (a)
@@ -27,7 +27,7 @@ dakyanus|Decius|The king who claimed to be a god, also called Daqyanus
 abujahl|Abu Jahl|A leader of Mecca and a bitter enemy of the Prophet (s)
 hind|Hind|Wife of Abu Sufyan, the leader of Mecca's army
 wahshi|Wahshi|The slave who killed Hamza for his freedom
-najashi|The Negus|The Christian king of Abyssinia, called al-Najashi in Arabic
+najashi|The Negus|The Christian king of Abyssinia (today's Ethiopia and Eritrea), called al-Najashi in Arabic
 uthmanaf|Uthman ibn Affan|The third man to rule after the Prophet (s)
 umayya|Umayya ibn Khalaf|The master who tortured Bilal
 yasir|Yasir|Father of Ammar, killed for his faith

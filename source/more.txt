@@ -1,7 +1,7 @@
 @@ idris | The first teacher, who wrote with a pen and sewed clothes | - | idris adam shith nuh | idris shith nuh
 ## A teacher for everyone
 Idris (a) lived between {adam|Prophet Adam (a)} and {nuh|Prophet Nuh (a)}. Many scholars identify him with Enoch in the Bible. He was a descendant of {shith|Shith}, the son of Adam. [W Idris_(a)|WikiShia]
-He taught people things nobody had known before. He was the first to write with a pen and the first to sew clothes. People had covered themselves with leaves until then. He also taught them to weigh and measure. [H idris]
+He taught people things nobody had known before. He was the first to write with a pen and the first to sew clothes. Until then people had covered themselves with animal skins. He also taught them to weigh and measure. [H idris] [W Idris_(a)|WikiShia]
 {sadiq|Imam al-Sadiq (a)}, the 6th Imam, said that his name comes from the Arabic word for a lesson, because he taught so much from the books of Allah. [H idris]
 ## The stolen garden
 A cruel king saw a green piece of land and wanted it. The owner was a good believer. He said that his family needed it, and he would not sell. [H idris]
@@ -71,7 +71,7 @@ Shia narrations add more of his advice. Make a thousand friends, and do not make
 ## A king who served Allah
 People in Mecca asked {muhammad|Prophet Muhammad (s)} about a man who had travelled the whole earth. Allah answered with this story. [Q 18:83]
 Dhul-Qarnayn was a good king. {baqir|Imam al-Baqir (a)}, the 5th Imam, said that he was not a prophet. He loved Allah, and Allah loved him. His real name is given as Ayyash. [H dhulqarnayn]
-His title means “the one with two horns”, or two sides. In the best known explanation, his people struck him on both sides of his head because he called them to Allah. Each time Allah brought him back. [H dhulqarnayn]
+His title means “the one with two horns”. The Arabic word for horn also means a side of the head. In the best known explanation, his people struck him on one side of the head because he called them to Allah, and he died. Allah brought him back to life. He called them again, and they struck him on the other side, and Allah brought him back once more. [H dhulqarnayn]
 ## West and east
 Allah gave him power and a way to reach everything. He travelled to the far west and found a people there. Allah let him choose how to treat them. He said he would punish those who did wrong and be kind to those who believed. [Q 18:84-88]
 Then he travelled to the far east and found people who had no shelter from the sun. [Q 18:89-90]
@@ -82,7 +82,7 @@ He asked for blocks of iron and filled the gap between the mountains. He had the
 He did not boast. He said that it was a mercy from his Lord, and that one day Allah would bring it down. [Q 18:98]
 @@ cave | Young believers who slept for 309 years | - | cave isa | cave dakyanus
 ## They would not bow
-A king named {dakyanus|Decius} ruled the city of Ephesus. He claimed to be a god and killed anyone who would not worship him. [H cave]
+A king named {dakyanus|Decius} ruled the city of Ephesus. Its ruins are near the town of Selçuk in the west of today's Turkey. He claimed to be a god and killed anyone who would not worship him. [H cave]
 A small group of men in his own palace believed in the one God. They kept it secret at first. In one narration, one of them noticed that the king got frightened. He thought that a real god would never be afraid. [H cave]
 >> 18:14 | We made their hearts strong when they stood up and said, “Our Lord is the Lord of the heavens and the earth. We will never call on any god besides Him.” | start
 They left their homes, their jobs and their money, and walked away. A dog followed them and would not leave. [H cave]
@@ -105,7 +105,7 @@ He was told it had been a hundred years. His food and drink had not gone bad. Hi
 In front of his eyes, the bones rose up, joined together and were covered with flesh. [Q 2:259]
 >> 2:259 | When it became clear to him, he said, “I know that Allah has power over everything.” | end
 ## Home again
-In one narration, he had a twin brother who had stayed at home. When they met again, one was 50 years old and the other was 150. [H uzayr]
+In one narration, he had a twin brother who had stayed at home. When they met again, Uzayr was still 50 years old, because he had not aged during the hundred years. His twin was 150. [H uzayr]
 Some people later called Uzayr the son of God. The Quran says that this is false. Allah has no son. [Q 9:30]
 @@ abutalib | He gave up everything to protect the Prophet | mualla | abutalib muhammad fatimaasad ali jafart aqil khadija | abutalib abdmuttalib muhammad fatimaasad ali jafart
 ## The orphan he took home
@@ -127,7 +127,7 @@ Hamza was the son of {abdmuttalib|Abd al-Muttalib} and an uncle of {muhammad|Pro
 ## One blow with a bow
 One day {abujahl|Abu Jahl}, a leader of Mecca, insulted the Prophet near the hill of Safa. A servant woman saw it and told Hamza when he came back from hunting. [W Hamza_b._Abd_al-Muttalib|WikiShia]
 He walked straight to the mosque and hit Abu Jahl on the head with his bow in front of everyone. Then he said that he was a Muslim too. [W Hamza_b._Abd_al-Muttalib|WikiShia]
-After that, the enemies of the Prophet were more careful. They called Hamza “the lion of Allah”.
+After that, the enemies of the Prophet were more careful, because they knew Hamza would defend him. Hamza became known as “the lion of Allah”.
 ## Badr
 In 2 AH the army of Mecca met the Muslims at Badr. Three of its best fighters came forward and called for a match. The Prophet sent Hamza, {ali|Ali (a)} and their relative Ubayda. The Muslims won that day. [W Hamza_b._Abd_al-Muttalib|WikiShia]
 ## Uhud
@@ -140,7 +140,7 @@ The Prophet prayed over him again and again, once with each of the other martyrs
 @@ jafart | He won over a king with the story of Maryam | - | jafart asma abdullahj abutalib ali maryam | jafart abutalib ali asma muhammad najashi
 ## The brother of Ali
 Jafar was the son of {abutalib|Abu Talib (a)} and the older brother of {ali|Imam Ali (a)}. He was one of the first Muslims. [W Ja%27far_b._Abi_Talib|WikiShia]
-Life for Muslims in Mecca became unbearable. {muhammad|Prophet Muhammad (s)} told them to go to Abyssinia, in today's Ethiopia. A fair Christian king ruled there, called {najashi|the Negus} or al-Najashi. Jafar and his wife {asma|Asma} led the group. [W Ja%27far_b._Abi_Talib|WikiShia]
+Life for Muslims in Mecca became unbearable. {muhammad|Prophet Muhammad (s)} told them to go to Abyssinia, today's Ethiopia and Eritrea. A fair Christian king ruled there, called {najashi|the Negus} or al-Najashi. Jafar and his wife {asma|Asma} led the group. [W Ja%27far_b._Abi_Talib|WikiShia]
 ## In front of the king
 Mecca sent men with gifts to ask the king to send the Muslims back. The king wanted to hear both sides first. [A node/17929|Al-Islam.org]
 He asked Jafar if he had anything his Prophet had brought from God. Jafar chose the Surah of {maryam|Maryam (a)}, about Mary and the birth of Jesus. [A node/17929|Al-Islam.org]
@@ -149,7 +149,7 @@ The king was moved to tears. He refused the gifts and told the Muslims that they
 ## Coming home
 Jafar lived there for years. He came back by ship around the time the Muslims won the battle of Khaybar, in 7 AH. [W Ja%27far_al-Tayyar|WikiShia]
 ## Two wings
-The next year the Prophet made him a commander of the army that marched to Muta, in today's Jordan, to face the Romans. [W Ja%27far_al-Tayyar|WikiShia]
+The next year the Prophet made him a commander of the army that marched to Muta, in today's Jordan, to face the army of the Byzantine Empire. Muslims called them the Romans. [W Ja%27far_al-Tayyar|WikiShia]
 He held the flag. They cut off his right hand and he took it in his left. They cut off his left and he held it against his chest until he was killed.
 The Prophet went to his house, held his children close and wept. [W Ja%27far_al-Tayyar|WikiShia] He told them that Allah had given Jafar two wings in Paradise in place of his arms. That is why he is called al-Tayyar, “the one who flies”.
 @@ salman | He crossed the world to find the truth | - | salman muhammad ali abudharr miqdad | salman muhammad ali
@@ -157,7 +157,7 @@ The Prophet went to his house, held his children close and wept. [W Ja%27far_al-
 Salman was born in Persia, today's Iran, in the area of Isfahan. His name was Ruzbih, and his family followed the old fire religion of the Persians. [W Salman_al-Farsi|WikiShia]
 He met Christians and liked the way they prayed to one God. He left his home and family and went to Syria to learn from their scholars. [W Salman_al-Farsi|WikiShia]
 ## From teacher to teacher
-Each time a teacher died, he moved to another one, through Mosul, Nusaybin and Amuriyya. His last teacher told him that a new prophet would soon appear in Arabia. [W Salman_al-Farsi|WikiShia]
+Each time a teacher died, he moved to another one, first in Mosul, in the north of today's Iraq, then in Nusaybin and Amuriyya (Amorium), both in today's Turkey. His last teacher told him that a new prophet would soon appear in the land of the Arabs. [W Salman_al-Farsi|WikiShia]
 He joined some travellers who were going there. They betrayed him and sold him as a slave. He ended up working for a man in Medina. [W Salman_al-Farsi|WikiShia]
 ## He finds him
 In 1 AH {muhammad|Prophet Muhammad (s)} arrived near Medina. Salman went to see him. He knew the signs his teachers had described, and one of them was a mark between the Prophet's shoulders. When he saw it, he became a Muslim. [W Salman_al-Farsi|WikiShia]
@@ -166,8 +166,8 @@ The Prophet bought his freedom for 300 date palms and an amount of silver, and g
 In 5 AH a huge army marched on Medina. Salman told the Prophet how Persians protected a city: they dug a ditch around it. The Arabs had never done this. It stopped the enemy. [W Salman_al-Farsi|WikiShia]
 >> - | “Salman is one of us, the Ahl al-Bayt.” | Prophet Muhammad (s), [W Salman|WikiShia]
 ## Loyal to the end
-After the Prophet died, Salman stood with Imam Ali. He later became governor of al-Madain, in Iraq. He gave his whole salary to charity. [W Salman_al-Farsi|WikiShia]
-When he died, Imam Ali travelled from Medina to wash him, pray over him and bury him, and returned the same night. [W Salman_al-Farsi|WikiShia] His shrine is near Baghdad.
+After the Prophet died, Salman stood with Imam Ali. He later became governor of al-Madain, an old capital of the Persian kings just south of today's Baghdad, in Iraq. He gave his whole salary to charity. [W Salman_al-Farsi|WikiShia]
+When he died, Imam Ali came from ~Medina to wash him, pray over him and bury him, and was back in Medina the same night. It is a journey of more than 1,000 km, so Shias remember it as a miracle. [W Salman_al-Farsi|WikiShia] His shrine is near Baghdad.
 @@ abudharr | The most truthful man, who died alone in the desert | - | abudharr muhammad ali jawn salman | abudharr muhammad ali uthmanaf muawiya jawn
 ## He came to see for himself
 Abu Dharr's real name was Jundab. He was from the tribe of Ghifar, who lived near the road that Mecca's traders used. He heard that a man in Mecca spoke about one God, and went to find out. [W Abu_Dharr_al-Ghifari|WikiShia]
@@ -180,11 +180,11 @@ The Prophet said there was no one between the earth and the sky more truthful th
 After the Prophet, Abu Dharr stayed loyal to Imam Ali. When {uthmanaf|Uthman}, the third ruler, gave public money to his friends and relatives, Abu Dharr said openly that this was wrong. [W Abu_Dharr_al-Ghifari|WikiShia]
 Uthman sent him away to Syria. There he told people about the family of the Prophet, so its governor, {muawiya|Muawiya}, banned them from sitting with him and sent him back. Uthman offered him money. He refused it and kept talking. [W Abu_Dharr_al-Ghifari|WikiShia]
 ## Al-Rabadha
-At last he was sent to live in al-Rabadha, an empty place in the desert. He died there in 32 AH with only his family beside him. [W Abu_Dharr_al-Ghifari|WikiShia]
+At last Uthman sent him to live in al-Rabadha. It was a lonely stop in the desert, about 200 km from ~Medina in today's Saudi Arabia, and only ruins are left there now. He died there in 32 AH with only his family beside him. [W Abu_Dharr_al-Ghifari|WikiShia]
 A group of travellers happened to pass, among them {malik|Malik al-Ashtar}. They wrapped him, prayed over him and buried him. [W Abu_Dharr_al-Ghifari|WikiShia] The words of the Prophet had come true.
 @@ bilal | The slave who became the voice of Islam | - | bilal muhammad fatima ammar sumayya | bilal muhammad umayya fatima
 ## A slave in Mecca
-Bilal was a black man whose family came from Abyssinia, in Africa. His mother was named Hamama. In Mecca he was the slave of a powerful man, {umayya|Umayya ibn Khalaf}. [W Bilal_al-Habashi|WikiShia]
+Bilal was a black man whose family came from Abyssinia, today's Ethiopia and Eritrea in Africa. His mother was named Hamama. In Mecca he was the slave of a powerful man, {umayya|Umayya ibn Khalaf}. [W Bilal_al-Habashi|WikiShia]
 He heard {muhammad|Prophet Muhammad (s)} teach that there is only one God and that people are equal before Him. He believed.
 ## “One”
 Umayya wanted to force him back to the idols and tortured him for months. [W Bilal_al-Habashi|WikiShia] He made him lie on the burning desert sand and put a heavy stone on his chest. He had him dragged through the hills of Mecca with a rope around his neck.
@@ -210,9 +210,9 @@ Ammar moved to Medina and helped build the mosque of Quba, the first mosque in I
 >> - | “Ammar is with the truth, and the truth is with Ammar.” | Prophet Muhammad (s), [W Ammar_b._Yasir|WikiShia]
 The Prophet also told him that he would be killed by a group of rebels. Everyone remembered it. [W Ammar_b._Yasir|WikiShia]
 ## Siffin
-In 37 AH {muawiya|Muawiya}, the governor of Syria, fought against {ali|Imam Ali (a)} at a place called Siffin. Many people were confused. Both sides prayed and both read the Quran. [W Battle_of_Siffin|WikiShia: Siffin]
+In 37 AH {muawiya|Muawiya}, the governor of Syria, fought against {ali|Imam Ali (a)} at ~Siffin, near Raqqa in today's Syria. Many people were confused. Both sides prayed and both read the Quran. [W Battle_of_Siffin|WikiShia: Siffin]
 Ammar was over 90 years old. He went out to fight for Imam Ali and was killed by the army of Muawiya. [W Ammar_b._Yasir|WikiShia]
-Now there was no doubt about who the rebels were.
+The Prophet had said that a group of rebels would kill Ammar. Muawiya's army had just killed him. So now everyone could see which side was wrong.
 He was buried where he fell, near Raqqa, in Syria. In 2013 extremists destroyed his shrine. [W Ammar_b._Yasir|WikiShia]
 @@ uways | He loved the Prophet without ever meeting him | - | uways ammar ali | uways muhammad ali
 ## The camel herder of Yemen
@@ -220,7 +220,7 @@ Uways lived in Yemen and looked after camels. He was poor and unknown, and he to
 He became a Muslim from far away and wanted more than anything to see {muhammad|Prophet Muhammad (s)}.
 ## A promise to his mother
 His mother let him go to Medina, but asked him to come home without staying long. When he arrived, the Prophet was away. Uways had given his word, so he turned around and went home. He never got another chance. [W Uways_al-Qarani|WikiShia]
-When the Prophet came back, he noticed a light in the house and asked who had been there. They told him that it was Uways. [W Uways_al-Qarani|WikiShia]
+When the Prophet came back, he noticed a light in the house that had not been there before, and asked who had visited. They told him that it was Uways. [W Uways_al-Qarani|WikiShia]
 >> - | “I smell the scent of Paradise coming from Yemen.” | Prophet Muhammad (s), about Uways, [W Uways_al-Qarani|WikiShia]
 ## Beside Imam Ali
 Years later he joined {ali|Imam Ali (a)}, and was martyred at the battle of Siffin in 37 AH, at about 67 years old. The Prophet had said he would die a martyr. [W Uways_al-Qarani|WikiShia]
@@ -255,7 +255,7 @@ He walked the dark streets alone. An old woman named {tawa|Tawa} gave him water 
 About 70 men came for him and he fought them alone in the street. They promised him safety, and then broke their promise. [W Muslim_b._Aqil|WikiShia]
 He asked for three things before he died: that his sword be sold to pay his debts, that he be buried, and that someone tell Husayn not to come. [W Muslim_b._Aqil|WikiShia]
 They took him up to the palace roof, beheaded him and threw his body down. It was 9 Dhu al-Hijja, the Day of Arafa. Hani was killed soon after. [W Muslim_b._Aqil|WikiShia]
-He is buried beside the Mosque of Kufa. Shias remember him as the first martyr of Karbala's story, and as the loneliest guest in Kufa.
+He is buried beside the Mosque of Kufa. Shias remember him as the first martyr of the story of Karbala, because he was killed about a month before Imam Husayn (a).
 @@ hurr | One night to choose between Paradise and Hell | karbala | hurr husayn zuhayr habib | hurr husayn umarsad
 ## The commander
 Hurr ibn Yazid al-Riyahi was a respected commander in Kufa. In 60 AH the governor sent him with 1,000 soldiers to stop {husayn|Imam Husayn (a)} on his way to the city. [W Al-Hurr_b._Yazid_al-Riyahi|WikiShia]
@@ -288,11 +288,11 @@ She asked about someone else first.
 >> - | “Tell me about Husayn.” | Umm al-Banin (a), when told that her sons were dead, [A node/204642|Al-Islam.org]
 When she heard that he had been killed too, she said, “You have torn open my heart.” [A node/204642|Al-Islam.org]
 ## Her poems
-She went to the cemetery of al-Baqi every day with her little grandson, Ubaydullah, the son of al-Abbas. She wept and recited poems for her sons. Even enemies of the family stopped and cried with her. [A node/204642|Al-Islam.org] [W Umm_al-Banin_(a)|WikiShia]
+She went to the cemetery of ~al-Baqi in Medina every day with her little grandson, Ubaydullah, the son of al-Abbas. She wept and recited poems for her sons. Even enemies of the family stopped and cried with her. [A node/204642|Al-Islam.org] [W Umm_al-Banin_(a)|WikiShia]
 She asked people not to call her “mother of the sons” any more, because it reminded her of them. She is buried in al-Baqi. [W Umm_al-Banin_(a)|WikiShia]
 @@ mukhtar | He punished the men who killed Imam Husayn | kufa | mukhtar muslim maytham husayn malik | mukhtar muslim ibnziyad shimr umarsad baqir sadiq
 ## A supporter in prison
-Mukhtar was born in Taif, in Arabia, around the time of the Hijra. When {muslim|Muslim ibn Aqil} came to Kufa as the messenger of {husayn|Imam Husayn (a)}, he stayed first at Mukhtar's house. [W Al-Mukhtar_al-Thaqafi|WikiShia] [W Muslim_b._Aqil|WikiShia: Muslim]
+Mukhtar was born in Taif, a city near Mecca in today's Saudi Arabia, around the time of the Hijra. When {muslim|Muslim ibn Aqil} came to Kufa as the messenger of {husayn|Imam Husayn (a)}, he stayed first at Mukhtar's house. [W Al-Mukhtar_al-Thaqafi|WikiShia] [W Muslim_b._Aqil|WikiShia: Muslim]
 The governor, {ibnziyad|Ibn Ziyad}, threw Mukhtar in prison and hit him across the face with a whip, which injured his eye. He was still locked up when the Imam was martyred at Karbala. [W Al-Mukhtar_al-Thaqafi|WikiShia]
 In prison {maytham|Maytham al-Tammar} told him that he would get out. [W Maytham_al-Tammar|WikiShia: Maytham]
 ## The uprising
@@ -309,7 +309,7 @@ He ruled for about a year and a half. An army led by Musab ibn al-Zubayr, from a
 @@ hujr | He could have lived with one sentence, and he would not say it | - | hujr ali hasan husayn | hujr ali hasan husayn muawiya aisha
 ## Hujr the Good
 Hujr ibn Adi was from Kufa, in Iraq. He and his brother Hani became Muslims in the lifetime of the Prophet (s). People knew him for his long prayers and simple life, and called him Hujr al-Khayr, Hujr the Good. [W Hujr_b._Adi|WikiShia]
-As a young man he was in the army that entered Syria, and he was one of the first Muslims to reach a place near Damascus called Marj Adhra. He would see it again at the end of his life. [W Hujr_b._Adi|WikiShia]
+As a young man he was in the army that entered Syria, and he was one of the first Muslims to reach a place called Marj Adhra. Today it is the town of Adra, just outside Damascus in Syria. He would see it again at the end of his life. [W Hujr_b._Adi|WikiShia]
 ## Beside Imam Ali
 {ali|Imam Ali (a)} fought three wars against people who rose up against him: Jamal, Siffin and Nahrawan. Hujr was one of his commanders in all of them. [W Hujr_b._Adi|WikiShia]
 When {muawiya|Muawiya}, the governor of Syria, sent men to raid Iraq, the Imam gave Hujr 4,000 soldiers. He drove them out. [W Hujr_b._Adi|WikiShia]
@@ -342,7 +342,7 @@ He married {umayman|Umm Ayman}, who had looked after the Prophet as a child. The
 Zayd also married Zaynab bint Jahsh, a cousin of the Prophet. They were not happy together. The Prophet told him to keep his wife, but the marriage ended. [Q 33:37] [W Zayd_b._Haritha|WikiShia]
 Allah then told the Prophet to marry Zaynab. People at that time thought an adopted son was the same as a son by blood, and this showed them that he was not. The verse calls Zayd by name. No other companion of the Prophet is named in the Quran. [Q 33:37]
 ## The commander
-Zayd fought at Badr, the first battle, and carried the news of the victory to Medina. The Prophet trusted him to lead several journeys. [W Zayd_b._Haritha|WikiShia]
+Zayd fought at Badr, the first battle, and carried the news of the victory to Medina. The Prophet trusted him to lead several military expeditions. [W Zayd_b._Haritha|WikiShia]
 In 8 AH he was given 3,000 soldiers to march to Muta, in today's Jordan, against the Romans. If he fell, {jafart|Jafar}, the brother of Imam Ali, would take over, and after him Abdullah ibn Rawaha. All three were martyred. [W Zayd_b._Haritha|WikiShia]
 The Prophet grieved for him and prayed for his forgiveness. The three commanders are buried near each other in Jordan. [W Zayd_b._Haritha|WikiShia]
 @@ mabibakr | The son of Abu Bakr, raised by Imam Ali (a) | - | mabibakr ali asma malik ummfarwa | mabibakr abubakr asma ali aisha muawiya amras

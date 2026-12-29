@@ -41,6 +41,34 @@ def ppl(t,me=''):
         if i not in MIN: MISS.add(i)
         return n
     return re.sub(r'\{(\w+)\|([^}]+)\}',f,t)
+PL=[l.rstrip('\n').split('|') for l in open(D+'places.txt') if l.strip()]; SEEN=set()
+PR=re.compile(r"(?<![\w-])("+'|'.join(sorted((re.escape(x[0]) for x in PL),key=len,reverse=True))+r")(?![\w]|'s|-)"); PG={x[0]:x[1:] for x in PL}
+SAME={'Ghadir Khumm':'Ghadir','al-Baqi cemetery':'al-Baqi','Mount Tur':'Mount Sinai'}
+def where(t):
+    # leaves names, sources and quotes alone; skips a place that the text explains itself
+    if len(t)<130 and t[-1:]!='.' and 'today' in t:
+        for n in PR.findall(t): SEEN.add(SAME.get(n,n))
+        return t
+    out='';pos=0
+    parts=re.split(r'(\{[^}]*\}|\[[^\]]*\]|“[^”]*”)',t)
+    full=t
+    for part in parts:
+        if part[:1] in '{[“' and part: out+=part; pos+=len(part); continue
+        def f(m):
+            n=m[1]; k=SAME.get(n,n)
+            if k in SEEN: return n
+            e=pos+m.end(); after=re.sub(r'\{\w+\||\}|\[[^\]]*\]','',full[e:e+90])[:55]; before=full[max(0,pos+m.start()-22):pos+m.start()]
+            if before.endswith('(') or re.search(r'(Battle|Treaty|Conquest|Eid|Sermon) (of |al-)?(the )?$',before) : return n
+            two=re.match(r' and (Mecca|Medina)\b',after)
+            if n in('Mecca','Medina') and two:
+                SEEN.update(('Mecca','Medina')); return n
+            if before.endswith('~'): SEEN.add(k); return n
+            SEEN.add(k)
+            if re.search(r"today|Saudi|Iraq|Iran\b|Syria\b|Egypt|Turkey|Palestine|^,? in Medina|^ cemetery, in|^, (a|an|the) (city|town|village|place|pond|plain|nearby)\b.*(near|between|km)",re.split(r'[.!?] ',after)[0]): return n
+            g=PG[n]; txt=g[1] if len(g)>1 and ({'Mecca':'Medina','Medina':'Mecca'}[n] in SEEN) else g[0]
+            return f'{n} ({txt})'
+        new=PR.sub(f,part); new=re.sub(r'(Mecca and Medina|Medina and Mecca)(?! \()',lambda m:m[1],new); out+=new; pos+=len(part)
+    return out.replace('~','')
 def block(l,me):
     if l.startswith('>> '):
         p=[x.strip() for x in l[3:].split(' | ')]
@@ -48,12 +76,12 @@ def block(l,me):
         s,v=map(int,p[0].split(':')); en=p[1] if p[1][0] in '“…' else p[1]
         ar=f'<p class="ar" lang="ar" dir="rtl">{QV[s,v]}</p>' if len(p)==2 else ''
         return f'<blockquote class="q">{ar}<p>{en}</p><p class="by">{a(f"https://quran.com/{s}/{v}",f"Quran {s}:{v}")}</p></blockquote>'
-    return '<p>'+ppl(cite(l),me)+'</p>'
+    return '<p>'+ppl(cite(where(l)),me)+'</p>'
 TALES={}
 for f in ('prophets.txt','imams.txt','more.txt'):
     for part in open(D+f).read().split('@@ ')[1:]:
         h,b=part.split('\n',1); i,sub,pic,cards,who=[x.strip() for x in h.split(' | ')]
-        USED.clear(); arts=toc=''
+        USED.clear(); SEEN.clear(); arts=toc=''
         for n,c in enumerate(re.split(r'^## ',b,flags=re.M)[1:],1):
             t,ls=c.split('\n',1)
             arts+=f'<article id="c{n}"><h2>{t}</h2>\n'+'\n'.join(block(l,i) for l in ls.split('\n') if l.strip())+'</article>\n'; toc+=f'<a href="#c{n}">{t}</a>'
@@ -66,7 +94,7 @@ for f in ('prophets.txt','imams.txt','more.txt'):
 EVENTS={}; PE={}
 for part in open(D+'events.txt').read().split('@@ ')[1:]:
     h,b=part.split('\n',1); i,t,g,sub,pic,who=[x.strip() for x in h.split(' | ')]
-    USED.clear(); arts=toc=''; info=[l[2:].split(' | ',1) for l in b.split('\n') if l.startswith('! ')]
+    USED.clear(); SEEN.clear(); arts=toc=''; info=[l[2:].split(' | ',1) for l in b.split('\n') if l.startswith('! ')]; info=[[k,where(v) if k=='Where' else v] for k,v in info]; SEEN.clear()
     for n,c in enumerate(re.split(r'^## ',b,flags=re.M)[1:],1):
         ct,ls=c.split('\n',1); arts+=f'<article id="c{n}"><h2>{ct}</h2>\n'+'\n'.join(block(l,'') for l in ls.split('\n') if l.strip())+'</article>\n'; toc+=f'<a href="#c{n}">{ct}</a>'
     w=''
@@ -81,7 +109,7 @@ LIFE={};LINK={};SRC={}
 for b in re.split(r'^(?=\w+(?: > \w+)?$)',open(D+'lives.txt').read(),flags=re.M):
     if not b.strip(): continue
     h,t=b.split('\n',1); i,_,up=h.partition(' > '); assert i in IDS,i; assert not up or up in TALES,up
-    USED.clear(); LIFE[i]=''.join(block(l,i) for l in t.split('\n') if l.strip())
+    USED.clear(); SEEN.clear(); LIFE[i]=''.join(block(l,i) for l in t.split('\n') if l.strip())
     SRC[i]=[[t,u] for u,t in USED.items()]
     if up: LINK[i]=['story-'+up+'.html','In the story of '+NAMES[up]]
 for i,t in TALES.items():

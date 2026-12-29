@@ -1,11 +1,11 @@
 @@ elephant | The Year of the Elephant | life | An army came to destroy the Kaaba, and small birds stopped it | kaaba | abraha abdmuttalib muhammad
 ! When | About 570 CE, the year Prophet Muhammad (s) was born
-! Where | Mecca, in Arabia
+! Where | Mecca
 ! What happened | Allah saved the Kaaba from an army with elephants
 ## Why the army came
-The Kaaba is the house of Allah in Mecca. {ibrahim|Prophet Ibrahim (a)} and his son {ismail|Ismail (a)} built it, and people travelled to it from all over Arabia. [Q 2:127]
+The Kaaba is the house of Allah in Mecca. {ibrahim|Prophet Ibrahim (a)} and his son {ismail|Ismail (a)} built it, and people travelled to it from all over the Arabian Peninsula, the land between the Red Sea and the Persian Gulf. [Q 2:127]
 Abraha, the ruler of Yemen, wanted to destroy it. He marched on Mecca with a large army and elephants, which the Arabs had hardly ever seen. The people of Mecca could not fight an army like that. [Q 105:1-5]
-Their leader was {abdmuttalib|Abd al-Muttalib}, the grandfather of {muhammad|Prophet Muhammad (s)}. He took the people to safety in the hills and trusted that the Kaaba had an owner who would protect it.
+Their leader was {abdmuttalib|Abd al-Muttalib}, the grandfather of {muhammad|Prophet Muhammad (s)}. He took the people to safety in the hills. He told them that the Kaaba belonged to Allah, and that Allah would protect His own house.
 ## The birds
 Allah sent flocks of birds carrying small stones of baked clay. They dropped them on the soldiers, and the army was destroyed. [Q 105:3-5]
 >> 105:1 | Have you not seen how your Lord dealt with the people of the elephant?
@@ -17,7 +17,7 @@ People remembered that year so well that they counted other dates from it. In th
 ! Also called | Mabath, Eid al-Mabath
 ! How it is marked | Prayer, fasting and visiting the shrine of Imam Ali (a)
 ## The cave
-{muhammad|Muhammad (s)} never worshipped the idols of Mecca. He used to go up to a quiet cave called Hira to be alone and pray.
+{muhammad|Muhammad (s)} never worshipped the idols of Mecca. He used to go up to a quiet cave called Hira, on a mountain that is now called Jabal al-Nur, to be alone and pray.
 When he was 40, the angel Jibril (Gabriel) came to him there with the first words of the Quran. [F]
 >> 96:1 | Read, in the name of your Lord who created.
 ## The first to believe
@@ -60,9 +60,9 @@ Ali asked only one thing: would the Prophet be safe? When he heard yes, he bowed
 >> 2:207 | Among the people is one who gives his own life to seek the pleasure of Allah, and Allah is kind to His servants.
 ## The empty house
 The house was already surrounded. The Prophet walked out reciting verses of the Quran, and the men did not see him. [Q 36:9] [W Laylat_al-Mabit|WikiShia]
-At dawn they rushed in with their swords out and found Ali. They rode after the Prophet, but he was hidden in a cave called Thawr. [Q 9:40] [W Laylat_al-Mabit|WikiShia]
+At dawn they rushed in with their swords out and found Ali. They rode after the Prophet, but he was hidden in a cave called Thawr, on a mountain just south of Mecca. [Q 9:40] [W Laylat_al-Mabit|WikiShia]
 ## A new city
-He reached the city of Yathrib, where people were waiting for him. It became known as Medina, the city of the Prophet.
+He reached the city of Yathrib, north of Mecca, where people were waiting for him. It became known as ~Medina, the city of the Prophet.
 This move is called the Hijra. When you see a date like “10 AH”, it means ten years after it.
 @@ kisa | The Event of the Cloak (Hadith al-Kisa) | life | Five people under one cloak, and a verse from Allah about them | - | fatima muhammad ali hasan husayn jibril
 ! When | In the Medina years. The exact date is not known.
@@ -85,7 +85,7 @@ This is why many Shia families read Hadith al-Kisa together at home, often on Th
 ! What the word means | Two sides pray together for Allah to curse whoever is lying
 ! How it is marked | Washing (ghusl), fasting and prayer
 ## Visitors from Najran
-Najran was a Christian town in the south of Arabia. {muhammad|Prophet Muhammad (s)} had written to its bishop and invited the people to Islam. A group of their leaders came to Medina to talk. [W Event_of_Mubahala|WikiShia]
+Najran was a Christian town. Today it is a city in the south-west of Saudi Arabia, close to Yemen. {muhammad|Prophet Muhammad (s)} had written to its bishop and invited the people to Islam. A group of their leaders came to Medina to talk. [W Event_of_Mubahala|WikiShia]
 They disagreed about {isa|Prophet Isa (a)}, known in English as Jesus. The visitors said he was part of God. The Prophet said he was a servant and a prophet of Allah. Neither side would change its mind. [W Event_of_Mubahala|WikiShia]
 Then this verse came:
 >> 3:61 | If anyone argues with you about him after the knowledge that has come to you, say: “Come, let us call our sons and your sons, our women and your women, ourselves and yourselves. Then let us pray, and ask for the curse of Allah on those who lie.”
@@ -115,7 +115,7 @@ About 110 companions of the Prophet passed on what they had seen and heard that 
 Shias celebrate it every year. It is the day that Allah made clear who should lead after the Prophet. [W Event_of_Ghadir|WikiShia]
 @@ badr | The Battle of Badr | battle | 313 Muslims against an army three times their size | - | muhammad ali hamza ubayda utba abujahl umayya bilal abusufyan
 ! When | 17 Ramadan, 2 AH (624 CE)
-! Where | Badr, about 155 km from Medina
+! Where | Badr, a town in today's Saudi Arabia, about 155 km south-west of Medina
 ! Who fought | 313 Muslims against about 950 from Mecca
 ! Result | The Muslims won
 ! In the Quran | 3:123-127 and 8:1-19
@@ -134,7 +134,7 @@ Abu Jahl was killed. So was Umayya, who had once tortured {bilal|Bilal} in the d
 Some prisoners were freed when their families paid. Those who were poor but could read and write went free by teaching the children of Medina. [W Battle_of_Badr|WikiShia]
 @@ uhud | The Battle of Uhud | battle | A victory was lost because some men left their posts | uhud | muhammad ali hamza musab hanzala ummumara ibnjubayr khalid wahshi hind
 ! When | 7 Shawwal, 3 AH (625 CE). Some say 15 Shawwal.
-! Where | Mount Uhud, just outside Medina
+! Where | Mount Uhud, on the edge of Medina in today's Saudi Arabia
 ! Who fought | About 700 Muslims against about 3,000 from Mecca
 ! Result | The Muslims lost about 70 people
 ! In the Quran | 3:121-129 and 3:152
@@ -153,27 +153,27 @@ His uncle {hamza|Hamza} was killed by a spear thrown by {wahshi|Wahshi}. {musab|
 The battle was not lost because the enemy was stronger. It was lost because people disobeyed the Prophet when they thought they had already won. [Q 3:152]
 @@ khandaq | The Battle of the Trench (Khandaq) | battle | A ditch, a duel and a storm saved Medina | medina | muhammad salman ali amrw nuaym abusufyan
 ! When | 5 AH (627 CE), in the month of Shawwal or Dhu al-Qada
-! Where | The north side of Medina
+! Where | The north side of Medina, in today's Saudi Arabia
 ! Also called | Al-Ahzab, the battle of the allied groups
 ! Who fought | About 3,000 Muslims against about 10,000
 ! Result | The enemy gave up and went home
 ! In the Quran | 33:9-25
 ## Everyone against Medina
-Banu al-Nadir, a tribe that had been sent out of Medina for breaking its agreement, talked Mecca and other tribes into attacking together. Their army had about 10,000 men. [W Battle_of_Khandaq|WikiShia]
+Banu al-Nadir was a tribe that had been sent out of Medina for breaking its agreement with the Muslims. Its leaders wanted revenge. They persuaded ~Mecca, the city that had been fighting the Prophet for years, and several other tribes to attack Medina together. The army had about 10,000 men. [W Battle_of_Khandaq|WikiShia]
 ## Salman's idea
 {salman|Salman}, a companion from Persia, said that his people used to dig a trench when they were surrounded. The Arabs had never fought like that. {muhammad|The Prophet (s)} agreed and dug with his own hands. It took about six days, in cold and hunger. [W Battle_of_Khandaq|WikiShia]
 When the army arrived, its horses could not get across. The soldiers camped outside for weeks. [W Battle_of_Khandaq|WikiShia]
 ## The duel
-Amr ibn Abd Wudd was one of the most feared fighters in Arabia. He found a narrow spot, jumped the trench and called for someone to fight him. Nobody answered except {ali|Ali (a)}. [W Battle_of_Khandaq|WikiShia]
+Amr ibn Abd Wudd was one of the most feared fighters of the Arabs. He found a narrow spot, jumped the trench and called for someone to fight him. Nobody answered except {ali|Ali (a)}. [W Battle_of_Khandaq|WikiShia]
 The Prophet gave Ali his own turban and sword. He said that all of faith was going out to face all of disbelief. Ali first invited Amr to Islam. Amr said no, they fought, and Ali killed him. [W Battle_of_Khandaq|WikiShia]
->> - | Ali's one blow that day was worth more than the worship of all people and jinn. | The Prophet's words in short, [W Battle_of_Khandaq|WikiShia]
+>> - | Ali's one blow that day was worth more than the worship of all people and jinn. | A saying of the Prophet (s), in short, [W Battle_of_Khandaq|WikiShia]
 ## The storm
 A man named Nuaym had secretly become a Muslim. He went between the enemy groups and made them stop trusting each other. Then the Prophet prayed, and a freezing storm tore down their tents. They left. [W Battle_of_Khandaq|WikiShia]
 >> 33:9 | You who believe, remember the favour of Allah to you, when armies came against you and We sent against them a wind and forces you could not see. Allah sees all that you do.
 Mecca never attacked Medina again. [W Battle_of_Khandaq|WikiShia]
 @@ hudaybiyya | The Treaty of Hudaybiyya | battle | A peace that looked like a loss and became a victory | - | muhammad ali suhayl umar
 ! When | Dhu al-Qada, 6 AH (628 CE)
-! Where | Hudaybiyya, just outside Mecca
+! Where | Hudaybiyya, now called al-Shumaysi, just west of Mecca in today's Saudi Arabia
 ! Result | Ten years of peace were agreed
 ! In the Quran | 48:1 and 48:18
 ## Pilgrims, not soldiers
@@ -190,11 +190,11 @@ On the way home this verse came:
 With peace, people could finally meet Muslims and listen to them. More people became Muslim after the treaty than in all the years before it. About two years later the Prophet came back to Mecca with 10,000. [A node/27958|Al-Islam.org]
 @@ khaybar | The Battle of Khaybar | battle | The fort nobody could take, and the man who took it | - | muhammad ali marhab abubakr umar jafart
 ! When | Muharram and Safar, 7 AH (628 CE)
-! Where | Khaybar, about 165 km north of Medina
+! Where | Khaybar, a town in today's Saudi Arabia, about 165 km north of Medina
 ! Who fought | About 1,400 Muslims against the people of the forts
 ! Result | The Muslims won
 ## A town of forts
-Khaybar was a rich farming town with strong forts. Its leaders had taken in tribes that were sent out of Medina and were calling others to attack the Muslims. {muhammad|The Prophet (s)} marched there to end the danger. [W Battle_of_Khaybar|WikiShia]
+~Khaybar was a rich farming town with strong forts. Its leaders had taken in tribes that were sent out of Medina and were calling others to attack the Muslims. {muhammad|The Prophet (s)} marched there to end the danger. [W Battle_of_Khaybar|WikiShia]
 Some forts fell. The strongest one, Qumus, did not. Abu Bakr was given the flag and came back without winning. Then Umar tried, and the same happened. [W Battle_of_Khaybar|WikiShia]
 ## The flag
 The Prophet said that the next day he would give the flag to a man who is loved by Allah and His Messenger, and who never runs away. Everyone hoped it would be him. [W Battle_of_Khaybar|WikiShia]
@@ -204,7 +204,7 @@ Marhab, the best fighter of Khaybar, came out to meet him, and Ali killed him. [
 In the fight Ali's shield was knocked out of his hand. He picked up a heavy door of the fort and used that as his shield until the battle was won. Afterwards it took 40 men, or 70 in another report, to lift it. [W Battle_of_Khaybar|WikiShia]
 ## Afterwards
 The people of Khaybar asked to stay and farm their land, and they gave the Muslims half of the dates each year. [W Battle_of_Khaybar|WikiShia]
-The people of Fadak, a nearby village, made peace without a fight and gave half of their land. The Prophet gave Fadak to his daughter {fatima|Fatima (a)}. After he died, the new rulers took it from her. [W Battle_of_Khaybar|WikiShia] [W Lady_Fatima_(a)|WikiShia: Lady Fatima]
+The people of ~Fadak, a nearby village that is now the town of al-Hait, made peace without a fight and gave half of their land. The Prophet gave Fadak to his daughter {fatima|Fatima (a)}. After he died, the new rulers took it from her. [W Battle_of_Khaybar|WikiShia] [W Lady_Fatima_(a)|WikiShia: Lady Fatima]
 Around the same time {jafart|Jafar}, Ali's brother, came home after years in Abyssinia. [W Ja%27far_al-Tayyar|WikiShia: Jafar]
 @@ mecca | The Conquest of Mecca | battle | He came back with 10,000 people and forgave the city that drove him out | kaaba | muhammad ali abusufyan bilal hind wahshi
 ! When | 20 Ramadan, 8 AH (630 CE)
@@ -222,7 +222,7 @@ He even forgave {wahshi|Wahshi}, who had killed his uncle {hamza|Hamza}. [W Conq
 ## The idols come down
 The Prophet had Ali climb onto his shoulders. Ali threw down the idols of the Kaaba one after another. [W Conquest_of_Mecca|WikiShia]
 >> 17:81 | Say: The truth has come, and falsehood has vanished. Falsehood is always bound to vanish.
-In the next two years almost all of Arabia accepted Islam. [W Conquest_of_Mecca|WikiShia]
+In the next two years almost all of the Arabian Peninsula accepted Islam. [W Conquest_of_Mecca|WikiShia]
 @@ jamal | The Battle of the Camel (Jamal) | battle | The first war Imam Ali (a) had to fight as ruler | - | ali aisha talha zubayr hasan husayn malik ammar hanafiyya mabibakr
 ! When | 10 Jumada al-Thani, 36 AH (656 CE)
 ! Where | Near Basra, in Iraq
@@ -242,17 +242,17 @@ He asked her brother {mabibakr|Muhammad ibn Abi Bakr}, who was on the Imam's sid
 After this the Imam ruled from Kufa, in Iraq. [W Battle_of_Jamal|WikiShia]
 @@ siffin | Siffin and Nahrawan | battle | How a trick with the Quran stopped a battle that was nearly won | - | ali muawiya amras malik ammar khuzayma uways abumusa ibnmuljam
 ! When | Siffin: Safar, 37 AH (657 CE). Nahrawan: 38 AH (658 CE).
-! Where | Siffin is on the border of Iraq and Syria. Nahrawan is in Iraq.
+! Where | Siffin is near Raqqa in today's Syria. Nahrawan is near Baghdad in today's Iraq.
 ! Result | Siffin ended with no winner. Imam Ali (a) won at Nahrawan.
 ## Why they fought
-{muawiya|Muawiya} was the governor of Syria. He refused to accept {ali|Imam Ali (a)} as ruler and blamed him for the death of Uthman, the ruler before him. Imam Ali wrote back that it was not true. [W Battle_of_Siffin|WikiShia]
+{muawiya|Muawiya} was the governor of Syria, which was a bigger area then than the country is today. He refused to accept {ali|Imam Ali (a)} as ruler and blamed him for the death of Uthman, the ruler before him. Imam Ali wrote back that it was not true. [W Battle_of_Siffin|WikiShia]
 ## Water for everyone
 Muawiya's army reached the river first and would not let the other side drink. Imam Ali's soldiers pushed them back. Then he gave an order they did not expect: let everyone drink, including the enemy. [W Battle_of_Siffin|WikiShia]
 {ammar|Ammar}, more than 90 years old, was killed there by Muawiya's side. The Prophet had said that a group of rebels would kill him. [W Ammar_b._Yasir|WikiShia: Ammar] {uways|Uways al-Qarani} and {khuzayma|Khuzayma} were also martyred there.
 ## Qurans on spears
 After a terrible night of fighting, Muawiya was about to lose. His adviser Amr ibn al-As told him to lift copies of the Quran on spears and ask for the Quran to judge between them. [W Battle_of_Siffin|WikiShia]
 Imam Ali knew it was a trick. Most of his own soldiers did not listen and forced him to stop. They also refused the judge he wanted and made him accept Abu Musa. [W Battle_of_Siffin|WikiShia]
-The two judges agreed to remove both leaders and let the people choose again. Abu Musa spoke first and removed Ali. Then Amr stood up and said that he was keeping Muawiya. [W Battle_of_Siffin|WikiShia]
+The two judges agreed to remove both leaders and let the people choose again. Abu Musa kept to this and announced that Ali was removed. Then Amr broke the agreement. He said that he also removed Ali, but that Muawiya would be the ruler. So the whole thing had been a trick, and nothing was settled. [W Battle_of_Siffin|WikiShia]
 ## Nahrawan
 Some of the soldiers who had forced the Imam to stop now said that stopping was a sin, and they blamed him for it. They left his army. They are called the Khawarij, “those who went out”, and they became violent. He fought them at Nahrawan. [W Imam_Ali_(a)|WikiShia: Imam Ali]
 Two years later one of them, {ibnmuljam|Ibn Muljam}, killed Imam Ali while he was praying. [W Imam_Ali_(a)|WikiShia: Imam Ali]
@@ -282,7 +282,7 @@ Muslims fast for the whole month of Ramadan. They do not eat or drink from dawn 
 The day is not a reward for being hungry. It is for thanking Allah for a month of worship. {rida|Imam al-Rida (a)} said it was made an Eid so that Muslims would come together, praise Allah and thank Him for what He gave them. [W Eid_al-Fitr|WikiShia]
 >> - | Every day on which you do not disobey Allah is an Eid. | Imam Ali (a), in short, [W Eid_al-Fitr|WikiShia]
 ## The race
-{hasan|Imam Hasan (a)} once saw people laughing and playing on Eid. He told his companions that Allah made Ramadan like a racetrack, where people race each other to obey Him. [W Eid_al-Fitr|WikiShia]
+{hasan|Imam Hasan (a)} once saw people laughing and playing on Eid. He told his companions that Allah made Ramadan like a race, where people compete to obey Him. Some had won, and others had fallen behind and lost. Eid is the day the winners are rewarded, so he was surprised that people could be so carefree without knowing which group they were in. [W Eid_al-Fitr|WikiShia]
 ## What people do
 The night before is a night for prayer. It starts when the new moon of Shawwal is seen. [W Eid_al-Fitr|WikiShia]
 Everyone who can afford it gives Zakat al-Fitra, an amount of basic food or its price for each person in the home. It goes to people in need, so that they can celebrate too.
@@ -364,14 +364,14 @@ Shias believe that this promise will come true when he returns and fills the wor
 Homes, streets and mosques are lit up, and people hand out sweets and drinks. The night before is also one of the best nights of the year for prayer.
 @@ baqi | The destruction of al-Baqi | day | The day the shrines of four Imams were torn down | baqi | hasan sajjad baqir sadiq fatimaasad
 ! When | 8 Shawwal, 1344 AH (21 April 1926)
-! Where | The al-Baqi cemetery in Medina
+! Where | The al-Baqi cemetery in Medina, in today's Saudi Arabia
 ! Also called | Yawm al-Hadm, the day of demolition
 ! How it is marked | Mourning gatherings and calls to rebuild
 ## Who is buried there
 Al-Baqi is the oldest Muslim cemetery in Medina. {muhammad|The Prophet (s)} chose the place himself. Four Imams are buried there: {hasan|Imam Hasan (a)}, {sajjad|Imam al-Sajjad (a)}, {baqir|Imam al-Baqir (a)} and {sadiq|Imam al-Sadiq (a)}. [W Demolition_of_al-Baqi%27|WikiShia]
 There used to be more than ten shrines and buildings, with a dome over the graves of the Imams. [W Demolition_of_al-Baqi%27|WikiShia]
 ## Destroyed twice
-The Wahhabis are a strict movement from Arabia. They say that building over graves and visiting them is against Islam. They took Medina in 1220 AH (about 1806 CE) and tore the shrines down. Later they were built again. [W Yawm_al-Hadm|WikiShia]
+The Wahhabis are a strict movement that began in the middle of today's Saudi Arabia. They say that building over graves and visiting them is against Islam. They took Medina in 1220 AH (about 1806 CE) and tore the shrines down. Later they were built again. [W Yawm_al-Hadm|WikiShia]
 When the family of Ibn Saud took Medina again, a group of scholars gave a ruling that the buildings had to go. On 8 Shawwal, 1344 AH, everything was knocked down. [W Demolition_of_al-Baqi%27|WikiShia]
 ## Today
 Muslims in many countries protested. The cemetery is now flat ground, and only simple stones mark the graves of the four Imams. [W Demolition_of_al-Baqi%27|WikiShia]

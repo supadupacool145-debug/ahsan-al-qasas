@@ -1,0 +1,36 @@
+Mecca|a city in today's Saudi Arabia|a city south of Medina
+Medina|a city in today's Saudi Arabia|a city north of Mecca
+Kufa|a city in today's Iraq, south of Baghdad
+Basra|a city in the south of today's Iraq
+Karbala|a city in today's Iraq, south-west of Baghdad
+Najaf|a city in today's Iraq, right beside Kufa
+Samarra|a city in today's Iraq, north of Baghdad
+Baghdad|the capital of today's Iraq
+Mosul|a city in the north of today's Iraq
+Damascus|the capital of today's Syria
+Siffin|a place near Raqqa in today's Syria
+Nahrawan|a place near Baghdad in today's Iraq
+Khaybar|a town north of Medina, in today's Saudi Arabia
+Badr|a town south-west of Medina, in today's Saudi Arabia
+Uhud|a mountain on the edge of Medina
+Fadak|now the town of al-Hait, in today's Saudi Arabia
+Ghadir Khumm|near the town of Rabigh, in today's Saudi Arabia
+Ghadir|a pond between Mecca and Medina, near today's town of Rabigh
+al-Baqi cemetery|in Medina
+al-Baqi|a cemetery in Medina
+Qom|a city in today's Iran, south of Tehran
+Madyan|in the north-west of today's Saudi Arabia
+Mount Sinai|in today's Egypt
+Mount Tur|a mountain in the Sinai, in today's Egypt
+Abyssinia|today's Ethiopia and Eritrea
+Persia|today's Iran
+Hudaybiyya|now called al-Shumaysi, just west of Mecca
+Quba|now part of the city of Medina
+Safa and Marwa|two small hills in Mecca, now inside the Grand Mosque
+hill of Safa|a small hill in Mecca, now inside the Grand Mosque
+hill of Marwa|a small hill in Mecca, now inside the Grand Mosque
+Arafat|a plain about 20 km from Mecca
+Euphrates|the long river that runs through today's Turkey, Syria and Iraq
+Jerusalem|al-Quds in Arabic, in today's Palestine
+Bethlehem|a town in today's Palestine
+Canaan|the land around today's Palestine

@@ -15,7 +15,7 @@ Shith was born to {adam|Adam (a)} after Habil was killed. He is also called Hiba
 Before Adam died, he passed his knowledge to Shith and made him his successor. Shias see in this a rule that starts with the first human: Allah never leaves people without a guide. [H adam]
 idris
 Idris was a prophet who lived between {adam|Adam (a)} and {nuh|Nuh (a)}. {sadiq|Imam al-Sadiq (a)} said his name comes from “dars”, a lesson, because he taught people so much from the books of Allah. He was the first to write with a pen and the first to sew clothes. [H idris]
-A cruel king killed a believer and stole his land. Allah sent Idris to warn him. The king tried to kill Idris, and Allah destroyed the king. [H idris]
+A cruel king killed a believer and stole his land. Allah sent Idris to warn him that he would lose his kingdom for it. The king tried to kill Idris, and then lost everything, just as he had been warned. [H idris]
 The Quran calls Idris truthful and says that Allah raised him to a high place. [Q 19:56-57]
 sam > nuh
 Sam was the believing son of {nuh|Prophet Nuh (a)}. He was on the Ark during the flood. [H nuh]
@@ -25,7 +25,7 @@ Sara was the wife of {ibrahim|Prophet Ibrahim (a)}. She believed in him when alm
 They grew old without children. One day angels visited as guests and told her that she would have a son, {ishaq|Ishaq (a)}, and a grandson, {yaqub|Yaqub (a)}. She was amazed, because she was an old woman. The angels told her not to be surprised at what Allah decides. [Q 11:71-73]
 Many of the prophets came from her, among them Yusuf, Musa and Dawud. [Q 11:71]
 hajar > ibrahim
-Hajar was the wife of {ibrahim|Prophet Ibrahim (a)} and the mother of {ismail|Ismail (a)}. Allah told Ibrahim to settle her and the baby in an empty valley in Arabia, where Mecca is today. [Q 14:37]
+Hajar was the wife of {ibrahim|Prophet Ibrahim (a)} and the mother of {ismail|Ismail (a)}. Allah told Ibrahim to settle her and the baby in an empty valley. Today the city of Mecca is there, in Saudi Arabia. [Q 14:37]
 When their water ran out, she ran seven times between the hills of Safa and Marwa to look for help. Then water came up at the feet of her baby. It is called Zamzam and still flows. [H ibrahim]
 Everyone who goes to Hajj follows her steps. She is buried beside the Kaaba with her son, in the place called Hijr Ismail. [H ibrahim]
 ismail > ibrahim
@@ -74,7 +74,7 @@ He damaged a boat, killed a boy and repaired a wall for strangers. Musa could no
 The story teaches that Allah's plan can be right even when we cannot see the reason. {sadiq|Imam al-Sadiq (a)} said that Khidr had knowledge that was not written on the tablets of Musa. [H musa]
 yusha > musa
 Yusha ibn Nun was the young man who travelled with {musa|Prophet Musa (a)} to find Khidr. Before he died, Musa made him his successor. [H musa]
-Musa's own wife later led a revolt against him, and he defeated her. {baqir|Imam al-Baqir (a)} said that he was martyred on the night of 21 Ramadan, the same night as {ali|Imam Ali (a)}. [H musa]
+After Musa died, one of his wives led a revolt against Yusha, and he defeated her. {baqir|Imam al-Baqir (a)} said that Yusha was martyred on the night of 21 Ramadan, the same night as {ali|Imam Ali (a)}. [H musa]
 bilqis > sulayman
 Bilqis was the queen of Saba, in today's Yemen. She was wise and asked for advice before big decisions. She and her people worshipped the sun. [Q 27:23-24] [Q 27:32]
 {sulayman|Prophet Sulayman (a)} sent her a letter calling her to Allah. She did not want war, so she sent gifts, and then went to meet him herself. [Q 27:29-35]
@@ -112,7 +112,7 @@ He raised the Prophet after his mother died. Before his own death, he asked his 
 fatimaamr
 Fatima bint Amr was the wife of {abdmuttalib|Abd al-Muttalib}. Two of her sons were {abdullah|Abdullah}, the father of the Prophet (s), and {abutalib|Abu Talib (a)}, the father of Imam Ali (a). So she is the grandmother of both {muhammad|Prophet Muhammad (s)} and {ali|Imam Ali (a)}. [W %27Abd_Allah_the_Dhabih|WikiShia]
 abdullah > muhammad
-Abdullah was the father of {muhammad|Prophet Muhammad (s)}. His father had promised to sacrifice a son to Allah, and the lot fell on him. A hundred camels were given in his place. This is why the Prophet said that he was the son of the two who were to be sacrificed: {ismail|Ismail (a)} and Abdullah. [H ibrahim] [W %27Abd_Allah_the_Dhabih|WikiShia]
+Abdullah was the father of {muhammad|Prophet Muhammad (s)}. His father, Abd al-Muttalib, had promised to sacrifice one of his sons to Allah. He drew lots to choose which one, and it was Abdullah. In the end a hundred camels were sacrificed in his place. The Prophet used to say that he was the son of two men who were nearly sacrificed: {ismail|Ismail (a)}, his ancestor, and Abdullah, his father. [H ibrahim] [W %27Abd_Allah_the_Dhabih|WikiShia]
 He married {amina|Amina (a)} and died of an illness in Medina while he was still young, around the time his son was born. [W %27Abd_Allah_the_Dhabih|WikiShia]
 amina > muhammad
 Amina was the mother of {muhammad|Prophet Muhammad (s)}. She came from a respected family of Mecca. Her husband, {abdullah|Abdullah}, died around the time their son was born. [W Amina_bint_Wahb|WikiShia]
@@ -241,11 +241,11 @@ salman > muhammad
 Salman was born in Persia. He left his home and his family's religion and travelled from teacher to teacher to look for the truth. In the end he reached Medina and found {muhammad|Prophet Muhammad (s)}. [W Salman_Farsi|WikiShia]
 When an army marched on Medina, he suggested digging a trench around the city, which was new to the Arabs. It saved the Muslims. [W Battle_of_Khandaq|WikiShia: the Trench]
 >> - | “Salman is one of us, the Ahl al-Bayt.” | Prophet Muhammad (s), [W Salman|WikiShia]
-He stayed loyal to {ali|Imam Ali (a)} after the Prophet died. Later he became governor of al-Madain, in Iraq, where he is buried. [W Salman|WikiShia]
+He stayed loyal to {ali|Imam Ali (a)} after the Prophet died. Later he became governor of al-Madain, just south of today's Baghdad in Iraq, where he is buried. [W Salman|WikiShia]
 abudharr > muhammad
 Abu Dharr was one of the first people to accept Islam. The Prophet (s) said Allah had told him to love four men: {ali|Ali (a)}, {miqdad|Miqdad}, Abu Dharr and {salman|Salman}. [W Abu_Dharr_al-Ghifari|WikiShia]
 He stood by Imam Ali after the Prophet died. When Uthman, the third ruler, gave public money to his own relatives, Abu Dharr spoke against it openly.
-He was sent away from Medina to al-Rabadha, a lonely place in the desert, where he died in 32 AH. [W Abu_Dharr|WikiShia]
+He was sent away from Medina to al-Rabadha, a lonely place in the desert about 200 km from the city, in today's Saudi Arabia. He died there in 32 AH. [W Abu_Dharr|WikiShia]
 miqdad
 Miqdad was one of the first to show his faith openly in Mecca, and he fought in all the early battles. [W Miqdad b. Amr|WikiShia]
 {baqir|Imam al-Baqir (a)} said that when the Prophet (s) died, almost everyone turned away from {ali|Imam Ali (a)} except for three: {salman|Salman}, {abudharr|Abu Dharr} and Miqdad. [W Abudhar_al-Ghifari|WikiShia]
@@ -358,7 +358,7 @@ Uthman ibn Said had worked for {hadi|Imam al-Hadi (a)} and {askari|Imam al-Askar
 hujr
 Hujr was a companion of the Prophet (s) from Kufa, known for how much he prayed. People called him Hujr al-Khayr, Hujr the Good. He fought beside {ali|Imam Ali (a)} at Jamal, Siffin and Nahrawan. [W Hujr_b._Adi|WikiShia]
 After Imam Ali was martyred, {muawiya|Muawiya} had him cursed from the pulpits. When Hujr heard this in the mosque of Kufa, he stood up and answered back. The governor had him arrested and sent to Syria with his friends. [W Marj_Adhra%27|WikiShia: Marj Adhra]
-At a place called Marj Adhra they were given a choice: curse Ali and live, or refuse and die. Seven of them gave in. Hujr and six others refused, and they were killed. [W wikishia:Featured_Article/2016/46|WikiShia]
+At Marj Adhra, today's town of Adra near Damascus in Syria, they were given a choice: curse Ali and live, or refuse and die. Seven of them gave in. Hujr and six others refused, and they were killed. [W wikishia:Featured_Article/2016/46|WikiShia]
 Years before, he had been one of the first Muslims to enter that same land. [W Marj_Adhra%27|WikiShia: Marj Adhra]
 mabibakr
 Muhammad was the son of Abu Bakr, the first man to rule after the Prophet (s), and of {asma|Asma bint Umays}. His father died when he was about two. His mother then married {ali|Imam Ali (a)}, and he grew up in the Imam's house. [W Muhammad_ibn_Abi_Bakr|WikiShia]
@@ -390,19 +390,19 @@ sulaymans
 Sulayman ibn Surad was an old and respected Shia of Kufa. The letters inviting {husayn|Imam Husayn (a)} to the city were written in his house. [W Sulayman_b._Surad_al-Khuza%27i|WikiShia]
 But when the Imam was killed at Karbala, Sulayman and many others had not been there to help him. They could not forgive themselves.
 About a hundred of them met and chose him as their leader. They called themselves the Tawwabun, those who repent. They asked Allah not to let them miss the chance to give their lives a second time. [W Uprisings_of_Tawwabun|WikiShia: Tawwabun] [W Tawwabun_Uprising|WikiShia]
-In 65 AH they marched against the army of Syria. After four days of fighting at Ayn al-Warda most of them were dead, and Sulayman was among them. [W Tawwabun_Uprising|WikiShia] Soon after, {mukhtar|Mukhtar} rose up and punished the killers of the Imam.
+In 65 AH they marched against the army of Syria. After four days of fighting at Ayn al-Warda, today's Ras al-Ayn in the north of Syria, most of them were dead, and Sulayman was among them. [W Tawwabun_Uprising|WikiShia] Soon after, {mukhtar|Mukhtar} rose up and punished the killers of the Imam.
 khuzayma
 Khuzayma was a companion of the Prophet (s) from Medina. Once a man argued with the Prophet about a sale, and Khuzayma spoke up as his witness, although he had not been there. He explained that he knew the Prophet only told the truth. [W Special:MobileDiff/19931|WikiShia]
 From then on the Prophet counted his word as that of two witnesses. That is what his title, Dhu al-Shahadatayn, means.
 He refused to accept Abu Bakr as ruler in place of {ali|Imam Ali (a)}. [W Khuzayma_b._Thabit|WikiShia]
 At Siffin, after {ammar|Ammar} was killed, he went to his tent, washed himself ready for martyrdom, and went out to fight. He was killed in the same battle, in 37 AH. [W Khuzayma_b._Thabit|WikiShia]
 adi
-Adi was a Christian and the chief of the tribe of Tayy. His father, Hatim, was famous all over Arabia for his generosity. When the Muslims came near, Adi ran away to Syria and his sister was taken prisoner. [W Adi_b._Hatim_al-Ta%27i|WikiShia]
+Adi was a Christian and the chief of the tribe of Tayy. His father, Hatim, was famous among all the Arabs for his generosity. When the Muslims came near, Adi ran away to Syria and his sister was taken prisoner. [W Adi_b._Hatim_al-Ta%27i|WikiShia]
 She asked {muhammad|the Prophet (s)} for help and was set free. Later Adi came to Medina himself and became a Muslim.
 He stood by {ali|Imam Ali (a)} in everything. One of his sons was killed at Jamal and another at Nahrawan. Even in front of {muawiya|Muawiya} he praised the Imam openly. [W Adi_b._Hatim_al-Ta%27i|WikiShia]
 nafi
 Nafi was a reciter of the Quran from Kufa. He had fought beside {ali|Imam Ali (a)}, and he left the city to meet {husayn|Imam Husayn (a)} on the road. When the water was cut off, he went with {abbas|Al-Abbas (a)} to bring some back. [W Nafi%27_b._Hilal_al-Bajali|WikiShia]
-One night at Karbala he heard {zaynab|Sayyidah Zaynab (a)} ask her brother if he was sure of his companions. [W Nafi%27_b._Hilal_al-Bajali|WikiShia]
+One night at Karbala he heard {zaynab|Sayyidah Zaynab (a)} ask her brother Husayn if he was sure that his companions would not leave him. Nafi told his friend {habib|Habib} how worried she was. Habib gathered the companions, and they went to the women's tents together and promised to defend them to the end. [W Nafi%27_b._Hilal_al-Bajali|WikiShia]
 He wrote his name on his arrows, so that everyone would know who had shot them. He was martyred on Ashura. [A tr/node/31393|Al-Islam.org]
 aslam
 Aslam was a Turkish servant of {husayn|Imam Husayn (a)}. He knew Arabic well, read the Quran, and worked as the Imam's writer. He was also a very good archer. He was martyred at Karbala. [A printpdf/book/export/html/31221|Al-Islam.org]
@@ -421,7 +421,7 @@ Muhammad ibn Muslim was from Kufa and is one of the most important narrators of 
 Imam al-Sadiq named him as one of the people who kept his father's teaching alive. He died in 150 AH. [W Muhammad_b._Muslim|WikiShia] [W List_of_Companions_of_Imam_al-Baqir_(a)|WikiShia: Companions]
 aliyaqtin
 Ali ibn Yaqtin was a minister of the caliph {harunr|Harun al-Rashid} and secretly a follower of {kazim|Imam al-Kazim (a)}. The Imam allowed him to stay in the palace so that he could protect the Shias. [W Imam_al-Kazim_(a)|WikiShia: Imam al-Kazim]
-Once the Imam told him to wash for prayer the way Sunnis do. He did not understand why, but he obeyed. It kept him safe, because the caliph had become suspicious of him. [W Imam_al-Kazim_(a)|WikiShia: Imam al-Kazim]
+Shias wipe their feet when they wash for prayer, and Sunnis wash them. Once the Imam wrote to him and told him to wash the way Sunnis do. He did not understand why, but he obeyed. Soon after, people told the caliph that he was a Shia. The caliph hid behind a wall to watch him wash, saw him do it the Sunni way and stopped suspecting him. [A printpdf/book/export/html/14951|Al-Islam.org] [W Imam_al-Kazim_(a)|WikiShia: Imam al-Kazim]
 safwan
 Safwan rented out camels, and that is why he is called al-Jammal, the camel man. One of his customers was the caliph {harunr|Harun al-Rashid}. {kazim|Imam al-Kazim (a)} told him to stop. [W Imam_al-Kazim_(a)|WikiShia: Imam al-Kazim]
 He explained that Safwan would be hoping for the tyrant to come home alive so that he would get paid, and that nobody should wish for a tyrant to live longer. Safwan sold all of his camels.
