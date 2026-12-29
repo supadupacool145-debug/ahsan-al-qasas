@@ -1,4 +1,4 @@
-:root{--black:#0b0b0b;--coal:#161513;--gold:#c9a24a;--deep:#8a6a1f;--pale:#f6f1e4;--white:#fff;--ink:#161513;--soft:#5e5a52;--line:#e4dcc8;--card:#fff;--edge:#b9ac8b}
+:root{--black:#0b0b0b;--coal:#161513;--gold:#c9a24a;--deep:#80611a;--pale:#f6f1e4;--white:#fff;--ink:#161513;--soft:#5e5a52;--line:#e4dcc8;--card:#fff;--edge:#b9ac8b}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.7 "Source Sans 3","Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
@@ -103,3 +103,10 @@ html:not([data-theme=dark]) .couple{background:#fff}html:not([data-theme=dark]) 
 html:not([data-theme=dark]) .pn:not(.inf) span,html:not([data-theme=dark]) .un p{color:var(--soft)}html:not([data-theme=dark]) .pn:not(.inf) i{color:var(--deep)}html:not([data-theme=dark]) .gapn{background:#fff;color:var(--deep)}html:not([data-theme=dark]) .pn.hit{outline-color:var(--black)}
 .q .src,.q .src a,.q a.src{color:var(--gold)}
 @media(max-width:860px){.theme{width:46px;height:46px;right:12px;bottom:14px}.theme svg{width:22px;height:22px}.treepage .theme{right:14px;bottom:58px}}
+/* Shia and Sunni pages */
+.kick{color:var(--gold);margin:0 0 8px}.evl span{align-self:center;color:var(--soft)}.evl a[aria-current]{background:var(--gold);color:var(--black)!important}
+.wh{border-left:3px solid var(--gold);padding-left:16px;color:var(--soft);font-size:17px}.wh b{color:var(--ink);display:inline-block;min-width:62px}.text article h3{font-size:22px;margin:26px 0 8px}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0}.sides>div{background:var(--pale);border-top:3px solid var(--gold);padding:20px 22px}.sides h3{margin-top:0!important}.sides p{margin:0;font-size:18px}.sides .src,.cmp .src{white-space:normal}
+.short{font-size:22px;line-height:1.45;border-left:3px solid var(--gold);padding-left:18px}
+.cmp{font-size:17px}.cr{display:grid;grid-template-columns:150px 1fr 1fr;gap:22px;padding:18px 0;border-bottom:1px solid var(--line)}.cr>b{font-family:Marcellus,serif;font-weight:400;font-size:19px}.ch{border-bottom:2px solid var(--gold);padding-top:0}
+@media(max-width:860px){.sides{grid-template-columns:1fr}.ch{display:none}.cr{grid-template-columns:1fr;gap:12px;background:var(--pale);border:0;border-top:3px solid var(--gold);padding:20px;margin-bottom:20px}.cr>b{font-size:22px}.cr [data-s]::before{content:attr(data-s);display:block;color:var(--deep);font-weight:600}}

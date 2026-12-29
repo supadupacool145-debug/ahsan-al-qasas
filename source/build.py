@@ -120,3 +120,41 @@ for l in open(D+'funfacts.txt'):
         i,h,t=l.rstrip('\n').split('|',2)if '[' not in l else (lambda x:(x[0],x[1],x[2]))(l.rstrip('\n').split('|',2)); assert i in IDS,i; FACTS.append([i,h,cite(t)])
 print('missing',MISS,'| no alias',IDS-set(ALSO),'| no story',IDS-set(LIFE)-set(TALES))
 open(R+'js/more.js','w').write('// Made by the story builder: other names, short lives, links to stories, sources.\nconst ALSO='+json.dumps(ALSO,ensure_ascii=False)+';\nconst LIFE='+json.dumps(LIFE,ensure_ascii=False)+';\nconst STORY='+json.dumps(LINK,ensure_ascii=False)+';\nconst FACTS='+json.dumps(FACTS,ensure_ascii=False)+';\nconst EV='+json.dumps({k:[v['t'],v['file']] for k,v in EVENTS.items()},ensure_ascii=False)+';\nconst PEV='+json.dumps(PE)+';\nconst SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
+# ---------- Shia and Sunni pages (split.txt)
+SPLIT={}
+def ex(t):
+    for c,b,n in (('B','bukhari','Sahih al-Bukhari'),('M','muslim','Sahih Muslim'),('T','tirmidhi','Jami al-Tirmidhi'),('D','abudawud','Sunan Abi Dawud')):
+        t=re.sub(r'\['+c+r' (\w+)\]',lambda m:f'[X https://sunnah.com/{b}:{m[1]}|{n} {m[1]}]',t)
+    return t
+def inl(t): return ppl(cite(where(ex(t))))
+for part in open(D+'split.txt').read().split('@@ ')[1:]:
+    h,b=part.split('\n',1); i,t,sub,who=[x.strip() for x in h.split(' | ')]
+    SEEN.clear(); info=[[x.strip() for x in l[2:].split(' | ',1)] for l in b.split('\n') if l.startswith('! ')]
+    rows=[[x.strip() for x in l[2:].split(' | ',2)] for l in b.split('\n') if l.startswith('| ')]
+    arts=toc=''
+    if rows:
+        arts='<article id="c0"><h2>Side by side</h2><div class="cmp" role="table" aria-label="Shia and Sunni beliefs"><div class="cr ch" role="row"><b role="columnheader">Topic</b><b role="columnheader">Shia</b><b role="columnheader">Sunni</b></div>'
+        for r in rows: assert len(r)==3,r; SEEN.update(PG); arts+=f'<div class="cr" role="row"><b role="rowheader">{r[0]}</b><div role="cell" data-s="Shia">{inl(r[1])}</div><div role="cell" data-s="Sunni">{inl(r[2])}</div></div>'
+        arts+='</div></article>\n'; toc='<a href="#c0">Side by side</a>'
+    for n,c in enumerate(re.split(r'^## ',b,flags=re.M)[1:],1):
+        ct,ls=c.split('\n',1); o='';sides='';links='';lis=''
+        for l in ls.split('\n'):
+            if not l.strip(): continue
+            k,v=l[:2],l[2:]
+            if k=='* ':
+                w,p=v.split(' | '); o+=f'<p class="wh"><b>When</b> {w}<br><b>Where</b> {p}</p><h3>What happened</h3>'
+                for z in PR.findall(p): SEEN.add(SAME.get(z,z))
+            elif k=='? ': o+=f'<h3>Why it matters</h3><p>{inl(v)}</p>'
+            elif k=='+ ': sides+=f'<div><h3>What Shias say</h3><p>{inl(v)}</p></div>'
+            elif k=='- ': sides+=f'<div><h3>What Sunnis say</h3><p>{inl(v)}</p></div>'
+            elif k=='> ': u,x=v.split(' | '); links+=f'<a href="{u}">{x}</a>'
+            elif k=='. ': o+=f'<p class="short">{inl(v)}</p>'
+            elif k=='= ': lis+=f'<li>{v}</li>'
+            else: o+=f'<p>{inl(l)}</p>'
+        o+=(f'<div class="sides">{sides}</div>' if sides else '')+(f'<ul>{lis}</ul>' if lis else '')+(f'<p class="evl"><span>Read more:</span>{links}</p>' if links else '')
+        arts+=f'<article id="c{n}"><h2>{ct}</h2>\n{o}</article>\n'; toc+=f'<a href="#c{n}">{ct}</a>'
+    w=''
+    for x in ([] if who=='-' else who.split()):
+        w+=f'<div><dt><a href="person.html?id={x}">{NAMES[x]}</a></dt><dd>{TIT[x]}</dd></div>' if x in IDS else f'<div><dt>{MIN[x][0]}</dt><dd>{MIN[x][1]}</dd></div>'
+    SPLIT[i]=dict(t=t,sub=sub,info=info,arts=arts,toc=toc,who=w,file=i+'.html')
+assert not MISS,MISS

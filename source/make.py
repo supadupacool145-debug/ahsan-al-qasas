@@ -1,8 +1,8 @@
 import re
 R='/home/claude/qasas/'
-NAV=[('stories.html','Stories'),('events.html','Important days'),('family-tree.html','Family tree'),('fun-facts.html','Fun facts'),('sources.html','Sources')]
+NAV=[('stories.html','Stories'),('events.html','Important days'),('shia-sunni.html','Shia and Sunni'),('family-tree.html','Family tree'),('fun-facts.html','Fun facts'),('sources.html','Sources')]
 def page(f,title,desc,body,js=''):
-    m=''.join(f'<a href="{u}"{" aria-current=page" if u==f else ""}>{t}</a>' for u,t in NAV)
+    m=''.join(f'<a href="{u}"{" aria-current=page" if u==f or (u=="shia-sunni.html" and f.startswith("shia-sunni")) else ""}>{t}</a>' for u,t in NAV)
     open(R+f,'w').write(f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,7 +30,7 @@ def page(f,title,desc,body,js=''):
 ''')
 # ---------- stories
 import sys; sys.path.insert(0,'/home/claude/tales')
-from build import TALES,NAMES,IDS,EVENTS,PE
+from build import TALES,NAMES,IDS,EVENTS,PE,SPLIT
 SPY="""<script>{const l=[...document.querySelectorAll('.toc a')],o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&l.forEach(a=>a.classList.toggle('on',a.hash==='#'+x.target.id))),{rootMargin:'-20% 0px -70%'});document.querySelectorAll('.text article').forEach(a=>o.observe(a))}</script>"""
 PRO='adam idris nuh hud salih ibrahim lut yusuf ayyub shuayb musa harun ilyas dawud sulayman yunus zakariyya isa'.split()
 IMA='muhammad fatima ali hasan husayn sajjad baqir sadiq kazim rida jawad hadi askari mahdi'.split()
@@ -80,8 +80,18 @@ for n,k in enumerate(EK):
 <section><div class="wrap story"><nav class="toc" aria-label="Chapters">{e["toc"]}</nav><div class="text"><div class="glance"><h2>At a glance</h2><dl class="facts">{info}</dl></div><div class="cast"><h2>Who is in this story</h2><dl>{e["who"]}</dl></div>{e["arts"]}</div></div></section>
 <section class="dark"><div class="wrap"><h2>Read about them</h2><div class="cards" data-cards="{" ".join(e["cards"])}"></div></div></section>
 <nav class="nextprev wrap" aria-label="More events">{nav}</nav>""",SPY)
+SK=list(SPLIT)
+for n,k in enumerate(SK):
+    e=SPLIT[k]; sub=''.join(f'<a href="{SPLIT[x]["file"]}"{" aria-current=page" if x==k else ""}>{SPLIT[x]["t"]}</a>' for x in SK)
+    nav=''.join(f'<a href="{SPLIT[SK[m]]["file"]}"><span>{lab}</span>{SPLIT[SK[m]]["t"]}</a>' if 0<=m<len(SK) else '<i></i>' for m,lab in ((n-1,'Previous'),(n+1,'Next')))
+    info=''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in e['info'])
+    who=f'<div class="cast"><h2>Who is in this story</h2><dl>{e["who"]}</dl></div>' if e['who'] else ''
+    page(e['file'],e['t']+' | Shia and Sunni | Adam to Mahdi',e['sub'],f"""<section class="dark shead"><div class="wrap"><p class="kick">Shia and Sunni: what is the difference?</p><h1>{e["t"]}</h1><p class="lead">{e["sub"]}</p><p class="evl">{sub}</p></div></section>
+<section><div class="wrap story"><nav class="toc" aria-label="Chapters">{e["toc"]}</nav><div class="text"><div class="glance"><h2>At a glance</h2><dl class="facts">{info}</dl></div>{who}{e["arts"]}</div></div></section>
+<nav class="nextprev wrap" aria-label="More pages">{nav}</nav>""",SPY)
 page('index.html','Adam to Mahdi','Stories of the prophets, the Imams and their families from Shia sources, with a clickable family tree.','''<div class="hero" data-pic="samarra"><div class="wrap"><h1>Adam to Mahdi</h1><p>The prophets, the Imams, and the women and men who stood with them. Told in plain English from the Quran and Shia sources.</p><div class="row"><a class="btn" href="stories.html">Read the stories</a><a class="btn line" href="family-tree.html">Open the family tree</a></div></div></div>
 <section><div class="wrap"><h2>Important days</h2><p class="lead">The Night Journey, the battles, the Eids and the days of mourning.</p><div class="cards">'''+''.join(ecard(k) for k in ('miraj','ghadir','khaybar'))+'''</div><p style="margin-top:34px"><a class="btn" href="events.html">See all important days</a></p></div></section>
+<section><div class="wrap"><h2>Shia and Sunni</h2><p class="lead">How one community became two, what each side believes, and answers to common questions.</p><p><a class="btn" href="shia-sunni.html">See the difference</a></p></div></section>
 <section class="pale"><div class="wrap"><h2>Did you know?</h2><div id="dyk"></div><p class="row" style="margin-top:26px"><button class="btn" id="nextfact">Show me another</button><a class="btn alt" href="fun-facts.html">All fun facts</a></p></div></section>''','''<script>{let n=Math.floor(Math.random()*FACTS.length);const go=()=>{$('#dyk').innerHTML=fact(FACTS[n]);n=(n+1)%FACTS.length};go();$('#nextfact').onclick=go}</script>''')
 open(R+'people.html','w').write('<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Stories</title><meta http-equiv="refresh" content="0;url=stories.html"><a href="stories.html">Stories</a></html>')
 page('person.html','Profile | Adam to Mahdi','Life, family, dates and burial place.','<main id="p"></main>','''<script>{const id=new URLSearchParams(location.search).get('id'),o=PEOPLE[id];if(!o){$('#p').innerHTML='<section><div class="wrap"><h1>Person not found</h1><p><a href="stories.html">See everyone</a></p></div></section>'}else{document.title=o.n+' | Adam to Mahdi';
@@ -95,7 +105,7 @@ t=open(R+'family-tree.html').read(); t=re.sub(r'<header class="top">.*?</header>
 page('fun-facts.html','Fun facts | Adam to Mahdi','Small, surprising facts about the prophets, the Imams and the people around them.','''<section class="dark"><div class="wrap"><h1>Fun facts</h1><p class="lead">Small things that will make you want to read the whole story.</p></div></section><section><div class="wrap"><div class="factgrid" id="ff"></div></div></section>''','''<script>$('#ff').innerHTML=FACTS.map(fact).join('')</script>''')
 S=[('Al-Islam.org','https://al-islam.org','A large library of Shia books, including Hayat al-Qulub, Nahj al-Balagha, books about the women who narrated hadith, and lives of the Imams.'),('WikiShia','https://en.wikishia.net','A Shia encyclopedia with footnotes to the original books. Used for dates, families and burial places.'),('Thaqalayn','https://thaqalayn.net','Al-Kafi and other main Shia hadith books, in Arabic and English.'),('Al-Mizan','https://almizan.org','The tafsir of Allamah Tabatabai in English.'),('Sibtayn','https://www.sibtayn.com/en/','Articles on the prophets and the Imams.')]
 page('sources.html','Sources | Adam to Mahdi','Where the stories, dates and photos come from.',f'''<section class="dark"><div class="wrap"><h1>Sources</h1><p class="lead">Where the stories, dates and photos come from.</p></div></section>
-<section><div class="wrap text" style="max-width:820px"><h2>Quran</h2><p>Arabic text from the Noble Quran Encyclopedia through the quran-json project (CC BY 4.0). The English is a plain rewording for study, not an official translation. Verse numbers open Quran.com.</p><h2 style="margin-top:48px">Shia libraries</h2>{''.join(f'<p><a href="{u}"><b>{t}</b></a><br>{d}</p>' for t,u,d in S)}<h2 style="margin-top:48px">Books used so far</h2><p>Hayat al-Qulub, vol. 1, Allamah Muhammad Baqir al-Majlisi.<br>An Enlightening Commentary into the Light of the Holy Quran, vol. 7.<br>Nahj al-Balagha, letters 47 and 53.<br>The Fourteen Infallibles, a short history on Al-Islam.org.</p><h2 style="margin-top:48px">Photos</h2><ul class="credits" id="cr"></ul></div></section>''','''<script>$('#cr').innerHTML=Object.keys(PHOTOS).map(i=>`<li>${credit(i)}</li>`).join('')</script>''')
+<section><div class="wrap text" style="max-width:820px"><h2>Quran</h2><p>Arabic text from the Noble Quran Encyclopedia through the quran-json project (CC BY 4.0). The English is a plain rewording for study, not an official translation. Verse numbers open Quran.com.</p><h2 style="margin-top:48px">Shia libraries</h2>{''.join(f'<p><a href="{u}"><b>{t}</b></a><br>{d}</p>' for t,u,d in S)}<h2 style="margin-top:48px">Books used so far</h2><p>Hayat al-Qulub, vol. 1, Allamah Muhammad Baqir al-Majlisi.<br>An Enlightening Commentary into the Light of the Holy Quran, vol. 7.<br>Nahj al-Balagha: sermons 3 and 40, letters 6, 47 and 53.<br>Kitab al-Irshad, Shaykh al-Mufid.<br>Al-Kafi, Shaykh al-Kulayni, Book 4, chapter 15.<br>The Fourteen Infallibles, a short history on Al-Islam.org.</p><h2 style="margin-top:48px">Sunni sources</h2><p>Used only on the Shia and Sunni pages, to show the Sunni view fairly: Sahih al-Bukhari, Sahih Muslim, Jami al-Tirmidhi and Sunan Abi Dawud on <a href="https://sunnah.com">Sunnah.com</a>, and answers by Sunni scholars on IslamOnline, IslamWeb and IslamQA.org.</p><h2 style="margin-top:48px">Photos</h2><ul class="credits" id="cr"></ul></div></section>''','''<script>$('#cr').innerHTML=Object.keys(PHOTOS).map(i=>`<li>${credit(i)}</li>`).join('')</script>''')
 print('ok',len(TALES))
 import hashlib,glob
 def stamp(m):
