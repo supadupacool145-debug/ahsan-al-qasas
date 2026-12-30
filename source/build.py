@@ -157,4 +157,27 @@ for part in open(D+'split.txt').read().split('@@ ')[1:]:
     for x in ([] if who=='-' else who.split()):
         w+=f'<div><dt><a href="person.html?id={x}">{NAMES[x]}</a></dt><dd>{TIT[x]}</dd></div>' if x in IDS else f'<div><dt>{MIN[x][0]}</dt><dd>{MIN[x][1]}</dd></div>'
     SPLIT[i]=dict(t=t,sub=sub,info=info,arts=arts,toc=toc,who=w,file=i+'.html')
+# ---------- Start here, beliefs, living, questions (learn.txt)
+LEARN={}
+for part in open(D+'learn.txt').read().split('@@ ')[1:]:
+    h,b=part.split('\n',1); i,t,sub,pic=[x.strip() for x in h.split(' | ')]
+    SEEN.clear(); info=[[x.strip() for x in l[2:].split(' | ',1)] for l in b.split('\n') if l.startswith('! ')]; arts=toc=''
+    for n,c in enumerate(re.split(r'^## ',b,flags=re.M)[1:],1):
+        ct,ls=c.split('\n',1); o=links=rows=''
+        for l in [x for x in ls.split('\n') if x.strip()]+['']:
+            k,v=l[:2],l[2:]
+            if k!='/ ' and rows: o+=f'<dl class="facts defs">{rows}</dl>'; rows=''
+            if not l: break
+            if k=='/ ':
+                x,y=v.split(' | ',1); z=y if re.match(r'^[^,]+, |^Near Dam',x) else inl(y); rows+=f'<div><dt>{x}</dt><dd>{z}</dd></div>'
+                if z is y: SEEN.update(p for p in PG if p in x)
+            elif k=='>>': o+=block(l,'')
+            elif k=='> ': u,x=v.split(' | '); links+=f'<a href="{u}">{x}</a>'
+            elif k=='. ': o+=f'<p class="short">{inl(v)}</p>'
+            elif k=='b ': x,y=v.split(': ',1); o+=f'<p class="life"><b>{x}</b>{inl(y[0].upper()+y[1:])}</p>'
+            elif k=='^ ': o+='<dl class="facts defs">'+''.join(f'<div><dt><a href="story-{x}.html">{NAMES[x]}</a></dt><dd>{TIT[x]}</dd></div>' for x in v.split())+'</dl>'
+            else: o+=f'<p>{inl(l)}</p>'
+        o+=f'<p class="evl"><span>Read more:</span>{links}</p>' if links else ''
+        arts+=f'<article id="c{n}"><h2>{ct}</h2>\n{o}</article>\n'; toc+=f'<a href="#c{n}">{ct}</a>'
+    LEARN[i]=dict(t=t,sub=sub,pic=pic if pic!='-' else None,info=info,arts=arts,toc=toc,file=i+'.html')
 assert not MISS,MISS

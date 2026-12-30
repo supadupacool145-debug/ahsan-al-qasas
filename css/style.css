@@ -110,3 +110,8 @@ html:not([data-theme=dark]) .pn:not(.inf) span,html:not([data-theme=dark]) .un p
 .short{font-size:22px;line-height:1.45;border-left:3px solid var(--gold);padding-left:18px}
 .cmp{font-size:17px}.cr{display:grid;grid-template-columns:150px 1fr 1fr;gap:22px;padding:18px 0;border-bottom:1px solid var(--line)}.cr>b{font-family:Marcellus,serif;font-weight:400;font-size:19px}.ch{border-bottom:2px solid var(--gold);padding-top:0}
 @media(max-width:860px){.sides{grid-template-columns:1fr}.ch{display:none}.cr{grid-template-columns:1fr;gap:12px;background:var(--pale);border:0;border-top:3px solid var(--gold);padding:20px;margin-bottom:20px}.cr>b{font-size:22px}.cr [data-s]::before{content:attr(data-s);display:block;color:var(--deep);font-weight:600}}
+/* start here, beliefs, living, questions, home */
+.defs{margin:24px 0;font-size:17px}.defs div{grid-template-columns:200px 1fr;gap:18px}.defs dt{color:var(--ink);font-weight:600}.defs .src{white-space:normal}
+.life{background:var(--pale);border-top:3px solid var(--gold);padding:18px 22px;font-size:18px}.life b{display:block;color:var(--deep)}
+.cover{display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px;margin-top:34px}.cover a{border-top:1px solid var(--gold);padding:22px 0 26px;color:var(--ink);text-decoration:none}.cover h3{font-size:25px}.cover p{margin:8px 0 0;color:var(--soft)}.cover a:hover h3{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+@media(max-width:860px){.defs div{grid-template-columns:1fr;gap:2px}.cover{grid-template-columns:1fr}}
