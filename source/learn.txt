@@ -72,7 +72,7 @@ b In everyday life: you cannot say “I had no choice, Allah made me do it.” A
 Reports say that there were 124,000 of them. Shias believe that all of them were protected from sin. Otherwise people could not trust what they taught. [A node/197238|Al-Islam.org: Usul al-Din]
 No prophet will come after Muhammad (s), and no new book. [Q 33:40]
 b In everyday life: when you do not know how to act, you can ask what the Prophet did. He was fair to his enemies and gentle with children.
-> stories.html | The stories of the prophets
+> prophets.html | The stories of the prophets
 ## 4. The Imams (Imama)
 . After the last prophet, Allah still did not leave people without a guide. He chose twelve Imams.
 How is an Imam different from a prophet? A prophet receives a message from Allah. An Imam does not get a new message or a new book. He protects the message that is already there and explains it without mistakes. [A node/34205|Al-Islam.org: Imamate]
@@ -172,7 +172,7 @@ Forty days after Ashura comes Arbaeen. Millions of people travel to Karbala, and
 ## Happy days
 . The Shia year is not only sad. There are days for new clothes, sweets and visiting family.
 The biggest are Eid al-Fitr after Ramadan, Eid al-Adha in the time of Hajj, and Eid al-Ghadir, the day Ali was named. The birthdays of the Prophet and the Imams are happy days too, above all the birthday of Imam al-Mahdi on 15 Shaban.
-> events.html#e4 | The Shia calendar
+> calendar.html | The Shia calendar
 > event-shaban.html | 15 Shaban
 @@ questions | Questions you'll get asked | Things friends and classmates really ask. Each one starts with an answer you could say out loud. | -
 ! How to use this page | The line with the gold bar is the short answer. The reasons come after it.

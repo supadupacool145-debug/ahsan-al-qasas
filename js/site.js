@@ -24,7 +24,10 @@ document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=AR[e.dataset.ar]
 document.querySelectorAll('[data-cards]').forEach(e=>e.innerHTML=e.dataset.cards.split(' ').map(card).join(''));
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const d=document.createElement('span');d.className='nopic';d.style.fontSize='18px';d.textContent=e.target.alt;if(e.target.parentNode.classList.contains('hero'))e.target.remove();else e.target.replaceWith(d)}},true);
 document.querySelectorAll('[data-img]').forEach(e=>{e.outerHTML=pic(e.dataset.img)});
-if($('.burger'))$('.burger').onclick=e=>{const o=$('.menu').classList.toggle('open');e.target.setAttribute('aria-expanded',o)};
+// The menu behind the three lines, and the Back button.
+{const b=$('.burger'),d=$('.drawer'),h=$('.shade');if(b){const set=o=>{d.classList.toggle('open',o);d.inert=!o;h.hidden=!o;b.setAttribute('aria-expanded',o);document.documentElement.classList.toggle('lock',o);if(o){const c=d.querySelector('[aria-current]');if(c)c.scrollIntoView({block:'nearest'});$('.dclose').focus({preventScroll:true})}else b.focus({preventScroll:true})};
+b.onclick=()=>set(true);h.onclick=$('.dclose').onclick=()=>set(false);addEventListener('keydown',e=>{if(e.key==='Escape'&&d.classList.contains('open')){e.stopImmediatePropagation();set(false)}});addEventListener('pageshow',e=>{if(e.persisted&&d.classList.contains('open'))set(false)})}
+const k=$('.back');if(k)k.onclick=e=>{let same=false;try{same=document.referrer&&new URL(document.referrer).origin===location.origin}catch(x){}if(same&&history.length>1){e.preventDefault();history.back()}}}
 
 // Dark mode: a round button on every page. The choice is remembered in this browser.
 {const root=document.documentElement,b=document.createElement('button');b.className='theme';b.type='button';
