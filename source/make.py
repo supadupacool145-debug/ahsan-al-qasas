@@ -5,9 +5,9 @@ import json,subprocess
 CAT=json.loads(subprocess.run(['node','-e',"const f=require('fs').readFileSync('"+R+"js/people.js','utf8');console.log(new Function(f+';return JSON.stringify(Object.fromEntries(Object.entries(PEOPLE).map(([i,o])=>[i,o.c])))')())"],capture_output=True,text=True,check=True).stdout)
 # The whole website in reading order. The menu, the home page, "you are here" and the next/previous links all come from this list.
 GRP={'prophet':'prophets.html','infallible':'imams.html','family':'families.html','karbala':'karbala.html','companion':'companions.html','quran':'quran-people.html'}
-SEC=[('start.html','Start here','What a Shia is, who the twelve Imams are, and why there was a split. It takes five minutes.',[]),
+SEC=[('start.html','The basics','What a Shia is, who the twelve Imams are, and why there was a split.',[]),
 ('beliefs.html','What Shias believe','One God, His justice, the prophets, the Imams and the Day of Judgement. Also how the 12th Imam can be alive and hidden.',[]),
-('living.html','Living as a Shia','Prayer, fasting, khums, hijab, Muharram, the shrines, and what happens at your first majlis.',[]),
+('living.html','Living as a Shia','Prayer, fasting, khums, hijab, Muharram, the shrines, and where the majlis comes from.',[]),
 ('stories.html','The stories: Adam to Mahdi','The life and history of the prophets, the Imams, their families and their companions.',[
   ('prophets.html','The prophets','From Prophet Adam to Prophet Isa, in the order they lived as far as it is known.'),
   ('imams.html','The Fourteen Infallibles','Prophet Muhammad, his daughter Fatima and the twelve Imams, in order.'),
@@ -24,7 +24,7 @@ SEC=[('start.html','Start here','What a Shia is, who the twelve Imams are, and w
   ('calendar.html','The Shia calendar','Every date in the year, month by month.')]),
 ('shia-sunni.html','Shia and Sunni','How one community became two, and what each side believes.',[
   ('shia-sunni.html','How the split happened',''),('shia-sunni-beliefs.html','Beliefs side by side',''),('shia-sunni-questions.html','Questions about the split','')]),
-('questions.html',"Questions you'll get asked",'“Do you worship Ali?” “Do you pray to a rock?” Short answers you could say out loud.',[]),
+('questions.html','Questions about being Shia','Do Shias worship Ali? Why the clay, the chest-beating and the mourning? What is taqiyya?',[]),
 ('fun-facts.html','Fun facts','Small, surprising things about the people in the stories.',[]),
 ('sources.html','Sources','Where the facts, stories, dates and photos come from.',[])]
 LIN=[]
@@ -159,9 +159,9 @@ for k,e in LEARN.items():
     top=f'<div class="wrap feature"><div><h1>{e["t"]}</h1><p class="lead">{e["sub"]}</p></div><figure data-pic="{e["pic"]}"></figure></div>' if e['pic'] else f'<div class="wrap"><h1>{e["t"]}</h1><p class="lead">{e["sub"]}</p></div>'
     page(e['file'],e['t']+' | Followers of Ali',e['sub'].replace('"',''),f"""<section class="dark shead">{top}</section>
 <section><div class="wrap story"><nav class="toc" aria-label="Chapters">{e["toc"]}</nav><div class="text"><div class="glance"><h2>At a glance</h2><dl class="facts">{info}</dl></div>{e["arts"]}</div></div></section>""",SPY)
-page('index.html','Followers of Ali: Shia Islam, explained','What Shias believe, how they live, how they differ from Sunnis, and the life stories of the prophets and Imams.',"""<div class="hero" data-pic="samarra"><div class="wrap"><h1>Followers of Ali</h1><p>Shia Islam, explained. Who Shias are, what they believe and how they live, and the stories of the prophets and Imams they follow.</p><div class="row"><a class="btn" href="start.html">Start here</a><a class="btn line" href="#about">What is on this website</a></div></div></div>
-<section id="about"><div class="wrap"><h2>What this website is about</h2><p class="lead">“Shia” comes from “Shiat Ali”, the followers of Ali. This website is for anyone who wants to understand them, whether you grew up Shia or have never met one. You do not need to know anything before you start.</p><p class="lead">It is told from the Twelver Shia view, with a source beside the facts so you can check them. Where Sunnis see something differently, their view is given fairly.</p></div></section>
-<section class="pale"><div class="wrap"><h2>What it covers</h2><p class="lead">Read from top to bottom, or go straight to what you want. The same list is always in the menu at the top left.</p>"""+lst(SEC)+"""</div></section>""")
+page('index.html','Followers of Ali: Shia Islam, explained','What Shias believe, how they live, how they differ from Sunnis, and the life stories of the prophets and Imams.',"""<div class="hero" data-pic="samarra"><div class="wrap"><h1>Followers of Ali</h1><p>Shia Islam, explained. Who Shias are, what they believe and how they live, and the stories of the prophets and Imams they follow.</p><div class="row"><a class="btn" href="start.html">Begin with the basics</a><a class="btn line" href="#about">What is on this website</a></div></div></div>
+<section id="about"><div class="wrap"><h2>What this website is about</h2><p class="lead">“Shia” comes from “Shiat Ali”, the followers of Ali. Many people grow up Shia. They go to the majlis, wear black in Muharram and hear the names of the Imams, but nobody explains what it all means or where it comes from. This website explains it.</p><p class="lead">It is told from the Twelver Shia view, with a source beside the facts so you can check them. Where Sunnis see something differently, their view is given fairly.</p></div></section>
+<section class="pale"><div class="wrap"><h2>What it covers</h2><p class="lead">It goes in order, but any part can be read by itself. The same list is always in the menu at the top left.</p>"""+lst(SEC)+"""</div></section>""")
 open(R+'people.html','w').write('<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Stories</title><meta http-equiv="refresh" content="0;url=stories.html"><a href="stories.html">Stories</a></html>')
 page('person.html','Profile | Followers of Ali','Life, family, dates and burial place.','<main id="p"></main>','''<script>{const id=new URLSearchParams(location.search).get('id'),o=PEOPLE[id];if(!o){$('#p').innerHTML='<section><div class="wrap"><h1>Person not found</h1><p><a href="stories.html">See everyone</a></p></div></section>'}else{document.title=o.n+' | Followers of Ali';$('#here').textContent=o.n;{const G=__G__[o.c],a=document.querySelector('.crumbs a:last-of-type');a.nextElementSibling.insertAdjacentHTML('afterend','<a href="'+G[0]+'">'+G[1]+'</a><span aria-hidden="true">›</span>');$('.back').href=G[0]}
 const fam=[...new Set([o.f,o.m,...(o.s||[]),...kids(id)].filter(Boolean))];

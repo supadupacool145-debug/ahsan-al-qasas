@@ -1,13 +1,13 @@
-@@ start | Start here | Never heard of Shias, or grew up Shia and can't explain it? Read this page first. It takes about five minutes. | najaf
+@@ start | The basics | You may have been Shia all your life and never been told how it all fits together. This page puts the main ideas in one place. | najaf
 ! What a Shia is | A Muslim who believes that Allah chose Ali to lead after the Prophet
 ! What the word means | “Shiat Ali” is Arabic for the followers of Ali
 ! How many there are | About 10 to 15 of every 100 Muslims
 ! Which Shias | This website is about Twelver Shias, the largest group. They follow twelve Imams. Smaller groups, such as Ismailis and Zaydis, are not covered here.
-## First, what is Islam?
+## What is Islam?
 . Islam is the belief in one God, Allah, and in the message He sent through His prophets.
 A prophet is a person Allah chose to guide people. The first was {adam|Adam (a)}. Others were {nuh|Nuh (Noah)}, {ibrahim|Ibrahim (Abraham)}, {musa|Musa (Moses)} and {isa|Isa (Jesus)}. The last was {muhammad|Muhammad (s)}, who was born in Mecca about 1,450 years ago. [Q 33:40]
 Allah gave Muhammad (s) the Quran, the holy book of all Muslims. People who follow this message are called Muslims. Shias and Sunnis are both Muslims.
-## So what is a Shia?
+## What is a Shia?
 . A Shia is a Muslim who follows the Prophet, and after him, Ali and the family of the Prophet.
 {ali|Ali (a)} was the Prophet's cousin. He grew up in the Prophet's house, was one of the first to believe in him, and married his daughter {fatima|Fatima (a)}.
 Shortly before he died, the Prophet stopped thousands of people at a place called Ghadir Khumm and said: “Whoever I am his master, Ali is his master.” Shias believe that this was the day he named Ali as the next leader. [W The_Event_of_Ghadir|WikiShia: Ghadir]
@@ -32,7 +32,7 @@ Both sides still share most of their religion: one God, the same Quran, the same
 ## Where do Shias live?
 . All over the world. Most people in Iran, Iraq, Azerbaijan and Bahrain are from Shia families.
 A large study counted these as the four countries where most people are Shia. Its numbers are estimates. [X https://www.pewresearch.org/religion/2011/01/27/future-of-the-global-muslim-population-sunni-and-shia/|Pew Research Center] Millions more live in countries such as Pakistan, India and Lebanon, and there are Shia mosques across Europe and North America. Around the world, about 10 to 15 of every 100 Muslims are Shia. [X https://www.pbs.org/wnet/wideangle/interactives-extras/maps/pilgrimage-to-karbala-sunni-and-shia-the-worlds-of-islam/1737|PBS]
-## Words you will see a lot
+## Words used on this website
 / (s) after a name | Peace and blessings be upon him and his family. Said after the name of Prophet Muhammad.
 / (a) after a name | Peace be upon him or her. Said after the names of other prophets, the Imams and their families.
 / (aj) after a name | May Allah hasten his return. Said for the 12th Imam.
@@ -56,28 +56,28 @@ Read them in this order. Each one leads to the next.
 ## Why they are called roots
 . A tree stands on its roots. In the same way, a person's religion stands on these five beliefs.
 What a person does, such as praying and fasting, is called the branches. Without roots, the branches have nothing to grow from. [A node/11913|Al-Islam.org: Roots and branches]
-You are not supposed to believe these five just because your parents do. Ayatollah al-Sistani, one of the most followed Shia scholars, writes that a Muslim has to be convinced of them himself, and cannot simply accept them because someone else said so. [X https://sistani.org/english/book/48/2117|Sistani: Islamic Laws, chapter 1] So asking questions about them is a good thing.
+These five are not meant to be simply inherited from parents. Ayatollah al-Sistani, one of the most followed Shia scholars, writes that a Muslim has to be convinced of them himself, and cannot accept them only because someone else said so. [X https://sistani.org/english/book/48/2117|Sistani: Islamic Laws, chapter 1]
 ## 1. One God (Tawhid)
 . There is only one God. He has no partner, no parents, no children and no body.
 >> 112:1 | Say: He is Allah, the One.
 He made everything and needs nothing. Nothing is like Him, so Muslims never draw Him or picture Him. Nobody else is worshipped: not a prophet, not an Imam, not a statue. [A node/197238|Al-Islam.org: Usul al-Din]
-b In everyday life: when you do something good, you do it for Allah and not to impress people.
+b What follows from it: a good deed is done for Allah, and not to impress people.
 ## 2. Allah is just (Adl)
 . Allah never wrongs anyone, not even by the weight of a speck of dust.
 >> 4:40 | Allah does not wrong anyone, even by the weight of a speck.
 People have a real choice between good and bad. Because they choose, it is fair that they answer for it. [A node/197238|Al-Islam.org: Usul al-Din] When something bad happens and we cannot see why, Shias trust that Allah knows more than we do and will put every wrong right in the end.
-b In everyday life: you cannot say “I had no choice, Allah made me do it.” And if someone treats you unfairly, Allah has seen it.
+b What follows from it: nobody can say “I had no choice, Allah made me do it”, and no unfairness goes unseen.
 ## 3. The prophets (Nubuwwa)
 . Allah sent prophets to show people how to live. The first was Adam and the last was Muhammad (s).
 Reports say that there were 124,000 of them. Shias believe that all of them were protected from sin. Otherwise people could not trust what they taught. [A node/197238|Al-Islam.org: Usul al-Din]
 No prophet will come after Muhammad (s), and no new book. [Q 33:40]
-b In everyday life: when you do not know how to act, you can ask what the Prophet did. He was fair to his enemies and gentle with children.
+b What follows from it: the way the Prophet lived is an example to follow. He was fair to his enemies and gentle with children.
 > prophets.html | The stories of the prophets
 ## 4. The Imams (Imama)
 . After the last prophet, Allah still did not leave people without a guide. He chose twelve Imams.
 How is an Imam different from a prophet? A prophet receives a message from Allah. An Imam does not get a new message or a new book. He protects the message that is already there and explains it without mistakes. [A node/34205|Al-Islam.org: Imamate]
 Why can't people choose him by voting? Because only Allah knows who is really free from sin. In the Quran, Allah Himself makes {ibrahim|Prophet Ibrahim (a)} an Imam and says that this promise does not reach people who do wrong. [Q 2:124]
-b In everyday life: think of a school. The teacher gives you the lesson. When the teacher has gone, you do not guess what it meant. You go to the person the teacher trained and chose.
+b A way to picture it: a teacher gives a lesson and then leaves. The students do not have to guess what it meant, because the teacher trained and chose someone to explain it.
 > start.html#c4 | The twelve Imams
 ## The 12th Imam: how can he be alive and hidden?
 . Imam al-Mahdi was born in 255 AH (869 CE). Shias believe that he is still alive and will return to fill the world with justice.
@@ -90,21 +90,21 @@ How can anyone live so long? Allah can do it. The Quran says that {nuh|Prophet N
 ## 5. The Day of Judgement (Maad)
 . After death, everyone will be brought back to life and will see what they did.
 >> 99:7 | Whoever does a speck of good will see it.
-The next verse says the same about bad. No good thing you do is lost, even if nobody saw it. Allah is also forgiving, and He accepts a person who is truly sorry and changes. [Q 39:53]
-b In everyday life: this life is not all there is, so being honest is worth it even when it costs you something.
-@@ living | Living as a Shia | What Shias do every day, every year, and in the days of Muharram. | karbala
+The next verse says the same about bad. No good deed is lost, even if nobody saw it. Allah is also forgiving, and He accepts a person who is truly sorry and changes. [Q 39:53]
+b What follows from it: this life is not all there is, so honesty is worth it even when it costs something.
+@@ living | Living as a Shia | The things Shias grow up doing, what they mean and why they are done. | karbala
 ! What Shias do | The branches of religion: prayer, fasting, charity, Hajj and more
 ! The saddest time of the year | Muharram, when Imam Husayn (a) was killed
 ! Who explains the rules | A marja, a scholar trained for many years
-! Good to know | Scholars differ on some small rules. This page gives the general picture. For what you should do yourself, ask your own marja.
+! What this page is | An explanation of what these things mean and where they come from. It is not a book of rulings, and marjas differ on some details.
 ## The branches of religion
 . The roots are what you believe. The branches are what you do. Shias usually learn ten.
 / Prayer (salat) | Five prayers a day
 / Fasting (sawm) | Not eating or drinking from dawn until nightfall in the month of Ramadan
-/ Hajj | Going to Mecca once in your life, if you are able to
+/ Hajj | Going to Mecca once in a lifetime, for those who are able to
 / Zakat | Giving a part of certain kinds of wealth to people in need
-/ Khums | Giving a fifth of what is left over at the end of your year
-/ Jihad | Effort in the way of Allah. It includes the fight against your own bad habits, and defending people who are attacked.
+/ Khums | Giving a fifth of what is left over at the end of the year
+/ Jihad | Effort in the way of Allah. It includes the fight against one's own bad habits, and defending people who are attacked.
 / Encouraging good | Helping others to do what is right, in a kind way
 / Discouraging wrong | Speaking up when something is not right
 / Loving the family of the Prophet (tawalla) | Loving and following them
@@ -112,18 +112,18 @@ b In everyday life: this life is not all there is, so being honest is worth it e
 ## Prayer, and the piece of clay
 . Shias pray five times a day toward the Kaaba in Mecca, and touch the ground with their forehead.
 The five prayers are at dawn, noon, afternoon, sunset and night. Shias may pray noon and afternoon one after the other, and sunset and night too. That is why some people think they pray only three times. [A articles/laws-practices-why-do-shiah-combine-prayers|Al-Islam.org: Combining prayers]
-You may see a small piece of clay on the floor. It is called a turbah, or mohr. In Shia law the forehead has to touch clean earth, or something that grows from the earth and is not food or clothing, such as wood or a leaf. A carpet does not count, so people carry a piece of earth with them. [A articles/laws-practices-why-do-shiah-prostrate-turbah|Al-Islam.org: The turbah]
+The small piece of clay is called a turbah, or mohr. In Shia law the forehead has to touch clean earth, or something that grows from the earth and is not food or clothing, such as wood or a leaf. A carpet does not count, so people carry a piece of earth with them. [A articles/laws-practices-why-do-shiah-prostrate-turbah|Al-Islam.org: The turbah]
 Many are made from the earth of Karbala, because Imam Husayn gave his life there. It is not required. Any clean earth is fine. [A node/27826|Al-Islam.org: The earth of Karbala]
 ## Fasting in Ramadan
 . For one month, Shias do not eat or drink anything from dawn until nightfall. Not even water.
-Ramadan is the month in which the Quran was sent down. [Q 2:185] Fasting teaches self-control, and it lets you feel what hungry people feel. People who are ill or travelling do not have to fast on those days and make them up later. [Q 2:184]
+Ramadan is the month in which the Quran was sent down. [Q 2:185] Fasting teaches self-control, and it lets people feel what the hungry feel. People who are ill or travelling do not have to fast on those days and make them up later. [Q 2:184]
 The most special nights are the Nights of Qadr. Shias stay awake to pray and read the Quran. In the same days they mourn Imam Ali, who was struck in the mosque on the 19th of Ramadan and died on the 21st.
 > event-qadr.html | The Nights of Qadr
 > event-eidfitr.html | Eid al-Fitr, the feast at the end
 ## Khums: giving a fifth
-. Khums means “one fifth”. If you have money left over after a year of living costs, you give a fifth of it.
+. Khums means “one fifth”. It is a fifth of the money a person has left over after a year of living costs.
 >> 8:41 | Know that whatever you gain, a fifth of it is for Allah, for the Messenger, for his relatives, for orphans, the needy and the traveller. | start
-An example: you earn 30,000 dollars in a year and spend 29,000 on what you need. You have 1,000 left, so the khums is 200.
+For example, someone earns 30,000 dollars in a year and spends 29,000 on living costs. There is 1,000 left, so the khums is 200.
 Half is called the share of the Imam. While he is hidden, marjas spend it on things like religious schools and helping people. The other half goes to descendants of the Prophet's family who are poor. [W Khums|WikiShia: Khums] [X https://www.sistani.org/english/book/26890/8521/|Sistani: Rules of khums]
 ## Modest clothes and hijab
 . Both men and women are told to be modest in how they look at others, how they dress and how they act.
@@ -131,24 +131,26 @@ In the Quran, Allah speaks to men first and tells them to lower their gaze. Then
 In front of men who are not close family, a woman covers her hair and body. Her face and her hands up to the wrists may be seen. [X https://www.sistani.org/english/book/46/2065/|Sistani: Muslims in the West] Women do this in many styles, from a simple scarf to the long black cloak called a chador or abaya.
 ## What is a marja?
 . A marja is a scholar who has studied religious law for so many years that others follow his answers.
-Think of a doctor. You could study medicine yourself, but most people go to someone who already has. Following a marja in the rules of religion is called taqlid. [X https://sistani.org/english/book/48/2117|Sistani: Islamic Laws, chapter 1]
-You look for the scholar who knows the most. Each one writes a book of rules and answers questions, today also on his website. Many Shias follow Ayatollah Ali al-Sistani, who lives in Najaf. Others follow another marja. This is why two Shia friends can have different rules about small things, and both are right to follow their own. [X https://www.sistani.org/english/qa/01191/|Sistani: Following a mujtahid]
-This is only for rules, such as how to pray. The five roots you have to believe for yourself.
+It is like going to a doctor. Anyone could study medicine, but most people go to someone who already has. Following a marja in the rules of religion is called taqlid. [X https://sistani.org/english/book/48/2117|Sistani: Islamic Laws, chapter 1]
+A person follows the scholar who knows the most. Each one writes a book of rules and answers questions, today also on his website. Many Shias follow Ayatollah Ali al-Sistani, who lives in Najaf. Others follow another marja. This is why two Shia friends can have different rules about small things, and both are right to follow their own. [X https://www.sistani.org/english/qa/01191/|Sistani: Following a mujtahid]
+This is only for rules, such as how to pray. The five roots are something each person has to believe for himself.
 ## Muharram and Ashura
-. Muharram is the first month of the Islamic year. For Shias it is not a party. It is a time of mourning.
+. Muharram is the first month of the Islamic year. For Shias it is a time of mourning.
 On the 10th day, Ashura, Imam Husayn was killed at Karbala with his family and friends, because he would not say that a cruel ruler was a good one. For the first ten nights Shias meet to hear the story, one part each night.
-You will see black clothes and black flags, marches in the street, and people giving away free food and water. The water is given because the family of Husayn was kept from it.
+The black clothes and black flags are signs of mourning. The free water is given because the family of Husayn was kept from water at Karbala.
 > event-ashura.html | The day of Ashura
 > story-husayn.html | The story of Imam Husayn (a)
-## Your first majlis: what happens
-. A majlis is a gathering to remember the family of the Prophet. Anyone may come, and you do not need an invitation.
-It can be in a mosque, a hall or somebody's home. Men and women usually sit in separate parts. The order is a little different in every community, but it often goes like this. [X https://browngirlmagazine.com/muharram-majlis/|A guide for first-time visitors] [X https://marhaba.qa/?p=351947|Marhaba: Muharram]
-/ 1. Quran and poems | Somebody reads from the Quran. Then come sad poems about Karbala.
-/ 2. The talk | A speaker teaches something about religion or life. This is the longest part.
-/ 3. The story of the day | The speaker tells what happened at Karbala. Many people cry. This part is called the masaib.
-/ 4. Matam | People stand up and beat their chest with an open hand, in time with a sad chant called a noha or latmiyya.
-/ 5. Food | Everyone gets something to eat or drink. It is given in the name of Imam Husayn.
-What should you do? Wear modest clothes, dark if you have them. Take off your shoes where the others do, and put your phone on silent. You do not have to cry or beat your chest. You can sit quietly and listen, and it is fine to ask questions afterwards.
+## What a majlis is, and where it comes from
+. A majlis is a gathering to mourn Imam Husayn. The word simply means a sitting, or a gathering.
+The first people to mourn him were his own family: his sister {zaynab|Zaynab (a)}, his son {sajjad|Imam al-Sajjad (a)} and his wife {rubab|Rubab (a)}, and also {ummbanin|Umm al-Banin (a)}, the mother of Abbas. The Imams after him mourned him too, and told Shias to do the same. [W Muharram_mourning|WikiShia: Muharram mourning]
+It was {sadiq|Imam al-Sadiq (a)}, the 6th Imam, who first used the word majlis for this. He said that he highly approved of such gatherings. [A node/27357|Al-Islam.org: History of mourning Husayn]
+He also asked poets to recite for him at home. When a poet named Abu Harun began to read, the Imam told him to read it with feeling, the way people read it among themselves. Then he wept. Another time he called his family to come close and listen, and the women cried so loudly that people gathered outside the door. [A node/15984|Al-Islam.org: Poems for Imam Husayn]
+Each part of a majlis today has its own meaning. The order is a little different in every community. [X https://marhaba.qa/?p=351947|Marhaba: Muharram]
+/ Poems (marsiya) | They carry on what the poets did in front of the Imams
+/ The talk | It teaches the religion that Husayn died to protect
+/ The story of Karbala (masaib) | It is told again every year, one part each night, so that it is never forgotten
+/ Chest-beating (matam) | A way of showing grief together, in time with a chant called a noha or latmiyya
+/ The food (niyaz or tabarruk) | It is given to everyone in the name of Imam Husayn
 ## The shrines and the walk of Arbaeen
 . A shrine is a building around the grave of an Imam or a member of his family. Visiting it is called ziyara.
 People go to greet the person buried there, to pray to Allah and to remember what that person stood for. The best known shrines are these.
@@ -164,71 +166,63 @@ Forty days after Ashura comes Arbaeen. Millions of people travel to Karbala, and
 > event-arbaeen.html | Arbaeen
 > event-baqi.html | What happened at al-Baqi
 ## Well-known duas
-. A dua is talking to Allah. You can use your own words, but the Imams also left beautiful ones.
+. A dua is talking to Allah. It can be in a person's own words, but the Imams also left beautiful ones.
 / Dua Kumayl | Imam Ali taught it to his friend Kumayl. It asks Allah for forgiveness. Many people read it together on Thursday nights. [W Dua_Kumayl|WikiShia]
 / Dua al-Tawassul | It greets each of the Fourteen Infallibles by name and asks them to pray to Allah for us. [W Tawassul|WikiShia]
-/ Ziyarat Ashura | A greeting to Imam Husayn and those who died with him. You can read it from far away. [W Ziyara_of_Imam_Husayn_(a)|WikiShia]
+/ Ziyarat Ashura | A greeting to Imam Husayn and those who died with him. It is read at his shrine and also from far away. [W Ziyara_of_Imam_Husayn_(a)|WikiShia]
 / Al-Sahifa al-Sajjadiyya | A whole book of duas from Imam al-Sajjad, the 4th Imam. It has duas for parents, for neighbours and for hard days.
 ## Happy days
 . The Shia year is not only sad. There are days for new clothes, sweets and visiting family.
 The biggest are Eid al-Fitr after Ramadan, Eid al-Adha in the time of Hajj, and Eid al-Ghadir, the day Ali was named. The birthdays of the Prophet and the Imams are happy days too, above all the birthday of Imam al-Mahdi on 15 Shaban.
 > calendar.html | The Shia calendar
 > event-shaban.html | 15 Shaban
-@@ questions | Questions you'll get asked | Things friends and classmates really ask. Each one starts with an answer you could say out loud. | -
+@@ questions | Questions about being Shia | The things people ask about Shias, and the things many Shias wonder about themselves. Each one has a short answer and then the reasons. | -
 ! How to use this page | The line with the gold bar is the short answer. The reasons come after it.
-! If you don't know | “I'm not sure, let me find out” is a good answer
 ! Questions about history | Abu Bakr, Umar, Muawiya and Yazid are on the page Questions about the split
 ## Do Shias worship Ali?
-. “No. We worship only Allah. Ali was a human being and a servant of Allah. We love him and follow him.”
-Every Shia says in every prayer that there is no god but Allah. In the call to prayer you may hear “Ali is the wali of Allah”. That means that Ali is the friend and chosen guardian of Allah, not that he is God.
+. No. Shias worship only Allah. Ali was a human being and a servant of Allah, and Shias love him and follow him.
+Every Shia says in every prayer that there is no god but Allah. The words “Ali is the wali of Allah”, said in the call to prayer, mean that Ali is the friend and chosen guardian of Allah, not that he is God.
 A long time ago there were small groups who said that Ali was God. The Imams themselves spoke against them and told Shias to stay away from them. Shia scholars count such people as outside Islam. [W Ghuluww|WikiShia: Exaggeration]
-## Do you pray to a rock?
-. “No. We pray to Allah. We put our forehead on it, just like others put theirs on a carpet.”
-It is a piece of clean earth called a turbah. In Shia law, the forehead should touch the earth or something that grows from it. Putting your head on something does not mean that you worship it. [A articles/laws-practices-why-do-shiah-prostrate-turbah|Al-Islam.org: The turbah]
+## Do Shias pray to a rock?
+. No. Shias pray to Allah. The forehead is placed on it, just as others place theirs on a carpet.
+It is a piece of clean earth called a turbah. In Shia law, the forehead should touch the earth or something that grows from it. Placing the forehead on something is not the same as worshipping it. [A articles/laws-practices-why-do-shiah-prostrate-turbah|Al-Islam.org: The turbah]
 > living.html#c2 | Prayer, and the piece of clay
-## Why do you ask the Imams for help? Why not ask Allah directly?
-. “We do ask Allah directly. We also ask the Imams to pray for us, like you might ask a good person to pray for you.”
+## Why do Shias ask the Imams for help, and not only Allah?
+. Shias do ask Allah directly. They also ask the Imams to pray for them, as people ask a good person to pray for them.
 This is called tawassul. The Quran tells believers to look for a way to come closer to Allah. [Q 5:35] The sons of {yaqub|Prophet Yaqub (a)} asked their father to pray for their forgiveness, and he did not tell them that it was wrong. [Q 12:97] [W Tawassul|WikiShia: Tawassul]
 But the Imams have died, so can they hear? Shias believe that they can, because the Quran says that those who were killed in the way of Allah are alive with Him. [Q 3:169]
 So when a Shia says “Ya Ali”, he believes that the help comes from Allah. An Imam has no power of his own. [A node/28108|Al-Islam.org: Tawassul]
-Many Sunnis also ask Allah through the Prophet. Others say that you should not ask anyone who has died.
+Many Sunnis also ask Allah through the Prophet. Others say that nobody who has died should be asked.
 ## Why do Shias beat their chests?
-. “It is how we show grief. We are mourning Imam Husayn, the grandson of the Prophet.”
+. To show grief for Imam Husayn, the grandson of the Prophet.
 In many cultures, people who are very sad hit their chest. In a majlis they do it together, usually with an open hand and in time with a chant. It shows that they stand with Husayn and his family. [X https://www.al-islam.org/ask/topics/10891|Al-Islam.org: Questions about matam]
 ## Why do some people cut themselves? Is it allowed?
-. “Most of us don't. Many of our scholars forbid it, and a few allow it.”
+. Most do not. Many Shia scholars forbid it, and some allow it.
 On Ashura some people make themselves bleed as a sign of grief. It is called tatbir. It is not part of the religion's duties, and most Shias never do it.
 Scholars disagree. The late Ayatollah Khamenei of Iran and Sayyid Fadlullah of Lebanon forbade it. Ayatollah al-Sistani's office gives no ruling and sends people who ask to another scholar. Some scholars have allowed it if it does no serious harm, and a few recommend it. [X https://shafaq.com/en/Report/Tatbir-Ashura-blood-that-Shiites-call-sacred-and-sinful|Shafaq News: Tatbir]
 Many mosques now hold blood donation drives in Muharram. That way the blood given for Husayn saves lives.
 ## What is taqiyya? Does it mean Shias are allowed to lie?
-. “No. It means you may hide your religion if you would be hurt or killed for it.”
+. No. It means that a person may hide his religion if he would be hurt or killed for it.
 It comes from the Quran. In Mecca, idol worshippers tortured {ammar|Ammar} until he said what they wanted to hear. He came to the Prophet in tears. Then a verse came down: whoever is forced, while his heart is full of faith, has done nothing wrong. [Q 16:106] [A node/190192|Al-Islam.org: Taqiyya]
 Shias needed this more than others, because for hundreds of years rulers put them in prison or killed them. It is not permission to cheat or trick people.
 ## How can the 12th Imam be over a thousand years old?
-. “Allah can give a long life to anyone He wants. The Quran says Nuh was with his people for 950 years.”
+. Allah can give a long life to anyone He wants. The Quran says that Nuh was with his people for 950 years.
 Most Muslims also believe that Prophet Isa (Jesus) is still alive. [Q 29:14] [Q 4:158] So the idea is not strange in Islam. Shias believe that Allah is keeping Imam al-Mahdi safe until the right time.
 > beliefs.html#c6 | Alive and hidden: the longer answer
 ## Do Shias have a different Quran?
-. “No. It is the same Quran, word for word.”
-Open one in a Shia mosque and one in a Sunni mosque, and you will read the same book. Shias and Sunnis explain some verses differently.
+. No. It is the same Quran, word for word.
+The copies in Shia mosques and Sunni mosques are the same book. Shias and Sunnis explain some verses differently.
 > shia-sunni-questions.html#c14 | More about this question
 ## Are all Shias from Iran?
-. “No. There are Shias in many countries, and the first ones were Arabs.”
+. No. There are Shias in many countries, and the first ones were Arabs.
 Iran has the most Shias of any country. But they are also the majority in Iraq, Azerbaijan and Bahrain. [X https://www.pewresearch.org/religion/2011/01/27/future-of-the-global-muslim-population-sunni-and-shia/|Pew Research Center] Being Shia is a belief, and not a nationality. Shias also do not all agree about politics.
-## Why are you still sad about something that happened 1,400 years ago?
-. “Because it still means something. Husayn stood up to a cruel ruler when nobody else dared to.”
-People remember those they love, and Shias love the family of the Prophet. The story also asks a question that never gets old: when something is wrong, will you speak up, or will you stay quiet?
+## Why mourn something that happened 1,400 years ago?
+. Because it still means something. Husayn stood up to a cruel ruler when very few people dared to.
+People remember those they love, and Shias love the family of the Prophet. The story also never gets old, because in every time there are people who do wrong, people who stay quiet and people who speak up.
 > event-ashura.html | The day of Ashura
 ## Can Shias and Sunnis pray together?
-. “Yes. We can pray in the same mosque and stand in the same row.”
-Shia scholars allow praying behind a Sunni prayer leader. The details, such as what to put your forehead on, depend on your marja. [A node/88905|Al-Islam.org: Praying behind Sunnis]
+. Yes. They can pray in the same mosque and stand in the same row.
+Shia scholars allow praying behind a Sunni prayer leader. The details, such as what the forehead is placed on, depend on the marja. [A node/88905|Al-Islam.org: Praying behind Sunnis]
 ## Can a Shia marry a Sunni?
-. “Yes, most scholars allow it. But you should talk about it honestly first.”
-Shia scholars allow it as long as the person can keep his or her own beliefs. [A node/114929|Al-Islam.org: Marriage] Sunni scholars differ. Many say that it is valid because both are Muslims, and some advise against it or forbid it. [X https://seekersguidance.org/uncategorized/can-a-sunni-muslim-marry-a-shia-muslim/|SeekersGuidance]
-How will you pray? What will the children learn? What do both families think? It is best to talk about these things before the wedding.
-## What should I say if someone insults Shias?
-. “Stay calm. You do not have to win. You only have to be honest and kind.”
-/ Ask first | “What have you heard about us?” Often it is something a person saw online.
-/ Say what is true | Use a short answer from this page. One good sentence is better than a long argument.
-/ Do not insult back | The Quran tells us to discuss in the best way. [Q 16:125] Do not insult people whom others respect.
-/ Know when to stop | If someone only wants to fight, you can walk away. If it turns into bullying or threats, tell an adult you trust.
+. Shia scholars generally allow it.
+The condition is that the person can keep his or her own beliefs. [A node/114929|Al-Islam.org: Marriage] Sunni scholars differ. Many say that it is valid because both are Muslims, and some advise against it or forbid it. [X https://seekersguidance.org/uncategorized/can-a-sunni-muslim-marry-a-shia-muslim/|SeekersGuidance]
